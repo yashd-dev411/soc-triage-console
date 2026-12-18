@@ -141,7 +141,9 @@ administrator password once (it is shown only the first time).
 > **The model is optional for a first run.** Without a local LLM server, triage uses
 > the deterministic fallback and clearly labels each case `fallback` / needs review. To
 > use the real agent, run a local OpenAI-compatible server (llama.cpp, Ollama, or the
-> bundled Docker `model` service) and point `model.base_url` at it.
+> bundled Docker `model` service) and point `model.base_url` at it. Note: `pip install
+> ollama` is only the Python client — the Ollama **server** is the separate desktop app
+> from https://ollama.com/download/windows (then `ollama serve` / `ollama pull <model>`).
 
 ### Docker (one command, needs Docker Desktop/engine)
 
