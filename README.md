@@ -114,10 +114,13 @@ Then open **http://127.0.0.1:8000**. If the script isn't executable, run
 ```bash
 # 1. Create and activate a virtual environment
 python -m venv .venv
-# Windows:
-.venv\Scripts\activate
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+# Windows cmd:
+.venv\Scripts\activate.bat
 # macOS / Linux:
 source .venv/bin/activate
+# (`py -3 -m venv .venv` works too if the Python launcher `py` is installed)
 
 # 2. Install dependencies
 pip install -r requirements.txt
