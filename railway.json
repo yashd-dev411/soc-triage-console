@@ -1,0 +1,13 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "Dockerfile"
+  },
+  "deploy": {
+    "startCommand": "sh -c 'python -m app.cli init --no-admin --config /app/config.yaml && python -m app.cli serve --host 0.0.0.0 --port ${PORT:-8000}'",
+    "healthcheckPath": "/healthz",
+    "healthcheckTimeout": 10,
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
