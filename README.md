@@ -88,20 +88,20 @@ You should see something like `Python 3.12.x`. If you get an error or an old ver
 ```
 This one command does everything: creates `.venv`, installs dependencies, initialises the database, loads the 20,000-event sample, and triages the cases with the fallback investigator. If you prefer to do it by hand, see the manual steps below.
 
-**4. Start the console:**
+**4. Set the admin password (required before opening the console):**
+`python -m app.cli reset-password --username admin` prints a new random password
+(or pass `--password PW` to set your own).
+
+**5. Start the console:**
 ```powershell
 .\install.ps1 -Start
 ```
 (or, after a manual install: `.\.venv\Scripts\python.exe -m app.cli serve`)
 
-**5. Open the console** at **http://127.0.0.1:8000** and sign in with the admin
-username/password. If you used `install.ps1 -WithSample` without a password, the
-script prints a generated one once; if you set `$env:SOC_ADMIN_PASSWORD` beforehand,
-use that. First-run `/setup` also works when no user exists.
-
-> Forgot the admin password? Reset it anytime:
-> `python -m app.cli reset-password --username admin` (prints a new random password,
-> or pass `--password PW` to set your own).
+**6. Open the console** at **http://127.0.0.1:8000** and sign in with `admin` and the
+password from step 4. If you used `install.ps1 -WithSample` without a password, the
+script already printed a generated one once; if you set `$env:SOC_ADMIN_PASSWORD`
+beforehand, use that. First-run `/setup` also works when no user exists.
 
 ### macOS / Linux — step by step
 
@@ -110,12 +110,13 @@ cd soc-triage-console
 ./install.sh --with-sample      # creates venv, installs deps, loads sample, triages
 ./install.sh --start            # or: .venv/bin/python -m app.cli serve
 ```
-Then open **http://127.0.0.1:8000**. If the script isn't executable, run
-`chmod +x install.sh` first.
 
-> Forgot the admin password? Reset it anytime:
-> `python -m app.cli reset-password --username admin` (prints a new random password,
-> or pass `--password PW` to set your own).
+**4. Set the admin password (required before opening the console):**
+`python -m app.cli reset-password --username admin` prints a new random password
+(or pass `--password PW` to set your own).
+
+**5. Open the console** at **http://127.0.0.1:8000** and sign in with `admin` and the
+password from step 4. If the script isn't executable, run `chmod +x install.sh` first.
 
 ### Manual install (either OS, if you prefer control)
 
@@ -142,13 +143,15 @@ python -m app.cli load-sample --triage --mode fallback
 # 5. Run the console
 python -m app.cli serve
 ```
-Open **http://127.0.0.1:8000** and sign in. `init` copies `config.example.yaml` to
-`config.yaml`, creates the SQLite database, seeds IP reputation and prints a generated
-administrator password once (it is shown only the first time).
 
-> Forgot the admin password? Reset it anytime:
-> `python -m app.cli reset-password --username admin` (prints a new random password,
-> or pass `--password PW` to set your own).
+**6. Set the admin password (required before opening the console):**
+`python -m app.cli reset-password --username admin` prints a new random password
+(or pass `--password PW` to set your own).
+
+**7. Open the console** at **http://127.0.0.1:8000** and sign in with `admin` and the
+password from step 6. `init` copies `config.example.yaml` to `config.yaml`, creates
+the SQLite database, seeds IP reputation and prints a generated administrator password
+once (it is shown only the first time).
 
 > **The model is optional for a first run.** Without a local LLM server, triage uses
 > the deterministic fallback and clearly labels each case `fallback` / needs review. To
@@ -168,9 +171,10 @@ Open http://localhost:8000 and create the administrator on the first-run page. T
 uses the fallback and says so. If you already run Ollama/llama.cpp, point
 `model.base_url` in `config.docker.yaml` at it and remove the `model` service.
 
-> Forgot the admin password? Reset it anytime from inside the container:
-> `docker compose exec app python -m app.cli reset-password --username admin` (prints a new random
-> password, or pass `--password PW` to set your own).
+**Required before opening the console:** from inside the container run
+`docker compose exec app python -m app.cli reset-password --username admin`, which
+prints a new random password (or pass `--password PW` to set your own). Sign in with
+`admin` and that password.
 
 ```bash
 docker compose exec app python -m app.cli load-sample --triage --mode fallback
@@ -184,7 +188,7 @@ docker compose exec app python -m app.cli load-sample --triage --mode fallback
 | `running scripts is disabled on this system` | Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in the same PowerShell window, then retry `.\install.ps1`. |
 | `pip` errors / no internet | The install needs internet once to fetch packages. After that the app runs offline. |
 | Port 8000 already in use | Stop the other app, or set a port: `$env:SOC_PORT=8080` then `python -m app.cli serve`. |
-| Login rejected | Check the password printed by `init`; use `python -m app.cli reset-password --username admin` to set a new one (prints a random password, or pass `--password PW`). |
+| Login rejected | Run `python -m app.cli reset-password --username admin` (prints a random password, or pass `--password PW` to set your own). |
 | No cases after loading | Open the Ingest page and read the run row: parse errors, duplicates, or a rule pack that did not load are reported there. |
 
 ### Uninstall
