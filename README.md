@@ -12,7 +12,7 @@
   <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
   <img alt="Docker" src="https://img.shields.io/badge/deploy-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img alt="Tests" src="https://img.shields.io/badge/tests-34%20passing-2ea44f?style=flat-square">
-  <img alt="License" src="https://img.shields.io/badge/license-internal-lightgrey?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green?style=flat-square">
 </p>
 
 > **Runs fully offline.** The model is a local open-weights model (or the built-in deterministic fallback), so no log leaves the client machine. The analyst stays in charge: the agent proposes, the human decides.
@@ -360,6 +360,8 @@ docs/demo-script.md      timed walkthrough
   stores a relative path, so keep the workspace folder intact.
 - **Locked database on Windows** — stop the server before moving `data/soc.db*`.
 
-## Licence
+## License
 
-Internal / commercial software for CehPoint. All rights reserved.
+This project is released under the **MIT License**. See [LICENSE](LICENSE) for the full text.
+
+Copyright (c) 2026 Yash Deshmukh
