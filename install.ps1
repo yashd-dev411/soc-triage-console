@@ -1,8 +1,10 @@
 # Install the CehPoint SOC triage console on Windows (PowerShell).
 #   .\install.ps1                 interactive admin, no sample data
 #   .\install.ps1 -WithSample     also load the 20,000-event sample bundle
+#   .\install.ps1 -Start          install (if needed) and start the console in the foreground
 param(
     [switch]$WithSample,
+    [switch]$Start,
     [string]$AdminUser = "admin"
 )
 
@@ -42,3 +44,10 @@ Write-Host ""
 Write-Host "Installed. Start the console with:"
 Write-Host "  .\.venv\Scripts\python.exe -m app.cli serve"
 Write-Host "Then open http://$hostLine"
+
+if ($Start) {
+    Write-Host ""
+    Write-Host "Starting the console (Ctrl+C to stop)..."
+    & $venvPython -m app.cli serve
+    exit $LASTEXITCODE
+}

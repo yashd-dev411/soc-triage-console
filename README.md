@@ -1,11 +1,23 @@
-# CehPoint SOC Triage
+<h1 align="center">SOC Triage Console</h1>
 
-A self-hosted security operations console for small SOC teams: it ingests endpoint
-logs, runs a transparent rule pack, opens a case per detection, investigates each case
-with a local LLM agent (or a deterministic fallback), cites the exact events behind
-every verdict, and writes one HTML report per client per day.
+<p align="center">
+  A self-hosted, installable agentic SOC triage console for small offices.<br>
+  It ingests Windows and Linux logs, an LLM agent investigates every alert with read-only
+  tools, and analysts work evidenced cases in a web console &mdash; with daily reports.
+</p>
 
-Designed to run on one machine, inside the client's network, with no data leaving it.
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-backend-051222?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="SQLite" src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/deploy-Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-34%20passing-2ea44f?style=flat-square">
+  <img alt="License" src="https://img.shields.io/badge/license-internal-lightgrey?style=flat-square">
+</p>
+
+> **Runs fully offline.** The model is a local open-weights model (or the built-in deterministic fallback), so no log leaves the client machine. The analyst stays in charge: the agent proposes, the human decides.
+
+---
 
 ## What it does
 
@@ -44,29 +56,120 @@ remove the `model` service.
 docker compose exec app python -m app.cli load-sample --triage --mode fallback
 ```
 
-## Quick start (local)
+## Quick start (local) — recommended for trying it out
 
-Requires Python 3.12+.
+No Docker needed. Requires **Python 3.12 or newer** and **pip**. Everything else installs
+into an isolated virtual environment, so it will not touch your system Python.
 
-```bash
-# Linux / macOS
-./install.sh --with-sample
+**What you need before you start**
+- Windows 10/11, macOS, or Linux (any recent version).
+- Python 3.12+ from [python.org](https://www.python.org/downloads/) (Windows: tick
+  **"Add python.exe to PATH"** during install).
+- About 1 GB free disk for the sample data (the model is optional for a first run).
 
-# Windows PowerShell
-.\install.ps1 -WithSample
+### Windows (PowerShell) — step by step
 
-# or manually
-python -m venv .venv
-.venv/bin/pip install -r requirements.txt      # Windows: .venv\Scripts\pip
-.venv/bin/python -m app.cli init --admin admin
-.venv/bin/python -m app.cli load-sample
-.venv/bin/python -m app.cli serve
+Open **PowerShell** (press `Win`, type `powershell`, hit Enter) and run these lines one at a time. Each line shows what it does.
+
+**1. Go to the folder you unpacked.** Replace the path with yours:
+```powershell
+cd "$env:USERPROFILE\Downloads\soc-triage-console"
 ```
 
-`init` copies `config.example.yaml` to `config.yaml`, creates the SQLite database,
-seeds IP reputation and prints a generated administrator password once. Open
-http://127.0.0.1:8000 and sign in. First-run setup (`/setup`) also works when no user
-exists.
+**2. Check Python is installed and 3.12+:**
+```powershell
+python --version
+```
+You should see something like `Python 3.12.x`. If you get an error or an old version, install Python 3.12+ from python.org and re-run this in a new PowerShell window.
+
+**3. Create an isolated environment and install dependencies** (takes ~1 min):
+```powershell
+.\install.ps1 -WithSample
+```
+This one command does everything: creates `.venv`, installs dependencies, initialises the database, loads the 20,000-event sample, and triages the cases with the fallback investigator. If you prefer to do it by hand, see the manual steps below.
+
+**4. Start the console:**
+```powershell
+.\install.ps1 -Start
+```
+(or, after a manual install: `.\.venv\Scripts\python.exe -m app.cli serve`)
+
+**5. Open the console** at **http://127.0.0.1:8000** and sign in with the admin
+username/password. If you used `install.ps1 -WithSample` without a password, the
+script prints a generated one once; if you set `$env:SOC_ADMIN_PASSWORD` beforehand,
+use that. First-run `/setup` also works when no user exists.
+
+### macOS / Linux — step by step
+
+```bash
+cd soc-triage-console
+./install.sh --with-sample      # creates venv, installs deps, loads sample, triages
+./install.sh --start            # or: .venv/bin/python -m app.cli serve
+```
+Then open **http://127.0.0.1:8000**. If the script isn't executable, run
+`chmod +x install.sh` first.
+
+### Manual install (either OS, if you prefer control)
+
+```bash
+# 1. Create and activate a virtual environment
+python -m venv .venv
+# Windows:
+.venv\Scripts\activate
+# macOS / Linux:
+source .venv/bin/activate
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Create config + database + admin (prints a generated password once)
+python -m app.cli init --admin admin
+
+# 4. Load the 20,000-event sample and triage it with the fallback
+python -m app.cli load-sample --triage --mode fallback
+
+# 5. Run the console
+python -m app.cli serve
+```
+Open **http://127.0.0.1:8000** and sign in. `init` copies `config.example.yaml` to
+`config.yaml`, creates the SQLite database, seeds IP reputation and prints a generated
+administrator password once (it is shown only the first time).
+
+> **The model is optional for a first run.** Without a local LLM server, triage uses
+> the deterministic fallback and clearly labels each case `fallback` / needs review. To
+> use the real agent, run a local OpenAI-compatible server (llama.cpp, Ollama, or the
+> bundled Docker `model` service) and point `model.base_url` at it.
+
+### Docker (one command, needs Docker Desktop/engine)
+
+```bash
+cp .env.example .env          # optional: set SOC_MODEL_API_KEY / SOC_PORT
+docker compose up -d --build
+```
+Open http://localhost:8000 and create the administrator on the first-run page. The
+`model` service downloads a 1.5B GGUF on first start (~1 GB); until it is ready, triage
+uses the fallback and says so. If you already run Ollama/llama.cpp, point
+`model.base_url` in `config.docker.yaml` at it and remove the `model` service.
+
+```bash
+docker compose exec app python -m app.cli load-sample --triage --mode fallback
+```
+
+### If something goes wrong (Windows)
+
+| Symptom | Fix |
+| --- | --- |
+| `python is not recognized` | Reinstall Python 3.12+ from python.org and tick "Add to PATH"; open a new terminal. |
+| `running scripts is disabled on this system` | Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in the same PowerShell window, then retry `.\install.ps1`. |
+| `pip` errors / no internet | The install needs internet once to fetch packages. After that the app runs offline. |
+| Port 8000 already in use | Stop the other app, or set a port: `$env:SOC_PORT=8080` then `python -m app.cli serve`. |
+| Login rejected | Check the password printed by `init`; use `python -m app.cli reset-password --username admin` to set a new one. |
+| No cases after loading | Open the Ingest page and read the run row: parse errors, duplicates, or a rule pack that did not load are reported there. |
+
+### Uninstall
+
+Stop the server (`Ctrl+C` in its terminal), then delete the project folder. The
+virtual environment and database live inside it, so nothing else is affected.
 
 ## Using the sample bundle
 

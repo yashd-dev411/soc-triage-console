@@ -2,16 +2,19 @@
 # Install the CehPoint SOC triage console on Linux or macOS.
 #   ./install.sh                  interactive admin, no sample data
 #   ./install.sh --with-sample    also load the 20,000-event sample bundle
+#   ./install.sh --start          install (if needed) and start the console in the foreground
 set -euo pipefail
 
 cd "$(dirname "$0")"
 
 WITH_SAMPLE=0
+START=0
 for arg in "$@"; do
   case "$arg" in
     --with-sample) WITH_SAMPLE=1 ;;
+    --start) START=1 ;;
     -h|--help)
-      sed -n '2,6p' "$0"
+      sed -n '2,7p' "$0"
       exit 0
       ;;
     *) echo "Unknown option: $arg" >&2; exit 2 ;;
@@ -61,3 +64,9 @@ Installed. Start the console with:
 
 Then open http://${HOST}:${PORT}
 EOF
+
+if [ "$START" -eq 1 ]; then
+  echo ""
+  echo "Starting the console (Ctrl+C to stop)..."
+  exec python -m app.cli serve
+fi
