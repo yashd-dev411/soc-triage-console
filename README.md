@@ -99,6 +99,10 @@ username/password. If you used `install.ps1 -WithSample` without a password, the
 script prints a generated one once; if you set `$env:SOC_ADMIN_PASSWORD` beforehand,
 use that. First-run `/setup` also works when no user exists.
 
+> Forgot the admin password? Reset it anytime:
+> `python -m app.cli reset-password --username admin` (prints a new random password,
+> or pass `--password PW` to set your own).
+
 ### macOS / Linux — step by step
 
 ```bash
@@ -108,6 +112,10 @@ cd soc-triage-console
 ```
 Then open **http://127.0.0.1:8000**. If the script isn't executable, run
 `chmod +x install.sh` first.
+
+> Forgot the admin password? Reset it anytime:
+> `python -m app.cli reset-password --username admin` (prints a new random password,
+> or pass `--password PW` to set your own).
 
 ### Manual install (either OS, if you prefer control)
 
@@ -138,6 +146,10 @@ Open **http://127.0.0.1:8000** and sign in. `init` copies `config.example.yaml` 
 `config.yaml`, creates the SQLite database, seeds IP reputation and prints a generated
 administrator password once (it is shown only the first time).
 
+> Forgot the admin password? Reset it anytime:
+> `python -m app.cli reset-password --username admin` (prints a new random password,
+> or pass `--password PW` to set your own).
+
 > **The model is optional for a first run.** Without a local LLM server, triage uses
 > the deterministic fallback and clearly labels each case `fallback` / needs review. To
 > use the real agent, run a local OpenAI-compatible server (llama.cpp, Ollama, or the
@@ -156,6 +168,10 @@ Open http://localhost:8000 and create the administrator on the first-run page. T
 uses the fallback and says so. If you already run Ollama/llama.cpp, point
 `model.base_url` in `config.docker.yaml` at it and remove the `model` service.
 
+> Forgot the admin password? Reset it anytime from inside the container:
+> `docker compose exec app python -m app.cli reset-password --username admin` (prints a new random
+> password, or pass `--password PW` to set your own).
+
 ```bash
 docker compose exec app python -m app.cli load-sample --triage --mode fallback
 ```
@@ -168,7 +184,7 @@ docker compose exec app python -m app.cli load-sample --triage --mode fallback
 | `running scripts is disabled on this system` | Run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` in the same PowerShell window, then retry `.\install.ps1`. |
 | `pip` errors / no internet | The install needs internet once to fetch packages. After that the app runs offline. |
 | Port 8000 already in use | Stop the other app, or set a port: `$env:SOC_PORT=8080` then `python -m app.cli serve`. |
-| Login rejected | Check the password printed by `init`; use `python -m app.cli reset-password --username admin` to set a new one. |
+| Login rejected | Check the password printed by `init`; use `python -m app.cli reset-password --username admin` to set a new one (prints a random password, or pass `--password PW`). |
 | No cases after loading | Open the Ingest page and read the run row: parse errors, duplicates, or a rule pack that did not load are reported there. |
 
 ### Uninstall
