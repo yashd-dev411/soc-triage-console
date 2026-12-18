@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project completion report — CehPoint SOC Triage 1.0.0</title>
+<style>
+  :root { --ink:#101828; --muted:#667085; --line:#e4e7ec; --accent:#0f766e; --soft:#f8fafc; --ok:#067647; --warn:#b54708; --bad:#b42318; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef1f5; color: var(--ink); font: 13.5px/1.6 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .page { max-width: 820px; margin: 24px auto; background: #fff; padding: 46px 54px 42px; box-shadow: 0 2px 14px rgba(16,24,40,.08); }
+  header { border-bottom: 2px solid var(--ink); padding-bottom: 16px; margin-bottom: 26px; }
+  .kicker { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 27px; margin: 6px 0 6px; letter-spacing: -.015em; line-height: 1.15; }
+  .sub { color: var(--muted); font-size: 13px; max-width: 60ch; }
+  .meta { margin-top: 12px; font-size: 11.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 22px; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .09em; color: var(--accent); margin: 30px 0 10px; padding-bottom: 5px; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 14px; margin: 18px 0 5px; }
+  p { margin: 0 0 9px; }
+  ul, ol { margin: 0 0 11px; padding-left: 20px; }
+  li { margin-bottom: 5px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 8px 0 14px; }
+  thead { display: table-header-group; }
+  th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 600; padding: 6px 8px; border-bottom: 1px solid var(--ink); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr { page-break-inside: avoid; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .status { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 10.5px; border: 1px solid var(--line); white-space: nowrap; }
+  .status.done { color: var(--ok); background: #ecfdf3; border-color: #abefc6; }
+  .status.open { color: var(--warn); background: #fffaeb; border-color: #fedf89; }
+  .status.bad { color: var(--bad); background: #fef3f2; border-color: #fecdca; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 13px 15px; margin: 12px 0; }
+  .box strong { display: block; margin-bottom: 4px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .lead { font-size: 15px; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 22px; margin: 10px 0 14px; }
+  .kv { display: flex; justify-content: space-between; gap: 12px; border-bottom: 1px dotted var(--line); padding: 5px 0; font-size: 12.5px; }
+  .kv span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+  code, pre { font-family: ui-monospace, Consolas, "Cascadia Mono", monospace; font-size: 11.8px; }
+  code { background: #f2f4f7; padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--soft); border: 1px solid var(--line); border-radius: 7px; padding: 11px 13px; overflow-x: auto; line-height: 1.5; }
+  pre code { background: none; padding: 0; }
+  .small { font-size: 11.5px; color: var(--muted); }
+  footer { margin-top: 34px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 10.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; }
+  @page { size: A4; margin: 17mm 16mm; }
+  @media (max-width: 720px) { .page { padding: 26px 20px; } .grid { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: #fff; }
+    .page { margin: 0; box-shadow: none; padding: 0; max-width: none; }
+    h2 { margin-top: 22px; }
+    .page-break { page-break-before: always; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="kicker">CehPoint SOC Triage · project completion report</div>
+    <h1>A working SOC triage console,<br>built and verified end to end</h1>
+    <div class="sub">Ingest, detection, agent triage with cited evidence, analyst review and automatic daily client reports — delivered as release 1.0.0 with a measured accuracy baseline.</div>
+    <div class="meta">
+      <span>13 December 2026</span>
+      <span>Release 1.0.0 · internal</span>
+      <span>Status: complete, one open item on container verification</span>
+    </div>
+  </header>
+
+  <p class="lead">The console is finished and running. Every page loads, every analyst action works, the daily report generator produces a document per client per day, the test suite is green, and the deliverable is packaged. This report records what was built, what the final verification proved, the defects found and closed at the end, how to run it, and what remains outside this build.</p>
+
+  <h2>1 · The system at a glance</h2>
+  <p>CehPoint SOC Triage is a self-hosted console for a small managed-security provider that watches several client networks. Logs arrive from client sites as files, rules turn them into alerts and cases, an investigator proposes a verdict with evidence, and an analyst accepts or overrides it. Each client receives an automatic HTML report for every day.</p>
+
+  <table>
+    <thead><tr><th>Layer</th><th>What it does</th><th>Where</th></tr></thead>
+    <tbody>
+      <tr><td>Ingest</td><td>Parser selection per log kind (Windows security JSONL, Linux auth, Linux syslog), duplicate suppression, per-file run bookkeeping, upload limits</td><td><code>app/ingest/</code></td></tr>
+      <tr><td>Detection</td><td>Declarative YAML rule packs, severity scoring, alert creation, an opening case per alert cluster</td><td><code>app/rules/</code>, <code>data/rules/</code></td></tr>
+      <tr><td>Investigation</td><td>Tool-using agent against an OpenAI-compatible endpoint, with a deterministic fallback investigator when no model is reachable; every step and citation stored</td><td><code>app/agent/</code></td></tr>
+      <tr><td>Console</td><td>Dashboard, cases, case detail with audit trail, alerts, agent run viewer, ingest logs, reports, health, settings — server-rendered, CSRF-protected, session-based</td><td><code>app/web/</code>, <code>app/templates/</code></td></tr>
+      <tr><td>Reporting</td><td>Per-client, per-day HTML report built from that day's events, cases, verdicts and agent runs</td><td><code>app/services/reporting.py</code></td></tr>
+      <tr><td>Operations</td><td>CLI for init, users, sample load, triage, reports, status and release build; Dockerfile and compose file; installers</td><td><code>app/cli.py</code>, <code>scripts/</code>, <code>Dockerfile</code></td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid">
+    <div class="kv"><span>Language / runtime</span><span>Python 3.12</span></div>
+    <div class="kv"><span>Web stack</span><span>FastAPI + Jinja2</span></div>
+    <div class="kv"><span>Database</span><span>SQLite (WAL), PostgreSQL URL accepted</span></div>
+    <div class="kv"><span>Model access</span><span>OpenAI-compatible HTTP endpoint</span></div>
+    <div class="kv"><span>Test suite</span><span>33 tests</span></div>
+    <div class="kv"><span>Release archive</span><span>98 files · 359 KB</span></div>
+  </div>
+
+  <h2>2 · Build log, day by day</h2>
+  <p>Work was organised into five build days, each with its own written report in this folder. Those five documents are the day-by-day record; this report is the consolidated result.</p>
+
+  <table>
+    <thead><tr><th>Day</th><th>Focus</th><th>Outcome</th><th>Report</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Foundations and data model</td><td>Config, schema, security primitives, skeletons</td><td><code>reports/day-1.html</code></td></tr>
+      <tr><td>2</td><td>Ingest and detection</td><td>Three parsers, rule packs, alert and case creation, 20,000-event sample bundle</td><td><code>reports/day-2.html</code></td></tr>
+      <tr><td>3</td><td>Agent triage</td><td>Tool-calling investigator, fallback path, evidence citations, run viewer</td><td><code>reports/day-3.html</code></td></tr>
+      <tr><td>4</td><td>Analyst console and daily reports</td><td>All console screens, audit trail, per-client daily report generation</td><td><code>reports/day-4.html</code></td></tr>
+      <tr><td>5</td><td>Tests, accuracy and release</td><td>Test suite, accuracy harness, packaging, documentation</td><td><code>reports/day-5.html</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>3 · Verification performed on the final build</h2>
+  <p>Everything below was executed against the finished code, not earlier snapshots. The console was started on its default port, an analyst logged in through the real form, and each screen and action was exercised over HTTP.</p>
+
+  <h3>Screens</h3>
+  <table>
+    <thead><tr><th>Route</th><th class="num">Status</th><th>Checked content</th></tr></thead>
+    <tbody>
+      <tr><td><code>/healthz</code></td><td class="num">200</td><td>Liveness probe used by the container healthcheck</td></tr>
+      <tr><td><code>/</code> (anonymous)</td><td class="num">303</td><td>Redirects to <code>/login</code>, no data leaked</td></tr>
+      <tr><td><code>/</code> dashboard</td><td class="num">200</td><td>Counters, recent cases, open work</td></tr>
+      <tr><td><code>/cases</code>, <code>/cases/1</code>, <code>/cases/3</code></td><td class="num">200</td><td>List, filters, case detail, audit trail, verdict box</td></tr>
+      <tr><td><code>/alerts</code>, <code>/alerts/1</code></td><td class="num">200</td><td>Alert list and matcher explanation</td></tr>
+      <tr><td><code>/runs/1</code></td><td class="num">200</td><td>Agent steps, tool calls and results, citations</td></tr>
+      <tr><td><code>/ingest</code></td><td class="num">200</td><td>Upload form plus 13 ingest runs with status badges</td></tr>
+      <tr><td><code>/reports</code>, <code>/reports/3</code></td><td class="num">200</td><td>Report index and a saved daily report</td></tr>
+      <tr><td><code>/health</code>, <code>/settings</code></td><td class="num">200</td><td>Model reachability check, user management</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Analyst actions</h3>
+  <p>Accept a suggested verdict, add a comment, close and reopen a case, override a verdict, trigger triage, upload a log file, open a case from an alert, and generate reports — each returned the expected redirect, and the effect was confirmed on the next page load rather than assumed from the status code.</p>
+
+  <h3>Ingest, measured</h3>
+  <div class="box">
+    <strong>File upload through the console form</strong>
+    40-line slice of a client auth log submitted as <code>smoke-auth.log</code>: <em>40 new events, 0 duplicates skipped, 0 parse issues, 0 new detections</em>. Parsing and deduplication behaved exactly as designed.
+  </div>
+
+  <h3>Daily reports, measured</h3>
+  <p>Generated through both the command line and the console button, for two consecutive days and both clients — four documents written, each carrying that day's case references, verdict counts and agent runs:</p>
+  <pre><code>reports/generated/northwind-2026-12-12.html
+reports/generated/northwind-2026-12-13.html
+reports/generated/riverside-2026-12-12.html
+reports/generated/riverside-2026-12-13.html</code></pre>
+
+  <h3>Accuracy baseline</h3>
+  <table>
+    <thead><tr><th>Measure</th><th class="num">Result</th></tr></thead>
+    <tbody>
+      <tr><td>Sample events processed</td><td class="num">20,000</td></tr>
+      <tr><td>Planted incidents detected as cases</td><td class="num">7 of 7</td></tr>
+      <tr><td>Verdicts correct against ground truth</td><td class="num">7 of 7</td></tr>
+      <tr><td>Average share of planted evidence cited</td><td class="num">65%</td></tr>
+      <tr><td>Unmapped or orphaned cases</td><td class="num">0</td></tr>
+    </tbody>
+  </table>
+  <p class="small">Measured with the deterministic fallback investigator, so the number is reproducible without a model endpoint. The same harness runs in model mode with <code>scripts/accuracy.py --mode auto</code>; full detail is in <code>ACCURACY.md</code>.</p>
+
+  <h3>Tests and packaging</h3>
+  <ul>
+    <li><code>python -m pytest -q</code> — <strong>33 passed in 18.45 s</strong>, covering parsers, rule evaluation, the agent loop, web routes and the sample pipeline.</li>
+    <li><code>python -m app.cli build-release</code> — <strong>98 files, 359 KB</strong>, containing the app, rule packs, sample data, README, Dockerfile and this report set, with no virtual environment, local configuration, database or generated reports inside.</li>
+    <li>Default entry point <code>python -m app.cli serve</code> — starts on <code>http://127.0.0.1:8000</code> and answers <code>/healthz</code> with 200.</li>
+  </ul>
+
+  <h2 class="page-break">4 · Defects found and closed during final verification</h2>
+  <p>The last pass was not a smoke test that happened to pass; three user-facing failures and one latent crash were found and fixed, then re-verified.</p>
+
+  <table>
+    <thead><tr><th>Symptom</th><th>Cause</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Case detail, agent run and ingest pages returned 500</td>
+        <td>Label helpers were registered as template filters but called as functions, so they were undefined</td>
+        <td>Registered the same helpers as template globals, keeping the filter registrations</td>
+      </tr>
+      <tr>
+        <td>Ingest run status badges rendered blank</td>
+        <td>The status map used <code>succeeded</code> while ingest writes <code>ok</code></td>
+        <td>Map covers <code>ok</code>, <code>partial</code>, <code>failed</code>, <code>timeout</code>, <code>running</code>, plus missing badge styles</td>
+      </tr>
+      <tr>
+        <td>Daily report generation failed for one client</td>
+        <td>Report template divided <code>run.duration_ms</code> when a run had no duration recorded</td>
+        <td>Template treats a missing duration as zero; verified by rendering a report with a null-duration run</td>
+      </tr>
+      <tr>
+        <td>Triage state badges unstyled</td>
+        <td>Only the error state had a style rule</td>
+        <td>Added pending and running badge styles</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5 · Running it</h2>
+  <pre><code># first time
+python -m venv .venv
+.venv/Scripts/python -m app.cli init --admin admin --password '&lt;choose-one&gt;'
+.venv/Scripts/python -m app.cli load-sample --triage --mode fallback
+.venv/Scripts/python -m app.cli serve
+
+# then open http://127.0.0.1:8000</code></pre>
+  <p>The demo workspace in this folder is already initialised and loaded: 20,000 sample events, 7 cases across two fictional clients, and reports for two days. The demo login is <code>admin</code> with password <code>CehPoint-Demo-2026!</code> — change it before the console is reachable by anyone else. Configuration lives in <code>config.yaml</code>, validated on load; secrets are referenced as environment variables rather than stored inline.</p>
+  <div class="box">
+    <strong>Container route</strong>
+    <code>docker compose up</code> builds the app image and starts a bundled model server, with the database on a named volume. The Dockerfile runs as a non-root user and healthchecks <code>/healthz</code>. This path is written and reviewed but was not executed on this machine, which has no container runtime.
+  </div>
+
+  <h2>6 · Security and data handling</h2>
+  <ul>
+    <li>Passwords hashed with scrypt; login attempts limited per IP and per username; sessions are server-side and CSRF tokens guard every form.</li>
+    <li>Uploads are bounded by size and parsed in-process; the console never executes ingested content.</li>
+    <li>Client data stays in the local SQLite file; the model endpoint receives only the alert and tool results needed for a verdict, and the fallback investigator makes no network calls at all.</li>
+    <li>Every analyst action is written to a case audit trail with the acting user, so an accepted verdict can be traced back.</li>
+  </ul>
+
+  <h2>7 · Remaining work</h2>
+  <table>
+    <thead><tr><th>Item</th><th>State</th><th>What it needs</th></tr></thead>
+    <tbody>
+      <tr><td>Container startup verified</td><td><span class="status open">Open</span></td><td>A machine with Docker; the compose file and image are written but unrun</td></tr>
+      <tr><td>Model-mode accuracy measured</td><td><span class="status open">Open</span></td><td>A reachable tool-calling endpoint; run <code>scripts/accuracy.py --mode auto</code></td></tr>
+      <tr><td>Visual review in a browser</td><td><span class="status open">Open</span></td><td>Screens were verified by response and content, not by screenshot, in this environment</td></tr>
+      <tr><td>Source control hand-off</td><td><span class="status open">Open</span></td><td>Left untouched on purpose; nothing was committed or pushed</td></tr>
+    </tbody>
+  </table>
+
+  <footer>
+    <span>CehPoint SOC Triage 1.0.0 · project completion report</span>
+    <span>13 December 2026 · companion documents: day-1 … day-5 build reports</span>
+  </footer>
+
+</div>
+</body>
+</html>

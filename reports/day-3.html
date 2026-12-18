@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build report — Day 3 — Agent triage</title>
+<style>
+  :root { --ink:#101828; --muted:#667085; --line:#e4e7ec; --soft:#f8fafc; --ok:#067647; --warn:#b54708; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef1f5; color: var(--ink); font: 13.5px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .page { max-width: 820px; margin: 24px auto; background: #fff; padding: 44px 52px 40px; box-shadow: 0 2px 14px rgba(16,24,40,.08); }
+  header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 22px; }
+  .kicker { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 24px; margin: 4px 0 2px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); font-size: 12.5px; }
+  .meta { text-align: right; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 10px; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 6px 0 12px; }
+  th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .status { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 10.5px; border: 1px solid var(--line); }
+  .status.done { color: var(--ok); background: #ecfdf3; border-color: #abefc6; }
+  .status.open { color: var(--warn); background: #fffaeb; border-color: #fedf89; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  .box strong { display: block; margin-bottom: 3px; }
+  code, pre { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  pre { background: var(--soft); border: 1px solid var(--line); border-radius: 7px; padding: 10px 12px; overflow-x: auto; }
+  footer { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 10.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; }
+  @page { size: A4; margin: 16mm; }
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; padding: 0; max-width: none; } h2 { margin-top: 18px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <div class="kicker">CehPoint SOC Triage · daily build report</div>
+      <h1>Day 3 — Agent triage with cited evidence</h1>
+      <div class="sub">Read-only tools, bounded loop, evidence validation, deterministic fallback</div>
+    </div>
+    <div class="meta">
+      Wednesday 11 December 2026<br>
+      Build 0.7 · internal<br>
+      Author: engineering
+    </div>
+  </header>
+
+  <h2>Goal for the day</h2>
+  <p>Make the console investigate a case rather than just display it: a model-driven agent that reads logs through narrow tools, must cite the events behind its verdict, and never fabricates evidence. It also has to behave when the model is missing.</p>
+
+  <h2>Delivered</h2>
+  <ul>
+    <li><strong>Tool surface</strong> (<code>app/agent/tools.py</code>) — five read-only tools: search logs with filters, fetch a single event, look up IP reputation, walk a process tree, and search past closed cases. Each returns compact JSON and bounds its own result size.</li>
+    <li><strong>Bounded loop</strong> (<code>app/agent/loop.py</code>) — system prompt with explicit investigation rules, a hard tool-call budget, a wall-clock budget per run, and one terminal tool (<code>submit_verdict</code>) carrying verdict, confidence, summary, evidence ids, recommended actions and MITRE techniques.</li>
+    <li><strong>Evidence validation</strong> — a cited event id must exist in the alert's evidence or in output the agent actually received. Invalid submissions are rejected with a precise reason, recorded as a step, and the loop continues instead of accepting a fabricated case.</li>
+    <li><strong>Trace</strong> — every model turn, tool call, tool result, rejection and final verdict is stored as an ordered step with tokens and duration, which the console renders as the case trace.</li>
+    <li><strong>Fallback investigator</strong> (<code>app/agent/fallback.py</code>) and orchestration (<code>app/services/triage.py</code>) — when the endpoint is unset, unreachable, times out or fails validation, a deterministic investigator builds a verdict from rule semantics, reputation and sequence evidence and cites events. Such runs are labelled <code>fallback</code> and leave the case in the review queue: a suggestion, not a model judgement.</li>
+    <li><strong>Reputation</strong> — a local CSV seed (malicious, benign scanner, internal ranges) used by both the agent tool and the fallback, so the authorised-scanner case has a chance of being called correctly.</li>
+  </ul>
+
+  <h2>Verification</h2>
+  <ul>
+    <li>Fallback triage on the SSH brute-force case: verdict <code>true_positive</code>, confidence 0.85, case state <code>untriaged</code> (review queue), run stored with mode <code>fallback</code>.</li>
+    <li>Scripted-model test: <code>submit_verdict</code> with an invented event id is rejected with "event id … was not seen in the alert or any tool result"; the next, valid submission is accepted and only its ids are stored as cited.</li>
+    <li>Tool budget test: a model that keeps calling <code>search_logs</code> is stopped at the configured budget, told to submit, and the run fails cleanly rather than looping forever.</li>
+    <li>Model that answers in prose without calling a tool raises a specific failure ("finished without calling submit_verdict").</li>
+  </ul>
+
+  <div class="box">
+    <strong>Design decision: fallback is not "triaged"</strong>
+    The first implementation marked fallback results as <code>triaged</code>, which made the dashboard claim a model had reviewed the case. It now stays <code>untriaged</code> with a visible suggestion, so the queue never overstates coverage. Reports count them as suggestions, not decisions.
+  </div>
+
+  <div class="box">
+    <strong>Issue found and fixed</strong>
+    The loop read the model name from the client object directly, which made scripted test clients crash after a valid verdict. It now falls back to the configured model name, keeping the production path unchanged.
+  </div>
+
+  <h2>Status</h2>
+  <table>
+    <tr><th>Item</th><th>State</th></tr>
+    <tr><td>Tools and bounded agent loop</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Evidence validation and run trace</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Fallback investigator and orchestration</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Console pages for cases and traces</td><td><span class="status open">next</span></td></tr>
+  </table>
+
+  <h2>Next day</h2>
+  <p>Build the analyst console on top: queue, case detail with verdict and evidence, trace viewer, workflow actions with audit, ingest screens and daily client reports.</p>
+
+  <footer>
+    <span>CehPoint SOC Triage v1.0.0 · build report 3 of 5</span>
+    <span>Day 3 · 11 December 2026</span>
+  </footer>
+</div>
+</body>
+</html>

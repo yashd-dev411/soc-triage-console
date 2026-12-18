@@ -1,0 +1,1795 @@
+Dec 10 18:48:58 nw-db01 postfix/smtpd[3314]: connect from mail.northwind.example[10.20.2.110]
+Dec 10 18:50:08 nw-web01 CRON[2992]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 18:54:51 nw-web01 CRON[3992]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 18:56:56 nw-web01 systemd[1]: Started Session 1540 of user deploy.
+Dec 10 18:57:42 nw-db01 CRON[4022]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:03:46 nw-db01 systemd[1]: Started Session 9870 of user deploy.
+Dec 10 19:05:02 nw-web01 kernel: [52526.553112] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:05:48 nw-web01 systemd[1]: Started Session 6846 of user deploy.
+Dec 10 19:07:50 nw-db01 CRON[1005]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:11:57 nw-web01 postfix/smtpd[5456]: connect from mail.northwind.example[10.20.2.37]
+Dec 10 19:13:57 nw-db01 systemd[1]: Started Session 3419 of user m.patel.
+Dec 10 19:13:57 nw-web01 systemd[1]: Started Session 5882 of user m.patel.
+Dec 10 19:19:16 nw-db01 CRON[4744]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:20:31 nw-db01 kernel: [331123.373587] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:21:05 nw-web01 CRON[3272]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:25:11 nw-web01 CRON[5390]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:26:50 nw-db01 CRON[4669]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:27:06 nw-web01 CRON[2769]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:32:53 nw-web01 CRON[541]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:33:34 nw-db01 CRON[2972]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:36:48 nw-db01 kernel: [669720.180265] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:39:14 nw-web01 CRON[3692]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:40:04 nw-web01 kernel: [635343.927017] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:43:42 nw-db01 postfix/smtpd[1113]: connect from mail.northwind.example[10.20.2.131]
+Dec 10 19:44:26 nw-web01 kernel: [802013.305743] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:49:52 nw-web01 postfix/smtpd[850]: connect from mail.northwind.example[10.20.2.137]
+Dec 10 19:51:45 nw-db01 systemd[1]: Started Session 213 of user m.patel.
+Dec 10 19:54:21 nw-web01 CRON[2007]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:56:52 nw-db01 CRON[3192]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:59:32 nw-web01 kernel: [598949.513885] eth0: link up, 1000 Mbps, full duplex
+Dec 10 20:01:22 nw-db01 CRON[2859]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:01:38 nw-web01 CRON[3048]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:07:40 nw-db01 CRON[1321]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:08:46 nw-web01 CRON[2278]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:10:45 nw-web01 systemd[1]: Started Session 4996 of user m.patel.
+Dec 10 20:14:16 nw-db01 systemd[1]: Started Session 4705 of user m.patel.
+Dec 10 20:15:51 nw-db01 postfix/smtpd[3397]: connect from mail.northwind.example[10.20.2.179]
+Dec 10 20:16:25 nw-web01 CRON[1680]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:19:15 nw-web01 postfix/smtpd[1425]: connect from mail.northwind.example[10.20.2.100]
+Dec 10 20:22:05 nw-db01 systemd[1]: Started Session 1854 of user m.patel.
+Dec 10 20:26:39 nw-db01 postfix/smtpd[5194]: connect from mail.northwind.example[10.20.2.198]
+Dec 10 20:26:46 nw-web01 CRON[2132]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:28:54 nw-web01 postfix/smtpd[4083]: connect from mail.northwind.example[10.20.2.132]
+Dec 10 20:32:55 nw-db01 CRON[5195]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:35:39 nw-web01 systemd[1]: Started Session 8306 of user m.patel.
+Dec 10 20:36:35 nw-web01 kernel: [256324.813046] eth0: link up, 1000 Mbps, full duplex
+Dec 10 20:38:17 nw-db01 CRON[2353]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:41:56 nw-web01 CRON[1844]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:43:31 nw-db01 CRON[863]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:47:33 nw-db01 CRON[1274]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:48:05 nw-web01 CRON[1067]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:52:59 nw-web01 kernel: [454027.219237] eth0: link up, 1000 Mbps, full duplex
+Dec 10 20:56:37 nw-web01 systemd[1]: Started Session 8493 of user deploy.
+Dec 10 20:57:37 nw-db01 systemd[1]: Started Session 4627 of user deploy.
+Dec 10 20:59:17 nw-web01 CRON[3316]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:01:52 nw-db01 CRON[2196]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:04:04 nw-db01 CRON[4059]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:05:51 nw-web01 CRON[3045]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:07:25 nw-web01 kernel: [839046.414427] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:10:09 nw-db01 systemd[1]: Started Session 1190 of user m.patel.
+Dec 10 21:14:05 nw-web01 CRON[2098]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:14:15 nw-db01 CRON[4200]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:18:46 nw-web01 kernel: [206144.763292] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:21:28 nw-web01 kernel: [458234.961919] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:23:27 nw-db01 CRON[1246]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:25:28 nw-web01 CRON[4972]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:28:50 nw-db01 CRON[777]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:30:31 nw-web01 postfix/smtpd[4822]: connect from mail.northwind.example[10.20.2.58]
+Dec 10 21:32:45 nw-web01 kernel: [391964.541224] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:33:19 nw-db01 CRON[2136]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:38:51 nw-db01 CRON[1906]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:40:03 nw-web01 systemd[1]: Started Session 3840 of user deploy.
+Dec 10 21:41:55 nw-web01 postfix/smtpd[4204]: connect from mail.northwind.example[10.20.2.148]
+Dec 10 21:45:25 nw-db01 CRON[3357]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:48:34 nw-web01 kernel: [817047.520810] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:50:56 nw-db01 postfix/smtpd[4400]: connect from mail.northwind.example[10.20.2.83]
+Dec 10 21:52:58 nw-web01 CRON[3200]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:54:05 nw-db01 systemd[1]: Started Session 116 of user deploy.
+Dec 10 21:55:41 nw-web01 systemd[1]: Started Session 5959 of user m.patel.
+Dec 10 21:57:26 nw-db01 CRON[3869]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:00:13 nw-web01 kernel: [479881.585646] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:03:13 nw-web01 systemd[1]: Started Session 7546 of user m.patel.
+Dec 10 22:04:45 nw-db01 CRON[1876]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:08:57 nw-web01 kernel: [124080.423290] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:09:54 nw-db01 systemd[1]: Started Session 1518 of user m.patel.
+Dec 10 22:14:36 nw-web01 kernel: [868723.328128] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:15:57 nw-db01 systemd[1]: Started Session 2611 of user m.patel.
+Dec 10 22:18:41 nw-web01 CRON[4635]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:21:59 nw-db01 CRON[1153]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:23:26 nw-web01 postfix/smtpd[2385]: connect from mail.northwind.example[10.20.2.193]
+Dec 10 22:25:35 nw-web01 kernel: [822800.439161] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:29:34 nw-db01 CRON[2643]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:30:09 nw-web01 CRON[692]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:32:59 nw-db01 CRON[860]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:33:16 nw-web01 postfix/smtpd[4557]: connect from mail.northwind.example[10.20.2.6]
+Dec 10 22:38:35 nw-web01 kernel: [594541.718435] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:40:14 nw-db01 systemd[1]: Started Session 5151 of user deploy.
+Dec 10 22:42:04 nw-db01 CRON[4158]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:44:17 nw-web01 CRON[2543]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:47:54 nw-db01 CRON[2615]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:49:50 nw-web01 postfix/smtpd[4959]: connect from mail.northwind.example[10.20.2.133]
+Dec 10 22:52:24 nw-web01 postfix/smtpd[2200]: connect from mail.northwind.example[10.20.2.161]
+Dec 10 22:55:06 nw-web01 systemd[1]: Started Session 2598 of user deploy.
+Dec 10 22:55:15 nw-db01 CRON[4245]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:57:41 nw-db01 postfix/smtpd[4230]: connect from mail.northwind.example[10.20.2.183]
+Dec 10 22:59:51 nw-web01 systemd[1]: Started Session 3618 of user m.patel.
+Dec 10 23:03:48 nw-db01 systemd[1]: Started Session 7287 of user deploy.
+Dec 10 23:07:10 nw-web01 systemd[1]: Started Session 6545 of user m.patel.
+Dec 10 23:10:14 nw-web01 CRON[4304]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:11:22 nw-db01 kernel: [37147.325299] eth0: link up, 1000 Mbps, full duplex
+Dec 10 23:15:02 nw-web01 CRON[3057]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:16:42 nw-db01 systemd[1]: Started Session 1539 of user m.patel.
+Dec 10 23:19:00 nw-web01 CRON[4209]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:22:26 nw-web01 CRON[5458]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:22:28 nw-db01 kernel: [234129.766079] eth0: link up, 1000 Mbps, full duplex
+Dec 10 23:27:37 nw-db01 CRON[3630]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:29:15 nw-web01 systemd[1]: Started Session 6621 of user deploy.
+Dec 10 23:30:21 nw-web01 systemd[1]: Started Session 3696 of user deploy.
+Dec 10 23:34:29 nw-db01 systemd[1]: Started Session 5158 of user m.patel.
+Dec 10 23:37:16 nw-db01 CRON[4016]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:38:00 nw-web01 CRON[1404]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:40:39 nw-web01 CRON[3322]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:41:34 nw-db01 systemd[1]: Started Session 8486 of user m.patel.
+Dec 10 23:42:45 nw-web01 CRON[3813]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:49:22 nw-web01 CRON[4173]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:49:55 nw-db01 systemd[1]: Started Session 4799 of user m.patel.
+Dec 10 23:53:44 nw-web01 systemd[1]: Started Session 6781 of user m.patel.
+Dec 10 23:54:41 nw-db01 CRON[1944]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:56:38 nw-db01 systemd[1]: Started Session 9878 of user m.patel.
+Dec 10 23:56:57 nw-web01 systemd[1]: Started Session 9003 of user m.patel.
+Dec 11 00:02:36 nw-web01 systemd[1]: Started Session 7258 of user m.patel.
+Dec 11 00:05:30 nw-db01 CRON[1158]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:06:28 nw-web01 CRON[1452]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:10:05 nw-web01 CRON[5142]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:11:03 nw-db01 CRON[3355]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:14:58 nw-web01 systemd[1]: Started Session 8275 of user m.patel.
+Dec 11 00:17:13 nw-db01 CRON[4792]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:19:35 nw-db01 kernel: [874107.622999] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:19:56 nw-web01 kernel: [871733.782779] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:22:21 nw-web01 postfix/smtpd[5157]: connect from mail.northwind.example[10.20.2.139]
+Dec 11 00:27:21 nw-web01 systemd[1]: Started Session 4119 of user deploy.
+Dec 11 00:27:40 nw-db01 systemd[1]: Started Session 4192 of user m.patel.
+Dec 11 00:30:19 nw-web01 kernel: [251919.115286] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:33:01 nw-db01 kernel: [78527.426100] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:36:49 nw-web01 CRON[4265]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:38:44 nw-db01 systemd[1]: Started Session 2115 of user deploy.
+Dec 11 00:40:42 nw-db01 CRON[1680]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:41:01 nw-web01 CRON[4856]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:44:25 nw-web01 postfix/smtpd[3593]: connect from mail.northwind.example[10.20.2.69]
+Dec 11 00:47:14 nw-db01 CRON[4997]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:48:51 nw-web01 kernel: [98339.133267] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:54:40 nw-web01 CRON[1938]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:55:32 nw-db01 systemd[1]: Started Session 1683 of user m.patel.
+Dec 11 00:57:19 nw-web01 CRON[4651]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:00:50 nw-db01 postfix/smtpd[4856]: connect from mail.northwind.example[10.20.2.102]
+Dec 11 01:01:50 nw-db01 systemd[1]: Started Session 7711 of user deploy.
+Dec 11 01:04:07 nw-web01 CRON[4722]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:07:14 nw-db01 CRON[4773]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:07:55 nw-web01 CRON[5419]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:12:05 nw-web01 CRON[3657]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:13:58 nw-db01 kernel: [747913.926830] eth0: link up, 1000 Mbps, full duplex
+Dec 11 01:15:37 nw-web01 CRON[2360]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:19:13 nw-web01 CRON[2047]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:20:04 nw-db01 systemd[1]: Started Session 7421 of user m.patel.
+Dec 11 01:23:18 nw-web01 CRON[5092]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:27:25 nw-db01 kernel: [669887.319624] eth0: link up, 1000 Mbps, full duplex
+Dec 11 01:30:22 nw-web01 postfix/smtpd[1782]: connect from mail.northwind.example[10.20.2.135]
+Dec 11 01:31:54 nw-db01 CRON[2301]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:34:44 nw-web01 CRON[4136]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:35:25 nw-db01 CRON[2223]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:38:37 nw-web01 CRON[755]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:39:34 nw-db01 CRON[3505]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:42:08 nw-web01 systemd[1]: Started Session 1090 of user deploy.
+Dec 11 01:45:09 nw-db01 CRON[3606]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:47:56 nw-web01 CRON[3310]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:50:35 nw-web01 CRON[1715]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:52:36 nw-db01 CRON[1166]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:54:31 nw-web01 systemd[1]: Started Session 7268 of user m.patel.
+Dec 11 01:57:40 nw-web01 systemd[1]: Started Session 8759 of user m.patel.
+Dec 11 01:59:21 nw-db01 systemd[1]: Started Session 2725 of user m.patel.
+Dec 11 02:01:06 nw-web01 CRON[3012]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:04:26 nw-db01 systemd[1]: Started Session 2917 of user deploy.
+Dec 11 02:09:29 nw-web01 CRON[1633]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:11:28 nw-db01 systemd[1]: Started Session 7012 of user m.patel.
+Dec 11 02:11:39 nw-web01 CRON[4186]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:15:09 nw-db01 systemd[1]: Started Session 5610 of user m.patel.
+Dec 11 02:16:55 nw-web01 systemd[1]: Started Session 6194 of user m.patel.
+Dec 11 02:18:58 nw-web01 systemd[1]: Started Session 3147 of user m.patel.
+Dec 11 02:19:35 nw-db01 CRON[587]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:22:56 nw-web01 CRON[1201]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:23:47 nw-db01 CRON[2735]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:30:46 nw-web01 systemd[1]: Started Session 4860 of user m.patel.
+Dec 11 02:31:50 nw-db01 systemd[1]: Started Session 9035 of user m.patel.
+Dec 11 02:33:49 nw-db01 CRON[847]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:34:54 nw-web01 CRON[3150]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:38:12 nw-web01 kernel: [840862.066286] eth0: link up, 1000 Mbps, full duplex
+Dec 11 02:42:23 nw-db01 CRON[3805]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:43:30 nw-web01 CRON[2214]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:44:22 nw-db01 CRON[1757]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:45:29 nw-web01 CRON[4737]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:49:50 nw-web01 kernel: [760216.942150] eth0: link up, 1000 Mbps, full duplex
+Dec 11 02:50:21 nw-db01 CRON[4168]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:57:15 nw-web01 kernel: [389437.377661] eth0: link up, 1000 Mbps, full duplex
+Dec 11 02:57:50 nw-db01 CRON[2553]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:59:34 nw-web01 CRON[4662]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:00:50 nw-db01 kernel: [24906.331512] eth0: link up, 1000 Mbps, full duplex
+Dec 11 03:05:45 nw-web01 systemd[1]: Started Session 5389 of user deploy.
+Dec 11 03:08:37 nw-web01 systemd[1]: Started Session 1402 of user m.patel.
+Dec 11 03:09:06 nw-db01 CRON[2556]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:11:20 nw-db01 CRON[2272]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:14:35 nw-web01 CRON[2475]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:14:42 nw-web01 CRON[1303]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:18:14 nw-db01 CRON[1429]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:20:03 nw-web01 postfix/smtpd[3756]: connect from mail.northwind.example[10.20.2.15]
+Dec 11 03:23:31 nw-web01 CRON[2192]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:25:53 nw-db01 systemd[1]: Started Session 9687 of user deploy.
+Dec 11 03:28:06 nw-db01 systemd[1]: Started Session 5206 of user m.patel.
+Dec 11 03:31:11 nw-web01 systemd[1]: Started Session 9992 of user deploy.
+Dec 11 03:32:24 nw-web01 postfix/smtpd[4646]: connect from mail.northwind.example[10.20.2.83]
+Dec 11 03:33:22 nw-db01 systemd[1]: Started Session 5833 of user m.patel.
+Dec 11 03:39:46 nw-web01 systemd[1]: Started Session 2197 of user deploy.
+Dec 11 03:41:30 nw-db01 CRON[1819]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:42:27 nw-web01 kernel: [51495.376412] eth0: link up, 1000 Mbps, full duplex
+Dec 11 03:45:23 nw-web01 CRON[5122]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:48:35 nw-db01 CRON[3662]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:50:52 nw-web01 systemd[1]: Started Session 9345 of user m.patel.
+Dec 11 03:51:24 nw-db01 systemd[1]: Started Session 4775 of user deploy.
+Dec 11 03:56:12 nw-db01 systemd[1]: Started Session 837 of user deploy.
+Dec 11 03:57:28 nw-web01 postfix/smtpd[1018]: connect from mail.northwind.example[10.20.2.28]
+Dec 11 03:58:58 nw-web01 systemd[1]: Started Session 3920 of user m.patel.
+Dec 11 04:01:37 nw-db01 systemd[1]: Started Session 1877 of user deploy.
+Dec 11 04:03:03 nw-web01 systemd[1]: Started Session 7131 of user m.patel.
+Dec 11 04:06:54 nw-web01 systemd[1]: Started Session 3803 of user deploy.
+Dec 11 04:09:48 nw-db01 CRON[5458]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:12:07 nw-web01 CRON[3315]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:13:46 nw-db01 systemd[1]: Started Session 8105 of user m.patel.
+Dec 11 04:18:21 nw-db01 CRON[4128]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:19:19 nw-web01 CRON[3473]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:20:22 nw-web01 CRON[2997]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:24:35 nw-db01 CRON[4169]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:27:29 nw-web01 CRON[5251]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:29:21 nw-web01 CRON[3898]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:30:29 nw-db01 postfix/smtpd[2735]: connect from mail.northwind.example[10.20.2.38]
+Dec 11 04:34:32 nw-web01 CRON[2496]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:34:48 nw-db01 postfix/smtpd[3601]: connect from mail.northwind.example[10.20.2.91]
+Dec 11 04:37:46 nw-web01 CRON[3571]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:42:28 nw-web01 systemd[1]: Started Session 3916 of user deploy.
+Dec 11 04:42:46 nw-db01 systemd[1]: Started Session 4413 of user m.patel.
+Dec 11 04:44:25 nw-db01 kernel: [747880.867888] eth0: link up, 1000 Mbps, full duplex
+Dec 11 04:48:15 nw-web01 systemd[1]: Started Session 237 of user deploy.
+Dec 11 04:52:48 nw-web01 kernel: [526638.163700] eth0: link up, 1000 Mbps, full duplex
+Dec 11 04:53:46 nw-db01 systemd[1]: Started Session 9865 of user m.patel.
+Dec 11 04:55:13 nw-db01 systemd[1]: Started Session 2618 of user deploy.
+Dec 11 04:56:51 nw-web01 postfix/smtpd[5213]: connect from mail.northwind.example[10.20.2.4]
+Dec 11 05:00:16 nw-web01 postfix/smtpd[1108]: connect from mail.northwind.example[10.20.2.22]
+Dec 11 05:00:20 nw-db01 CRON[2421]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:04:12 nw-web01 postfix/smtpd[1583]: connect from mail.northwind.example[10.20.2.133]
+Dec 11 05:05:49 nw-db01 systemd[1]: Started Session 9159 of user deploy.
+Dec 11 05:10:20 nw-web01 CRON[1998]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:13:24 nw-db01 CRON[3187]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:14:01 nw-web01 kernel: [438204.627510] eth0: link up, 1000 Mbps, full duplex
+Dec 11 05:17:20 nw-web01 CRON[4391]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:18:39 nw-db01 systemd[1]: Started Session 1144 of user m.patel.
+Dec 11 05:22:22 nw-db01 CRON[2010]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:23:32 nw-web01 kernel: [108899.739057] eth0: link up, 1000 Mbps, full duplex
+Dec 11 05:27:01 nw-db01 postfix/smtpd[5047]: connect from mail.northwind.example[10.20.2.108]
+Dec 11 05:27:54 nw-web01 kernel: [230887.949210] eth0: link up, 1000 Mbps, full duplex
+Dec 11 05:30:37 nw-web01 systemd[1]: Started Session 355 of user deploy.
+Dec 11 05:35:53 nw-db01 CRON[2823]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:36:39 nw-web01 systemd[1]: Started Session 6570 of user m.patel.
+Dec 11 05:38:38 nw-web01 kernel: [717785.485953] eth0: link up, 1000 Mbps, full duplex
+Dec 11 05:40:00 nw-db01 CRON[2768]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:46:12 nw-web01 systemd[1]: Started Session 4257 of user deploy.
+Dec 11 05:47:44 nw-db01 CRON[3840]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:50:40 nw-web01 CRON[1721]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:52:34 nw-web01 CRON[4418]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:52:34 nw-db01 postfix/smtpd[3155]: connect from mail.northwind.example[10.20.2.66]
+Dec 11 05:58:46 nw-web01 systemd[1]: Started Session 8376 of user deploy.
+Dec 11 05:58:47 nw-db01 systemd[1]: Started Session 426 of user m.patel.
+Dec 11 06:02:06 nw-web01 CRON[1872]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:03:26 nw-db01 postfix/smtpd[3312]: connect from mail.northwind.example[10.20.2.180]
+Dec 11 06:05:51 nw-web01 CRON[1384]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:08:53 nw-db01 CRON[2506]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:10:30 nw-web01 CRON[2287]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:14:31 nw-web01 systemd[1]: Started Session 2216 of user m.patel.
+Dec 11 06:15:12 nw-db01 CRON[4168]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:17:02 nw-web01 postfix/smtpd[1663]: connect from mail.northwind.example[10.20.2.81]
+Dec 11 06:20:09 nw-db01 CRON[2807]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:22:49 nw-db01 postfix/smtpd[4331]: connect from mail.northwind.example[10.20.2.7]
+Dec 11 06:23:18 nw-web01 CRON[1954]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:28:05 nw-web01 CRON[2075]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:30:38 nw-db01 systemd[1]: Started Session 5105 of user m.patel.
+Dec 11 06:32:03 nw-db01 systemd[1]: Started Session 3541 of user m.patel.
+Dec 11 06:32:36 nw-web01 CRON[4181]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:34:17 nw-web01 kernel: [617391.309257] eth0: link up, 1000 Mbps, full duplex
+Dec 11 06:38:40 nw-web01 kernel: [289879.251092] eth0: link up, 1000 Mbps, full duplex
+Dec 11 06:39:51 nw-db01 CRON[3982]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:45:11 nw-db01 systemd[1]: Started Session 4407 of user deploy.
+Dec 11 06:45:55 nw-web01 systemd[1]: Started Session 5431 of user deploy.
+Dec 11 06:47:14 nw-web01 postfix/smtpd[4188]: connect from mail.northwind.example[10.20.2.73]
+Dec 11 06:49:00 nw-db01 systemd[1]: Started Session 3288 of user deploy.
+Dec 11 06:53:39 nw-db01 postfix/smtpd[3122]: connect from mail.northwind.example[10.20.2.126]
+Dec 11 06:53:44 nw-web01 kernel: [574584.414176] eth0: link up, 1000 Mbps, full duplex
+Dec 11 06:59:47 nw-web01 systemd[1]: Started Session 2423 of user deploy.
+Dec 11 07:00:32 nw-db01 systemd[1]: Started Session 6409 of user m.patel.
+Dec 11 07:01:09 nw-web01 systemd[1]: Started Session 5529 of user deploy.
+Dec 11 07:04:20 nw-web01 CRON[4839]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:06:33 nw-db01 CRON[4721]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:10:49 nw-web01 kernel: [691752.593502] eth0: link up, 1000 Mbps, full duplex
+Dec 11 07:14:36 nw-db01 CRON[4234]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:17:15 nw-web01 systemd[1]: Started Session 1091 of user deploy.
+Dec 11 07:19:02 nw-db01 systemd[1]: Started Session 431 of user m.patel.
+Dec 11 07:20:23 nw-web01 systemd[1]: Started Session 669 of user deploy.
+Dec 11 07:21:50 nw-web01 CRON[696]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:22:04 nw-db01 systemd[1]: Started Session 9663 of user deploy.
+Dec 11 07:27:17 nw-db01 CRON[3052]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:28:23 nw-web01 CRON[3666]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:34:30 nw-web01 kernel: [680181.551029] eth0: link up, 1000 Mbps, full duplex
+Dec 11 07:35:14 nw-web01 systemd[1]: Started Session 7352 of user m.patel.
+Dec 11 07:36:24 nw-db01 kernel: [183946.561053] eth0: link up, 1000 Mbps, full duplex
+Dec 11 07:40:05 nw-web01 CRON[1488]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:40:20 nw-db01 postfix/smtpd[3023]: connect from mail.northwind.example[10.20.2.62]
+Dec 11 07:43:16 nw-db01 postfix/smtpd[1738]: connect from mail.northwind.example[10.20.2.112]
+Dec 11 07:44:10 nw-web01 CRON[3902]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:49:27 nw-web01 CRON[5348]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:51:32 nw-db01 systemd[1]: Started Session 3420 of user deploy.
+Dec 11 07:53:48 nw-web01 systemd[1]: Started Session 3735 of user m.patel.
+Dec 11 07:56:32 nw-db01 postfix/smtpd[1520]: connect from mail.northwind.example[10.20.2.24]
+Dec 11 07:58:09 nw-web01 kernel: [653846.365662] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:02:49 nw-db01 kernel: [488104.385774] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:03:07 nw-web01 kernel: [13088.490052] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:08:33 nw-db01 CRON[3903]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:08:49 nw-web01 CRON[5424]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:10:13 nw-db01 kernel: [810933.798947] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:13:13 nw-web01 CRON[4125]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:16:58 nw-web01 CRON[4457]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:17:12 nw-db01 CRON[4334]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:20:30 nw-web01 CRON[2486]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:24:00 nw-web01 postfix/smtpd[4964]: connect from mail.northwind.example[10.20.2.78]
+Dec 11 08:24:29 nw-db01 postfix/smtpd[4544]: connect from mail.northwind.example[10.20.2.137]
+Dec 11 08:25:57 nw-db01 CRON[977]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:27:27 nw-web01 kernel: [628759.694357] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:31:10 nw-db01 CRON[4469]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:34:38 nw-web01 kernel: [685700.549678] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:36:45 nw-web01 postfix/smtpd[2625]: connect from mail.northwind.example[10.20.2.12]
+Dec 11 08:39:21 nw-db01 CRON[2780]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:41:15 nw-web01 CRON[996]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:46:44 nw-db01 CRON[2400]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:47:39 nw-web01 systemd[1]: Started Session 6646 of user deploy.
+Dec 11 08:48:47 nw-db01 postfix/smtpd[4663]: connect from mail.northwind.example[10.20.2.86]
+Dec 11 08:51:21 nw-web01 CRON[3253]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:55:11 nw-web01 CRON[2751]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:56:40 nw-db01 systemd[1]: Started Session 923 of user m.patel.
+Dec 11 08:58:00 nw-db01 systemd[1]: Started Session 6351 of user deploy.
+Dec 11 08:58:51 nw-web01 systemd[1]: Started Session 4319 of user m.patel.
+Dec 11 09:03:43 nw-web01 CRON[735]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:08:06 nw-web01 postfix/smtpd[2798]: connect from mail.northwind.example[10.20.2.192]
+Dec 11 09:08:27 nw-db01 systemd[1]: Started Session 4222 of user deploy.
+Dec 11 09:11:09 nw-db01 CRON[2139]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:12:51 nw-web01 systemd[1]: Started Session 6339 of user deploy.
+Dec 11 09:14:27 nw-web01 CRON[540]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:15:17 nw-db01 CRON[1369]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:18:58 nw-web01 CRON[3906]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:22:44 nw-db01 CRON[3663]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:24:02 nw-web01 postfix/smtpd[896]: connect from mail.northwind.example[10.20.2.36]
+Dec 11 09:28:14 nw-db01 systemd[1]: Started Session 3903 of user m.patel.
+Dec 11 09:30:34 nw-web01 CRON[2691]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:31:37 nw-db01 CRON[805]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:32:45 nw-web01 kernel: [662658.958732] eth0: link up, 1000 Mbps, full duplex
+Dec 11 09:37:48 nw-db01 kernel: [841495.867459] eth0: link up, 1000 Mbps, full duplex
+Dec 11 09:38:47 nw-web01 CRON[5455]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:41:50 nw-db01 postfix/smtpd[3717]: connect from mail.northwind.example[10.20.2.11]
+Dec 11 09:44:02 nw-web01 postfix/smtpd[4863]: connect from mail.northwind.example[10.20.2.137]
+Dec 11 09:47:14 nw-web01 CRON[2578]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:49:35 nw-db01 CRON[4793]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:50:06 nw-web01 CRON[823]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:52:42 nw-db01 systemd[1]: Started Session 4981 of user deploy.
+Dec 11 09:54:32 nw-web01 postfix/smtpd[4803]: connect from mail.northwind.example[10.20.2.187]
+Dec 11 10:01:05 nw-web01 CRON[3292]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:02:07 nw-web01 kernel: [687753.709088] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:02:16 nw-db01 CRON[5313]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:05:13 nw-db01 CRON[1166]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:07:14 nw-web01 systemd[1]: Started Session 620 of user deploy.
+Dec 11 10:10:42 nw-db01 CRON[4638]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:14:54 nw-web01 CRON[5000]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:17:50 nw-db01 CRON[1075]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:18:51 nw-web01 postfix/smtpd[5391]: connect from mail.northwind.example[10.20.2.12]
+Dec 11 10:19:26 nw-web01 CRON[2248]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:22:24 nw-db01 CRON[5171]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:25:48 nw-web01 systemd[1]: Started Session 2214 of user deploy.
+Dec 11 10:27:59 nw-db01 kernel: [636691.066953] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:30:20 nw-web01 CRON[4200]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:34:42 nw-db01 kernel: [843737.385112] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:36:36 nw-web01 postfix/smtpd[5042]: connect from mail.northwind.example[10.20.2.51]
+Dec 11 10:38:18 nw-db01 CRON[2482]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:40:56 nw-web01 kernel: [299881.982328] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:42:16 nw-db01 systemd[1]: Started Session 3390 of user m.patel.
+Dec 11 10:45:03 nw-web01 systemd[1]: Started Session 3018 of user m.patel.
+Dec 11 10:45:25 nw-web01 CRON[1621]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:49:03 nw-db01 systemd[1]: Started Session 1110 of user m.patel.
+Dec 11 10:51:29 nw-web01 kernel: [126983.129219] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:51:59 nw-db01 systemd[1]: Started Session 9133 of user deploy.
+Dec 11 10:54:44 nw-web01 systemd[1]: Started Session 9847 of user deploy.
+Dec 11 10:59:20 nw-web01 systemd[1]: Started Session 5870 of user m.patel.
+Dec 11 11:01:59 nw-db01 CRON[1435]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:05:34 nw-web01 CRON[3228]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:06:36 nw-db01 CRON[3555]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:08:26 nw-db01 postfix/smtpd[4946]: connect from mail.northwind.example[10.20.2.196]
+Dec 11 11:08:54 nw-web01 CRON[533]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:14:11 nw-web01 kernel: [704714.350379] eth0: link up, 1000 Mbps, full duplex
+Dec 11 11:15:07 nw-db01 postfix/smtpd[1264]: connect from mail.northwind.example[10.20.2.125]
+Dec 11 11:16:15 nw-web01 kernel: [612137.308190] eth0: link up, 1000 Mbps, full duplex
+Dec 11 11:18:28 nw-db01 CRON[4374]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:23:43 nw-web01 kernel: [536257.269630] eth0: link up, 1000 Mbps, full duplex
+Dec 11 11:25:09 nw-db01 systemd[1]: Started Session 6230 of user m.patel.
+Dec 11 11:26:37 nw-web01 CRON[1822]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:31:16 nw-web01 CRON[5070]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:33:59 nw-db01 systemd[1]: Started Session 3969 of user deploy.
+Dec 11 11:34:41 nw-web01 postfix/smtpd[2894]: connect from mail.northwind.example[10.20.2.112]
+Dec 11 11:39:59 nw-db01 kernel: [872158.292840] eth0: link up, 1000 Mbps, full duplex
+Dec 11 11:40:54 nw-web01 kernel: [571035.172878] eth0: link up, 1000 Mbps, full duplex
+Dec 11 11:42:52 nw-web01 CRON[5331]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:42:52 nw-db01 postfix/smtpd[4775]: connect from mail.northwind.example[10.20.2.63]
+Dec 11 11:47:01 nw-db01 CRON[5246]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:48:01 nw-web01 CRON[2758]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:51:12 nw-web01 systemd[1]: Started Session 9626 of user m.patel.
+Dec 11 11:55:15 nw-db01 postfix/smtpd[1320]: connect from mail.northwind.example[10.20.2.2]
+Dec 11 11:57:41 nw-db01 CRON[873]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:58:24 nw-web01 CRON[1101]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:59:09 nw-web01 CRON[2194]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:04:48 nw-web01 systemd[1]: Started Session 5495 of user deploy.
+Dec 11 12:06:33 nw-db01 systemd[1]: Started Session 4469 of user m.patel.
+Dec 11 12:08:18 nw-web01 postfix/smtpd[1441]: connect from mail.northwind.example[10.20.2.64]
+Dec 11 12:09:13 nw-db01 systemd[1]: Started Session 9510 of user m.patel.
+Dec 11 12:14:54 nw-db01 CRON[4168]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:15:54 nw-web01 CRON[814]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:18:59 nw-web01 CRON[3190]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:19:52 nw-db01 systemd[1]: Started Session 5946 of user m.patel.
+Dec 11 12:22:46 nw-web01 systemd[1]: Started Session 2019 of user m.patel.
+Dec 11 12:25:46 nw-web01 systemd[1]: Started Session 8840 of user m.patel.
+Dec 11 12:26:55 nw-db01 CRON[1475]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:29:30 nw-web01 kernel: [897228.259148] eth0: link up, 1000 Mbps, full duplex
+Dec 11 12:30:01 nw-db01 systemd[1]: Started Session 4469 of user m.patel.
+Dec 11 12:34:57 nw-web01 systemd[1]: Started Session 8778 of user m.patel.
+Dec 11 12:37:27 nw-db01 CRON[4480]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:40:30 nw-db01 CRON[4547]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:40:40 nw-web01 kernel: [202633.660219] eth0: link up, 1000 Mbps, full duplex
+Dec 11 12:44:29 nw-web01 CRON[4250]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:47:24 nw-web01 systemd[1]: Started Session 6505 of user m.patel.
+Dec 11 12:50:22 nw-db01 systemd[1]: Started Session 1485 of user m.patel.
+Dec 11 12:54:22 nw-db01 kernel: [583980.222236] eth0: link up, 1000 Mbps, full duplex
+Dec 11 12:54:26 nw-web01 postfix/smtpd[4220]: connect from mail.northwind.example[10.20.2.46]
+Dec 11 12:56:17 nw-web01 CRON[1515]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:01:01 nw-db01 CRON[3359]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:01:24 nw-web01 systemd[1]: Started Session 7046 of user m.patel.
+Dec 11 13:03:37 nw-db01 systemd[1]: Started Session 2564 of user deploy.
+Dec 11 13:07:32 nw-web01 systemd[1]: Started Session 5112 of user m.patel.
+Dec 11 13:09:10 nw-web01 CRON[5374]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:09:41 nw-db01 kernel: [604302.326536] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:15:21 nw-web01 CRON[2981]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:15:25 nw-db01 postfix/smtpd[3600]: connect from mail.northwind.example[10.20.2.168]
+Dec 11 13:18:44 nw-db01 CRON[903]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:21:07 nw-web01 kernel: [634715.083699] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:23:57 nw-web01 CRON[1927]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:25:10 nw-db01 postfix/smtpd[1119]: connect from mail.northwind.example[10.20.2.81]
+Dec 11 13:25:42 nw-web01 kernel: [532193.481446] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:28:29 nw-db01 CRON[1572]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:32:42 nw-web01 systemd[1]: Started Session 2601 of user deploy.
+Dec 11 13:33:52 nw-db01 CRON[1048]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:35:27 nw-web01 CRON[1835]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:40:12 nw-db01 systemd[1]: Started Session 6326 of user deploy.
+Dec 11 13:41:40 nw-web01 kernel: [836930.405366] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:44:09 nw-web01 systemd[1]: Started Session 6745 of user m.patel.
+Dec 11 13:47:35 nw-db01 systemd[1]: Started Session 3604 of user m.patel.
+Dec 11 13:47:43 nw-web01 postfix/smtpd[613]: connect from mail.northwind.example[10.20.2.149]
+Dec 11 13:52:14 nw-web01 CRON[1995]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:53:02 nw-db01 systemd[1]: Started Session 8998 of user m.patel.
+Dec 11 13:57:55 nw-db01 CRON[941]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:59:55 nw-web01 CRON[2506]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:01:09 nw-db01 CRON[4496]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:04:21 nw-web01 CRON[2716]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:06:03 nw-web01 CRON[2576]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:07:49 nw-db01 systemd[1]: Started Session 5490 of user deploy.
+Dec 11 14:11:27 nw-web01 systemd[1]: Started Session 3072 of user m.patel.
+Dec 11 14:15:02 nw-db01 CRON[1348]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:17:19 nw-web01 kernel: [493020.714613] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:19:56 nw-db01 CRON[2039]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:21:44 nw-web01 systemd[1]: Started Session 9309 of user deploy.
+Dec 11 14:22:49 nw-web01 postfix/smtpd[4864]: connect from mail.northwind.example[10.20.2.112]
+Dec 11 14:23:09 nw-db01 CRON[1754]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:27:26 nw-web01 kernel: [503012.732805] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:30:53 nw-db01 kernel: [541471.853043] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:32:33 nw-web01 CRON[520]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:36:24 nw-db01 systemd[1]: Started Session 5265 of user deploy.
+Dec 11 14:37:34 nw-web01 CRON[2726]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:39:05 nw-db01 systemd[1]: Started Session 3794 of user m.patel.
+Dec 11 14:41:19 nw-web01 CRON[755]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:46:25 nw-web01 CRON[3837]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:48:45 nw-db01 systemd[1]: Started Session 1816 of user deploy.
+Dec 11 14:51:20 nw-db01 kernel: [786445.064564] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:51:48 nw-web01 kernel: [393497.263616] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:55:44 nw-web01 systemd[1]: Started Session 2306 of user deploy.
+Dec 11 14:59:43 nw-web01 systemd[1]: Started Session 696 of user m.patel.
+Dec 11 15:00:15 nw-db01 systemd[1]: Started Session 4561 of user deploy.
+Dec 11 15:04:42 nw-web01 kernel: [750673.109987] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:05:29 nw-db01 CRON[3767]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:08:19 nw-db01 CRON[4105]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:09:09 nw-web01 CRON[4067]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:12:56 nw-web01 CRON[2159]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:15:03 nw-web01 CRON[2596]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:15:43 nw-db01 kernel: [707041.689681] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:18:01 nw-db01 systemd[1]: Started Session 4098 of user deploy.
+Dec 11 15:20:06 nw-web01 kernel: [852232.539324] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:22:39 nw-db01 systemd[1]: Started Session 4224 of user m.patel.
+Dec 11 15:26:12 nw-web01 systemd[1]: Started Session 986 of user m.patel.
+Dec 11 15:29:03 nw-web01 systemd[1]: Started Session 7960 of user m.patel.
+Dec 11 15:32:22 nw-db01 CRON[4686]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:33:53 nw-web01 systemd[1]: Started Session 6065 of user m.patel.
+Dec 11 15:36:39 nw-db01 systemd[1]: Started Session 5331 of user deploy.
+Dec 11 15:36:51 nw-web01 kernel: [485577.422733] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:41:52 nw-db01 systemd[1]: Started Session 6423 of user m.patel.
+Dec 11 15:41:59 nw-web01 systemd[1]: Started Session 2766 of user deploy.
+Dec 11 15:48:12 nw-web01 systemd[1]: Started Session 5364 of user m.patel.
+Dec 11 15:48:53 nw-db01 systemd[1]: Started Session 3391 of user deploy.
+Dec 11 15:50:20 nw-db01 CRON[1222]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:52:04 nw-web01 CRON[2727]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:53:16 nw-web01 CRON[4383]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:56:34 nw-db01 systemd[1]: Started Session 2043 of user m.patel.
+Dec 11 15:57:54 nw-web01 CRON[4831]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:00:26 nw-db01 CRON[2979]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:03:17 nw-web01 kernel: [739168.777264] eth0: link up, 1000 Mbps, full duplex
+Dec 11 16:05:32 nw-db01 CRON[3844]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:09:58 nw-web01 CRON[4954]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:13:07 nw-web01 postfix/smtpd[722]: connect from mail.northwind.example[10.20.2.178]
+Dec 11 16:14:43 nw-db01 kernel: [736415.557841] eth0: link up, 1000 Mbps, full duplex
+Dec 11 16:17:35 nw-web01 CRON[910]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:18:12 nw-db01 systemd[1]: Started Session 4716 of user deploy.
+Dec 11 16:22:50 nw-web01 systemd[1]: Started Session 4971 of user deploy.
+Dec 11 16:23:59 nw-db01 CRON[4216]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:24:00 nw-web01 postfix/smtpd[3458]: connect from mail.northwind.example[10.20.2.65]
+Dec 11 16:28:20 nw-db01 CRON[1588]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:28:42 nw-web01 CRON[4875]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:36:08 nw-web01 postfix/smtpd[4845]: connect from mail.northwind.example[10.20.2.54]
+Dec 11 16:37:00 nw-db01 systemd[1]: Started Session 471 of user deploy.
+Dec 11 16:40:26 nw-web01 CRON[4961]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:41:22 nw-db01 CRON[511]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:41:32 nw-web01 postfix/smtpd[2347]: connect from mail.northwind.example[10.20.2.11]
+Dec 11 16:44:10 nw-db01 kernel: [195561.658340] eth0: link up, 1000 Mbps, full duplex
+Dec 11 16:45:59 nw-web01 CRON[1771]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:50:27 nw-web01 CRON[3930]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:51:31 nw-db01 systemd[1]: Started Session 952 of user deploy.
+Dec 11 16:55:08 nw-web01 CRON[3137]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:57:29 nw-db01 postfix/smtpd[653]: connect from mail.northwind.example[10.20.2.73]
+Dec 11 16:57:59 nw-web01 CRON[2608]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:00:51 nw-db01 CRON[5238]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:04:22 nw-web01 kernel: [489258.356051] eth0: link up, 1000 Mbps, full duplex
+Dec 11 17:07:19 nw-db01 CRON[5073]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:09:11 nw-web01 CRON[4795]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:11:38 nw-web01 systemd[1]: Started Session 6868 of user m.patel.
+Dec 11 17:15:40 nw-db01 systemd[1]: Started Session 3434 of user m.patel.
+Dec 11 17:16:59 nw-web01 CRON[1857]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:18:24 nw-db01 CRON[3671]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:21:50 nw-web01 systemd[1]: Started Session 9673 of user m.patel.
+Dec 11 17:22:20 nw-db01 CRON[719]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:25:54 nw-web01 CRON[2239]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:28:59 nw-web01 CRON[3467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:31:14 nw-db01 CRON[2838]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:33:53 nw-web01 CRON[1185]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:35:31 nw-db01 systemd[1]: Started Session 3109 of user m.patel.
+Dec 11 17:39:33 nw-web01 systemd[1]: Started Session 793 of user m.patel.
+Dec 11 17:39:51 nw-db01 systemd[1]: Started Session 2718 of user m.patel.
+Dec 11 17:42:22 nw-web01 CRON[2351]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:43:15 nw-db01 kernel: [150612.675894] eth0: link up, 1000 Mbps, full duplex
+Dec 11 17:49:02 nw-web01 systemd[1]: Started Session 7730 of user m.patel.
+Dec 11 17:51:48 nw-web01 kernel: [834337.391699] eth0: link up, 1000 Mbps, full duplex
+Dec 11 17:53:35 nw-db01 systemd[1]: Started Session 6018 of user m.patel.
+Dec 11 17:54:11 nw-db01 CRON[1206]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:57:21 nw-web01 systemd[1]: Started Session 6432 of user deploy.
+Dec 11 17:59:31 nw-web01 systemd[1]: Started Session 2382 of user deploy.
+Dec 11 18:03:12 nw-db01 CRON[5330]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:05:52 nw-web01 CRON[3823]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:07:17 nw-db01 systemd[1]: Started Session 3642 of user deploy.
+Dec 11 18:08:04 nw-web01 CRON[2729]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:14:50 nw-web01 kernel: [396683.723461] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:15:12 nw-db01 systemd[1]: Started Session 2647 of user m.patel.
+Dec 11 18:15:42 nw-db01 kernel: [283125.195544] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:16:45 nw-web01 kernel: [326729.374297] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:21:17 nw-web01 systemd[1]: Started Session 3002 of user m.patel.
+Dec 11 18:25:08 nw-db01 systemd[1]: Started Session 2074 of user m.patel.
+Dec 11 18:28:24 nw-web01 systemd[1]: Started Session 3675 of user deploy.
+Dec 11 18:29:53 nw-db01 CRON[1894]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:31:25 nw-web01 kernel: [398988.589600] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:34:34 nw-db01 kernel: [885382.738928] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:36:16 nw-web01 CRON[4496]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:39:52 nw-web01 postfix/smtpd[3597]: connect from mail.northwind.example[10.20.2.96]
+Dec 11 18:41:26 nw-db01 kernel: [596379.428332] eth0: link up, 1000 Mbps, full duplex
+Dec 11 18:43:51 nw-db01 postfix/smtpd[2782]: connect from mail.northwind.example[10.20.2.160]
+Dec 11 18:45:01 nw-web01 postfix/smtpd[5012]: connect from mail.northwind.example[10.20.2.178]
+Dec 11 18:47:19 nw-web01 CRON[4324]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:48:39 nw-db01 postfix/smtpd[4520]: connect from mail.northwind.example[10.20.2.43]
+Dec 11 18:51:30 nw-web01 systemd[1]: Started Session 204 of user m.patel.
+Dec 11 18:53:49 nw-db01 systemd[1]: Started Session 9498 of user deploy.
+Dec 11 18:55:25 nw-web01 kernel: [234445.093907] eth0: link up, 1000 Mbps, full duplex
+Dec 11 19:03:14 nw-web01 CRON[2293]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:03:32 nw-db01 systemd[1]: Started Session 3482 of user m.patel.
+Dec 11 19:05:00 nw-db01 CRON[4685]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:06:09 nw-web01 CRON[1096]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:09:07 nw-web01 CRON[3341]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:11:45 nw-db01 CRON[2747]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:15:26 nw-web01 CRON[3626]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:17:33 nw-db01 systemd[1]: Started Session 298 of user m.patel.
+Dec 11 19:19:02 nw-web01 CRON[2377]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:24:28 nw-db01 CRON[4197]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:25:14 nw-web01 kernel: [825824.556919] eth0: link up, 1000 Mbps, full duplex
+Dec 11 19:25:57 nw-web01 CRON[2623]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:28:16 nw-db01 CRON[4681]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:30:14 nw-web01 CRON[620]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:36:02 nw-db01 CRON[610]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:37:03 nw-web01 systemd[1]: Started Session 2484 of user m.patel.
+Dec 11 19:41:15 nw-db01 CRON[876]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:41:55 nw-web01 CRON[2790]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:42:25 nw-db01 kernel: [624311.176124] eth0: link up, 1000 Mbps, full duplex
+Dec 11 19:46:01 nw-web01 systemd[1]: Started Session 9954 of user m.patel.
+Dec 11 19:47:58 nw-db01 CRON[3487]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:48:20 nw-web01 CRON[2950]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:52:44 nw-web01 systemd[1]: Started Session 3738 of user deploy.
+Dec 11 19:54:55 nw-db01 systemd[1]: Started Session 7761 of user m.patel.
+Dec 11 19:58:39 nw-web01 CRON[700]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:59:08 nw-db01 systemd[1]: Started Session 4722 of user m.patel.
+Dec 11 20:01:46 nw-web01 CRON[2783]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:05:52 nw-db01 CRON[2803]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:07:14 nw-web01 systemd[1]: Started Session 9377 of user deploy.
+Dec 11 20:12:00 nw-web01 CRON[2550]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:12:25 nw-db01 systemd[1]: Started Session 8752 of user m.patel.
+Dec 11 20:13:27 nw-web01 systemd[1]: Started Session 3634 of user m.patel.
+Dec 11 20:18:31 nw-db01 postfix/smtpd[2249]: connect from mail.northwind.example[10.20.2.44]
+Dec 11 20:18:33 nw-web01 systemd[1]: Started Session 3011 of user deploy.
+Dec 11 20:23:28 nw-db01 kernel: [295570.087709] eth0: link up, 1000 Mbps, full duplex
+Dec 11 20:24:53 nw-web01 CRON[3388]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:29:56 nw-web01 CRON[4781]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:30:12 nw-db01 systemd[1]: Started Session 1634 of user m.patel.
+Dec 11 20:30:33 nw-web01 CRON[3242]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:35:59 nw-db01 systemd[1]: Started Session 4525 of user m.patel.
+Dec 11 20:37:17 nw-db01 CRON[5044]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:38:41 nw-web01 kernel: [525027.668242] eth0: link up, 1000 Mbps, full duplex
+Dec 11 20:41:31 nw-web01 CRON[1863]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:41:44 nw-db01 postfix/smtpd[1307]: connect from mail.northwind.example[10.20.2.85]
+Dec 11 20:43:29 nw-web01 CRON[4224]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:50:13 nw-db01 systemd[1]: Started Session 974 of user m.patel.
+Dec 11 20:51:22 nw-web01 postfix/smtpd[5427]: connect from mail.northwind.example[10.20.2.27]
+Dec 11 20:55:13 nw-db01 CRON[1336]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:55:59 nw-web01 kernel: [139500.281595] eth0: link up, 1000 Mbps, full duplex
+Dec 11 20:56:33 nw-web01 postfix/smtpd[2185]: connect from mail.northwind.example[10.20.2.144]
+Dec 11 21:01:08 nw-db01 systemd[1]: Started Session 6205 of user m.patel.
+Dec 11 21:03:49 nw-web01 postfix/smtpd[4991]: connect from mail.northwind.example[10.20.2.14]
+Dec 11 21:05:08 nw-db01 CRON[1753]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:06:14 nw-web01 CRON[2149]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:09:37 nw-web01 kernel: [63111.734001] eth0: link up, 1000 Mbps, full duplex
+Dec 11 21:13:02 nw-db01 systemd[1]: Started Session 3625 of user m.patel.
+Dec 11 21:14:25 nw-web01 CRON[4401]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:19:01 nw-db01 systemd[1]: Started Session 4352 of user deploy.
+Dec 11 21:19:50 nw-web01 CRON[1728]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:22:32 nw-db01 CRON[4181]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:22:59 nw-web01 systemd[1]: Started Session 9625 of user deploy.
+Dec 11 21:26:37 nw-db01 CRON[3705]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:27:54 nw-web01 systemd[1]: Started Session 2269 of user deploy.
+Dec 11 21:30:42 nw-db01 CRON[4450]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:33:54 nw-web01 postfix/smtpd[4171]: connect from mail.northwind.example[10.20.2.168]
+Dec 11 21:38:56 nw-web01 systemd[1]: Started Session 5524 of user deploy.
+Dec 11 21:40:09 nw-db01 systemd[1]: Started Session 6669 of user m.patel.
+Dec 11 21:42:48 nw-web01 CRON[1297]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:43:30 nw-db01 CRON[3600]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:44:48 nw-web01 kernel: [151152.933098] eth0: link up, 1000 Mbps, full duplex
+Dec 11 21:49:07 nw-web01 kernel: [287741.369349] eth0: link up, 1000 Mbps, full duplex
+Dec 11 21:50:33 nw-db01 postfix/smtpd[1383]: connect from mail.northwind.example[10.20.2.78]
+Dec 11 21:51:50 nw-db01 CRON[4682]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:52:40 nw-web01 systemd[1]: Started Session 3412 of user deploy.
+Dec 11 21:58:17 nw-web01 systemd[1]: Started Session 7796 of user m.patel.
+Dec 11 22:00:10 nw-db01 systemd[1]: Started Session 8304 of user m.patel.
+Dec 11 22:02:42 nw-db01 CRON[775]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:03:41 nw-web01 CRON[3229]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:07:46 nw-web01 systemd[1]: Started Session 2503 of user deploy.
+Dec 11 22:09:37 nw-db01 systemd[1]: Started Session 2120 of user m.patel.
+Dec 11 22:10:27 nw-web01 CRON[1580]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:15:11 nw-db01 CRON[1046]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:15:18 nw-web01 CRON[3113]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:21:27 nw-web01 CRON[4018]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:23:40 nw-db01 systemd[1]: Started Session 5234 of user m.patel.
+Dec 11 22:24:01 nw-web01 kernel: [223448.776943] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:26:11 nw-db01 CRON[4370]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:28:56 nw-web01 kernel: [617751.044866] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:31:41 nw-db01 systemd[1]: Started Session 2026 of user deploy.
+Dec 11 22:33:30 nw-web01 systemd[1]: Started Session 4074 of user m.patel.
+Dec 11 22:35:55 nw-db01 CRON[4226]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:37:35 nw-web01 systemd[1]: Started Session 4915 of user m.patel.
+Dec 11 22:40:26 nw-web01 kernel: [801992.125925] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:43:27 nw-db01 CRON[4489]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:45:51 nw-web01 CRON[4231]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:46:12 nw-db01 CRON[1094]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:51:33 nw-web01 systemd[1]: Started Session 9324 of user deploy.
+Dec 11 22:55:01 nw-db01 CRON[3497]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:55:35 nw-web01 kernel: [191000.383611] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:58:17 nw-web01 systemd[1]: Started Session 756 of user deploy.
+Dec 11 23:00:47 nw-db01 CRON[3277]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:02:30 nw-db01 postfix/smtpd[5429]: connect from mail.northwind.example[10.20.2.135]
+Dec 11 23:05:30 nw-web01 CRON[1251]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:06:43 nw-web01 CRON[5411]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:09:24 nw-db01 kernel: [81084.776985] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:11:26 nw-web01 systemd[1]: Started Session 334 of user m.patel.
+Dec 11 23:14:23 nw-db01 systemd[1]: Started Session 6803 of user deploy.
+Dec 11 23:16:31 nw-web01 systemd[1]: Started Session 4008 of user deploy.
+Dec 11 23:18:49 nw-db01 systemd[1]: Started Session 2645 of user deploy.
+Dec 11 23:21:57 nw-web01 kernel: [438658.437142] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:27:36 nw-web01 kernel: [192258.008281] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:27:45 nw-db01 CRON[2480]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:30:52 nw-web01 CRON[5081]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:33:19 nw-db01 systemd[1]: Started Session 8639 of user m.patel.
+Dec 11 23:34:24 nw-web01 systemd[1]: Started Session 1603 of user deploy.
+Dec 11 23:36:21 nw-db01 CRON[3922]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:38:33 nw-web01 CRON[5413]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:40:59 nw-db01 CRON[3599]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:44:58 nw-web01 kernel: [254340.996591] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:47:25 nw-web01 CRON[1509]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:49:37 nw-db01 kernel: [636162.866741] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:52:09 nw-web01 systemd[1]: Started Session 9674 of user m.patel.
+Dec 11 23:55:37 nw-db01 systemd[1]: Started Session 2767 of user m.patel.
+Dec 11 23:56:10 nw-web01 systemd[1]: Started Session 3681 of user m.patel.
+Dec 12 00:01:42 nw-db01 CRON[2367]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:02:28 nw-web01 CRON[2517]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:04:53 nw-db01 systemd[1]: Started Session 3022 of user deploy.
+Dec 12 00:05:08 nw-web01 CRON[5177]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:07:11 nw-db01 systemd[1]: Started Session 8622 of user deploy.
+Dec 12 00:08:30 nw-web01 kernel: [808941.419001] eth0: link up, 1000 Mbps, full duplex
+Dec 12 00:12:37 nw-web01 CRON[3857]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:15:41 nw-db01 systemd[1]: Started Session 3340 of user m.patel.
+Dec 12 00:18:33 nw-web01 kernel: [583226.450638] eth0: link up, 1000 Mbps, full duplex
+Dec 12 00:19:35 nw-db01 systemd[1]: Started Session 7035 of user deploy.
+Dec 12 00:23:27 nw-db01 kernel: [568025.299148] eth0: link up, 1000 Mbps, full duplex
+Dec 12 00:24:00 nw-web01 systemd[1]: Started Session 9878 of user deploy.
+Dec 12 00:25:20 nw-web01 CRON[640]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:30:09 nw-web01 postfix/smtpd[672]: connect from mail.northwind.example[10.20.2.27]
+Dec 12 00:33:02 nw-db01 CRON[995]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:34:46 nw-web01 systemd[1]: Started Session 2151 of user m.patel.
+Dec 12 00:35:23 nw-db01 CRON[874]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:39:44 nw-web01 CRON[522]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:40:15 nw-db01 systemd[1]: Started Session 253 of user m.patel.
+Dec 12 00:42:15 nw-web01 CRON[3168]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:45:36 nw-db01 CRON[3918]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:46:18 nw-web01 systemd[1]: Started Session 6498 of user m.patel.
+Dec 12 00:50:52 nw-web01 postfix/smtpd[2189]: connect from mail.northwind.example[10.20.2.174]
+Dec 12 00:51:44 nw-db01 CRON[3891]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:57:34 nw-web01 CRON[3075]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:58:50 nw-db01 kernel: [206898.999281] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:00:21 nw-web01 CRON[3242]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:04:54 nw-web01 CRON[4264]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:06:37 nw-db01 kernel: [294675.950105] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:09:04 nw-web01 CRON[2825]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:09:30 nw-db01 kernel: [35144.946768] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:12:05 nw-web01 postfix/smtpd[3734]: connect from mail.northwind.example[10.20.2.82]
+Dec 12 01:15:21 nw-db01 systemd[1]: Started Session 2675 of user m.patel.
+Dec 12 01:20:07 nw-web01 systemd[1]: Started Session 3545 of user m.patel.
+Dec 12 01:20:15 nw-db01 systemd[1]: Started Session 3192 of user deploy.
+Dec 12 01:24:18 nw-db01 systemd[1]: Started Session 5451 of user deploy.
+Dec 12 01:24:25 nw-web01 CRON[3772]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:25:52 nw-web01 systemd[1]: Started Session 2928 of user m.patel.
+Dec 12 01:31:59 nw-db01 kernel: [716464.927502] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:33:31 nw-web01 kernel: [634545.537364] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:36:56 nw-web01 systemd[1]: Started Session 1333 of user deploy.
+Dec 12 01:38:36 nw-db01 CRON[1503]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:39:54 nw-web01 systemd[1]: Started Session 4456 of user deploy.
+Dec 12 01:40:30 nw-db01 CRON[5497]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:43:10 nw-web01 CRON[5072]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:46:01 nw-db01 CRON[3615]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:47:44 nw-web01 CRON[1904]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:50:57 nw-db01 systemd[1]: Started Session 5944 of user m.patel.
+Dec 12 01:51:14 nw-web01 systemd[1]: Started Session 305 of user m.patel.
+Dec 12 01:55:45 nw-web01 CRON[2089]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:58:20 nw-db01 systemd[1]: Started Session 6236 of user m.patel.
+Dec 12 02:02:29 nw-db01 CRON[784]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:02:44 nw-web01 postfix/smtpd[2141]: connect from mail.northwind.example[10.20.2.125]
+Dec 12 02:06:21 nw-web01 postfix/smtpd[781]: connect from mail.northwind.example[10.20.2.179]
+Dec 12 02:09:44 nw-web01 CRON[1448]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:11:01 nw-db01 systemd[1]: Started Session 6781 of user m.patel.
+Dec 12 02:12:51 nw-db01 CRON[2121]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:16:46 nw-web01 systemd[1]: Started Session 9900 of user deploy.
+Dec 12 02:17:11 nw-db01 CRON[1266]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:19:43 nw-web01 CRON[4805]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:22:40 nw-web01 CRON[4015]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:27:04 nw-web01 CRON[3751]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:27:23 nw-db01 kernel: [516685.351573] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:28:08 nw-db01 CRON[1564]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:31:42 nw-web01 systemd[1]: Started Session 7953 of user m.patel.
+Dec 12 02:34:15 nw-web01 kernel: [888271.476460] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:37:37 nw-db01 postfix/smtpd[4760]: connect from mail.northwind.example[10.20.2.151]
+Dec 12 02:40:29 nw-db01 systemd[1]: Started Session 9180 of user deploy.
+Dec 12 02:42:40 nw-web01 systemd[1]: Started Session 4453 of user deploy.
+Dec 12 02:45:54 nw-db01 CRON[4887]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:45:58 nw-web01 CRON[3931]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:48:54 nw-web01 systemd[1]: Started Session 5965 of user m.patel.
+Dec 12 02:52:14 nw-web01 systemd[1]: Started Session 5273 of user deploy.
+Dec 12 02:53:17 nw-db01 CRON[3405]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:56:45 nw-db01 postfix/smtpd[4233]: connect from mail.northwind.example[10.20.2.157]
+Dec 12 02:59:44 nw-web01 postfix/smtpd[4025]: connect from mail.northwind.example[10.20.2.163]
+Dec 12 03:04:09 nw-db01 CRON[2391]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:04:17 nw-web01 systemd[1]: Started Session 303 of user m.patel.
+Dec 12 03:06:31 nw-web01 systemd[1]: Started Session 9028 of user deploy.
+Dec 12 03:10:27 nw-db01 CRON[3575]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:11:31 nw-web01 systemd[1]: Started Session 9239 of user m.patel.
+Dec 12 03:12:23 nw-db01 systemd[1]: Started Session 9557 of user deploy.
+Dec 12 03:14:12 nw-web01 CRON[2312]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:20:08 nw-db01 postfix/smtpd[3476]: connect from mail.northwind.example[10.20.2.145]
+Dec 12 03:21:43 nw-web01 CRON[2950]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:24:25 nw-web01 CRON[3140]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:26:09 nw-db01 systemd[1]: Started Session 4570 of user m.patel.
+Dec 12 03:28:50 nw-web01 CRON[1327]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:31:02 nw-web01 systemd[1]: Started Session 8746 of user m.patel.
+Dec 12 03:32:43 nw-db01 CRON[3600]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:36:17 nw-web01 CRON[4144]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:38:08 nw-db01 CRON[4068]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:42:07 nw-db01 postfix/smtpd[3291]: connect from mail.northwind.example[10.20.2.56]
+Dec 12 03:43:09 nw-web01 CRON[2619]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:47:19 nw-db01 systemd[1]: Started Session 5558 of user deploy.
+Dec 12 03:47:38 nw-web01 CRON[4870]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:48:02 nw-web01 systemd[1]: Started Session 9932 of user deploy.
+Dec 12 03:51:35 nw-db01 CRON[830]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:53:15 nw-web01 CRON[4039]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:57:59 nw-db01 kernel: [605197.465984] eth0: link up, 1000 Mbps, full duplex
+Dec 12 03:59:37 nw-web01 CRON[4662]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:04:46 nw-web01 systemd[1]: Started Session 4702 of user m.patel.
+Dec 12 04:04:51 nw-db01 systemd[1]: Started Session 9347 of user deploy.
+Dec 12 04:05:56 nw-web01 CRON[1124]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:09:08 nw-db01 CRON[2810]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:13:49 nw-web01 CRON[2545]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:13:57 nw-db01 CRON[4391]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:16:12 nw-web01 kernel: [283952.257734] eth0: link up, 1000 Mbps, full duplex
+Dec 12 04:17:20 nw-db01 postfix/smtpd[1995]: connect from mail.northwind.example[10.20.2.181]
+Dec 12 04:18:20 nw-web01 systemd[1]: Started Session 1439 of user deploy.
+Dec 12 04:22:17 nw-db01 systemd[1]: Started Session 8334 of user deploy.
+Dec 12 04:23:29 nw-web01 CRON[2154]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:28:21 nw-db01 systemd[1]: Started Session 2433 of user deploy.
+Dec 12 04:29:51 nw-web01 postfix/smtpd[1072]: connect from mail.northwind.example[10.20.2.165]
+Dec 12 04:34:14 nw-web01 CRON[802]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:36:23 nw-db01 CRON[3920]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:37:18 nw-web01 postfix/smtpd[3349]: connect from mail.northwind.example[10.20.2.122]
+Dec 12 04:38:39 nw-db01 CRON[2253]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:43:19 nw-web01 CRON[3171]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:44:56 nw-web01 kernel: [466188.365302] eth0: link up, 1000 Mbps, full duplex
+Dec 12 04:48:03 nw-db01 systemd[1]: Started Session 9725 of user deploy.
+Dec 12 04:48:46 nw-web01 CRON[3925]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:50:58 nw-db01 systemd[1]: Started Session 3567 of user deploy.
+Dec 12 04:54:58 nw-web01 systemd[1]: Started Session 7631 of user m.patel.
+Dec 12 04:57:37 nw-db01 systemd[1]: Started Session 8691 of user deploy.
+Dec 12 05:00:00 nw-web01 CRON[2291]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:03:51 nw-web01 CRON[943]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:04:12 nw-db01 CRON[3677]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:06:35 nw-db01 kernel: [573401.274436] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:09:36 nw-web01 systemd[1]: Started Session 8476 of user deploy.
+Dec 12 05:10:50 nw-web01 systemd[1]: Started Session 8928 of user deploy.
+Dec 12 05:14:44 nw-db01 CRON[2845]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:17:53 nw-web01 postfix/smtpd[4814]: connect from mail.northwind.example[10.20.2.136]
+Dec 12 05:19:37 nw-db01 postfix/smtpd[2878]: connect from mail.northwind.example[10.20.2.185]
+Dec 12 05:20:01 nw-web01 systemd[1]: Started Session 5843 of user deploy.
+Dec 12 05:25:16 nw-web01 postfix/smtpd[5298]: connect from mail.northwind.example[10.20.2.110]
+Dec 12 05:26:23 nw-db01 systemd[1]: Started Session 284 of user m.patel.
+Dec 12 05:28:45 nw-db01 systemd[1]: Started Session 1302 of user deploy.
+Dec 12 05:31:32 nw-web01 kernel: [18251.825255] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:35:43 nw-db01 postfix/smtpd[1812]: connect from mail.northwind.example[10.20.2.156]
+Dec 12 05:35:44 nw-web01 CRON[736]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:37:17 nw-web01 CRON[5292]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:40:58 nw-db01 kernel: [620823.663471] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:42:28 nw-web01 CRON[1449]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:43:15 nw-db01 systemd[1]: Started Session 1708 of user m.patel.
+Dec 12 05:47:29 nw-web01 postfix/smtpd[2552]: connect from mail.northwind.example[10.20.2.31]
+Dec 12 05:50:12 nw-web01 systemd[1]: Started Session 5529 of user m.patel.
+Dec 12 05:50:31 nw-db01 kernel: [143218.361409] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:56:51 nw-web01 CRON[1761]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:57:20 nw-db01 CRON[705]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:00:01 nw-db01 CRON[691]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:00:22 nw-web01 kernel: [384254.190286] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:05:19 nw-db01 CRON[3612]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:05:49 nw-web01 systemd[1]: Started Session 7049 of user deploy.
+Dec 12 06:09:14 nw-web01 CRON[4765]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:14:17 nw-web01 systemd[1]: Started Session 6206 of user deploy.
+Dec 12 06:15:08 nw-db01 kernel: [553184.251659] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:17:38 nw-web01 postfix/smtpd[5293]: connect from mail.northwind.example[10.20.2.100]
+Dec 12 06:19:22 nw-db01 systemd[1]: Started Session 1398 of user m.patel.
+Dec 12 06:23:21 nw-web01 systemd[1]: Started Session 7406 of user m.patel.
+Dec 12 06:25:15 nw-db01 kernel: [322148.358262] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:27:12 nw-db01 systemd[1]: Started Session 6547 of user m.patel.
+Dec 12 06:27:49 nw-web01 CRON[2789]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:30:56 nw-web01 CRON[2096]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:33:28 nw-db01 systemd[1]: Started Session 149 of user m.patel.
+Dec 12 06:34:09 nw-web01 systemd[1]: Started Session 8595 of user m.patel.
+Dec 12 06:36:54 nw-db01 kernel: [288284.444325] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:39:51 nw-web01 systemd[1]: Started Session 1937 of user deploy.
+Dec 12 06:45:12 nw-db01 postfix/smtpd[5378]: connect from mail.northwind.example[10.20.2.137]
+Dec 12 06:45:14 nw-web01 systemd[1]: Started Session 5842 of user deploy.
+Dec 12 06:49:00 nw-web01 systemd[1]: Started Session 4323 of user m.patel.
+Dec 12 06:49:56 nw-web01 systemd[1]: Started Session 8993 of user deploy.
+Dec 12 06:52:13 nw-db01 systemd[1]: Started Session 509 of user m.patel.
+Dec 12 06:53:58 nw-db01 systemd[1]: Started Session 5126 of user m.patel.
+Dec 12 06:57:29 nw-web01 systemd[1]: Started Session 3806 of user deploy.
+Dec 12 06:59:33 nw-web01 systemd[1]: Started Session 4900 of user m.patel.
+Dec 12 07:00:34 nw-db01 CRON[2383]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:04:28 nw-web01 CRON[2347]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:05:19 nw-db01 CRON[2234]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:10:26 nw-web01 postfix/smtpd[4056]: connect from mail.northwind.example[10.20.2.190]
+Dec 12 07:11:46 nw-db01 kernel: [496912.935516] eth0: link up, 1000 Mbps, full duplex
+Dec 12 07:14:48 nw-db01 kernel: [347225.436175] eth0: link up, 1000 Mbps, full duplex
+Dec 12 07:14:52 nw-web01 CRON[2103]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:20:07 nw-web01 CRON[2832]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:23:59 nw-web01 CRON[5016]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:24:15 nw-db01 CRON[4974]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:25:43 nw-web01 systemd[1]: Started Session 9540 of user deploy.
+Dec 12 07:28:09 nw-db01 CRON[1174]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:31:14 nw-web01 CRON[2333]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:31:39 nw-db01 CRON[3645]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:37:30 nw-web01 kernel: [642939.838750] eth0: link up, 1000 Mbps, full duplex
+Dec 12 07:40:09 nw-db01 kernel: [394402.013461] eth0: link up, 1000 Mbps, full duplex
+Dec 12 07:41:36 nw-web01 CRON[5211]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:43:16 nw-web01 systemd[1]: Started Session 501 of user m.patel.
+Dec 12 07:46:25 nw-web01 CRON[556]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:46:26 nw-db01 postfix/smtpd[2465]: connect from mail.northwind.example[10.20.2.111]
+Dec 12 07:50:31 nw-db01 systemd[1]: Started Session 9258 of user deploy.
+Dec 12 07:53:56 nw-web01 CRON[1796]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:57:25 nw-db01 systemd[1]: Started Session 6227 of user m.patel.
+Dec 12 07:57:46 nw-web01 systemd[1]: Started Session 2876 of user deploy.
+Dec 12 08:00:34 nw-web01 CRON[1273]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:01:16 nw-db01 kernel: [780597.608294] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:07:38 nw-web01 CRON[5116]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:08:20 nw-db01 CRON[3274]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:09:13 nw-db01 CRON[2241]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:09:15 nw-web01 systemd[1]: Started Session 8754 of user deploy.
+Dec 12 08:12:32 nw-web01 CRON[1217]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:17:35 nw-db01 CRON[740]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:19:43 nw-web01 CRON[4256]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:21:41 nw-web01 postfix/smtpd[4177]: connect from mail.northwind.example[10.20.2.104]
+Dec 12 08:24:57 nw-db01 CRON[978]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:27:19 nw-web01 systemd[1]: Started Session 3439 of user m.patel.
+Dec 12 08:27:27 nw-db01 kernel: [73291.682619] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:30:54 nw-web01 systemd[1]: Started Session 342 of user deploy.
+Dec 12 08:34:45 nw-web01 systemd[1]: Started Session 642 of user deploy.
+Dec 12 08:34:51 nw-db01 postfix/smtpd[4897]: connect from mail.northwind.example[10.20.2.127]
+Dec 12 08:39:36 nw-db01 CRON[5215]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:41:54 nw-db01 postfix/smtpd[2562]: connect from mail.northwind.example[10.20.2.111]
+Dec 12 08:42:25 nw-web01 kernel: [877707.558347] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:42:37 nw-web01 CRON[929]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:46:50 nw-db01 postfix/smtpd[2011]: connect from mail.northwind.example[10.20.2.10]
+Dec 12 08:47:13 nw-web01 systemd[1]: Started Session 4058 of user m.patel.
+Dec 12 08:54:08 nw-web01 systemd[1]: Started Session 720 of user m.patel.
+Dec 12 08:56:05 nw-web01 CRON[3596]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:57:12 nw-db01 postfix/smtpd[1685]: connect from mail.northwind.example[10.20.2.18]
+Dec 12 08:58:41 nw-db01 CRON[5177]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:02:37 nw-web01 systemd[1]: Started Session 5006 of user deploy.
+Dec 12 09:05:36 nw-db01 kernel: [64958.899746] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:08:10 nw-web01 systemd[1]: Started Session 5548 of user m.patel.
+Dec 12 09:08:52 nw-web01 postfix/smtpd[3949]: connect from mail.northwind.example[10.20.2.67]
+Dec 12 09:10:11 nw-db01 kernel: [506971.824391] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:16:34 nw-web01 CRON[2999]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:18:04 nw-db01 systemd[1]: Started Session 3234 of user m.patel.
+Dec 12 09:18:48 nw-web01 systemd[1]: Started Session 1531 of user m.patel.
+Dec 12 09:21:47 nw-db01 CRON[4745]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:22:50 nw-web01 systemd[1]: Started Session 1995 of user m.patel.
+Dec 12 09:29:13 nw-web01 postfix/smtpd[3990]: connect from mail.northwind.example[10.20.2.139]
+Dec 12 09:29:35 nw-db01 CRON[2025]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:32:39 nw-web01 CRON[4758]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:34:58 nw-db01 systemd[1]: Started Session 5480 of user deploy.
+Dec 12 09:35:54 nw-web01 kernel: [514538.665360] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:39:30 nw-db01 CRON[1280]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:43:09 nw-web01 kernel: [897152.646598] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:46:00 nw-db01 CRON[3460]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:46:28 nw-web01 CRON[2259]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:46:50 nw-db01 CRON[4248]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:50:04 nw-web01 CRON[1939]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:52:32 nw-web01 CRON[2324]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:55:18 nw-db01 systemd[1]: Started Session 8261 of user deploy.
+Dec 12 09:58:36 nw-web01 CRON[4474]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:59:49 nw-db01 systemd[1]: Started Session 4372 of user m.patel.
+Dec 12 10:01:15 nw-web01 CRON[2690]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:07:56 nw-db01 systemd[1]: Started Session 1061 of user m.patel.
+Dec 12 10:08:54 nw-web01 systemd[1]: Started Session 8279 of user deploy.
+Dec 12 10:11:11 nw-db01 CRON[2329]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:12:31 nw-web01 systemd[1]: Started Session 7192 of user deploy.
+Dec 12 10:13:37 nw-web01 systemd[1]: Started Session 8374 of user deploy.
+Dec 12 10:13:45 nw-db01 CRON[518]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:21:46 nw-db01 systemd[1]: Started Session 4167 of user deploy.
+Dec 12 10:21:55 nw-web01 CRON[1766]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:24:13 nw-web01 systemd[1]: Started Session 9551 of user m.patel.
+Dec 12 10:28:03 nw-web01 systemd[1]: Started Session 5372 of user m.patel.
+Dec 12 10:28:44 nw-db01 systemd[1]: Started Session 9477 of user deploy.
+Dec 12 10:31:26 nw-db01 kernel: [869161.638088] eth0: link up, 1000 Mbps, full duplex
+Dec 12 10:35:09 nw-web01 CRON[1939]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:38:25 nw-web01 kernel: [179785.794842] eth0: link up, 1000 Mbps, full duplex
+Dec 12 10:38:36 nw-db01 CRON[3989]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:43:18 nw-web01 CRON[3353]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:44:47 nw-db01 CRON[5359]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:47:39 nw-web01 kernel: [389158.991326] eth0: link up, 1000 Mbps, full duplex
+Dec 12 10:51:03 nw-db01 CRON[995]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:51:08 nw-web01 systemd[1]: Started Session 7222 of user deploy.
+Dec 12 10:53:41 nw-db01 CRON[1792]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:56:13 nw-web01 CRON[942]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:57:36 nw-web01 systemd[1]: Started Session 416 of user deploy.
+Dec 12 11:01:44 nw-db01 kernel: [779034.237200] eth0: link up, 1000 Mbps, full duplex
+Dec 12 11:04:14 nw-web01 CRON[4943]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:06:06 nw-web01 CRON[3954]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:06:32 nw-db01 systemd[1]: Started Session 5941 of user m.patel.
+Dec 12 11:11:28 nw-db01 systemd[1]: Started Session 4683 of user m.patel.
+Dec 12 11:13:34 nw-web01 systemd[1]: Started Session 9125 of user m.patel.
+Dec 12 11:14:08 nw-db01 systemd[1]: Started Session 503 of user m.patel.
+Dec 12 11:14:51 nw-web01 CRON[4421]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:19:14 nw-db01 CRON[1312]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:22:13 nw-web01 CRON[1786]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:24:53 nw-web01 postfix/smtpd[608]: connect from mail.northwind.example[10.20.2.15]
+Dec 12 11:25:02 nw-db01 systemd[1]: Started Session 2834 of user m.patel.
+Dec 12 11:28:48 nw-web01 kernel: [665549.878484] eth0: link up, 1000 Mbps, full duplex
+Dec 12 11:32:03 nw-db01 CRON[4704]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:35:17 nw-web01 postfix/smtpd[4576]: connect from mail.northwind.example[10.20.2.147]
+Dec 12 11:37:02 nw-web01 CRON[4287]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:37:50 nw-db01 systemd[1]: Started Session 364 of user m.patel.
+Dec 12 11:44:09 nw-db01 systemd[1]: Started Session 8175 of user m.patel.
+Dec 12 11:44:31 nw-web01 systemd[1]: Started Session 5710 of user m.patel.
+Dec 12 11:46:58 nw-web01 kernel: [674129.821930] eth0: link up, 1000 Mbps, full duplex
+Dec 12 11:49:55 nw-db01 postfix/smtpd[3632]: connect from mail.northwind.example[10.20.2.96]
+Dec 12 11:52:00 nw-web01 CRON[1875]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:54:07 nw-web01 systemd[1]: Started Session 1557 of user deploy.
+Dec 12 11:55:49 nw-db01 CRON[1762]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:59:05 nw-web01 kernel: [690908.848750] eth0: link up, 1000 Mbps, full duplex
+Dec 12 11:59:09 nw-db01 CRON[1778]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:01:54 nw-db01 systemd[1]: Started Session 2311 of user deploy.
+Dec 12 12:04:53 nw-web01 CRON[3520]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:09:45 nw-db01 CRON[774]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:10:09 nw-web01 CRON[4467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:12:27 nw-web01 systemd[1]: Started Session 2495 of user m.patel.
+Dec 12 12:13:59 nw-db01 CRON[4560]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:17:58 nw-web01 CRON[3407]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:21:35 nw-web01 CRON[4850]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:22:08 nw-db01 CRON[2025]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:26:39 nw-db01 systemd[1]: Started Session 5410 of user deploy.
+Dec 12 12:27:41 nw-web01 kernel: [700104.400844] eth0: link up, 1000 Mbps, full duplex
+Dec 12 12:28:16 nw-web01 kernel: [354189.205721] eth0: link up, 1000 Mbps, full duplex
+Dec 12 12:31:19 nw-db01 kernel: [866520.277160] eth0: link up, 1000 Mbps, full duplex
+Dec 12 12:35:56 nw-db01 CRON[2907]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:36:24 nw-web01 postfix/smtpd[4712]: connect from mail.northwind.example[10.20.2.111]
+Dec 12 12:39:39 nw-web01 systemd[1]: Started Session 5039 of user m.patel.
+Dec 12 12:42:31 nw-web01 CRON[2215]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:45:01 nw-db01 CRON[678]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:48:17 nw-web01 CRON[5358]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:48:41 nw-db01 CRON[4579]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:52:38 nw-db01 systemd[1]: Started Session 2300 of user deploy.
+Dec 12 12:53:21 nw-web01 kernel: [583176.786008] eth0: link up, 1000 Mbps, full duplex
+Dec 12 12:57:33 nw-web01 postfix/smtpd[1443]: connect from mail.northwind.example[10.20.2.11]
+Dec 12 12:58:43 nw-db01 CRON[1246]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:00:36 nw-web01 CRON[4977]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:01:45 nw-db01 kernel: [27337.350307] eth0: link up, 1000 Mbps, full duplex
+Dec 12 13:05:48 nw-web01 systemd[1]: Started Session 4524 of user m.patel.
+Dec 12 13:06:56 nw-web01 CRON[2378]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:10:59 nw-db01 CRON[5386]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:12:17 nw-web01 systemd[1]: Started Session 3601 of user deploy.
+Dec 12 13:14:15 nw-db01 CRON[5103]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:15:51 nw-web01 CRON[951]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:20:57 nw-db01 CRON[3598]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:22:15 nw-web01 CRON[5160]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:24:51 nw-web01 postfix/smtpd[3070]: connect from mail.northwind.example[10.20.2.92]
+Dec 12 13:27:23 nw-db01 CRON[4435]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:30:25 nw-web01 CRON[2151]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:32:30 nw-db01 CRON[950]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:35:23 nw-web01 postfix/smtpd[2532]: connect from mail.northwind.example[10.20.2.160]
+Dec 12 13:38:01 nw-db01 CRON[1976]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:39:38 nw-db01 postfix/smtpd[1076]: connect from mail.northwind.example[10.20.2.58]
+Dec 12 13:40:52 nw-web01 systemd[1]: Started Session 2207 of user m.patel.
+Dec 12 13:45:04 nw-web01 systemd[1]: Started Session 2688 of user m.patel.
+Dec 12 13:47:38 nw-db01 systemd[1]: Started Session 7885 of user m.patel.
+Dec 12 13:49:54 nw-web01 systemd[1]: Started Session 956 of user m.patel.
+Dec 12 13:53:07 nw-web01 CRON[3784]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:53:55 nw-db01 CRON[3517]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:57:02 nw-web01 systemd[1]: Started Session 681 of user m.patel.
+Dec 12 13:58:27 nw-db01 CRON[559]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:01:06 nw-web01 CRON[4030]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:05:00 nw-db01 systemd[1]: Started Session 5652 of user m.patel.
+Dec 12 14:05:57 nw-web01 CRON[2976]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:06:40 nw-db01 postfix/smtpd[2475]: connect from mail.northwind.example[10.20.2.56]
+Dec 12 14:08:41 nw-web01 systemd[1]: Started Session 7530 of user m.patel.
+Dec 12 14:13:24 nw-web01 systemd[1]: Started Session 4267 of user deploy.
+Dec 12 14:16:24 nw-db01 CRON[4730]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:18:33 nw-web01 kernel: [855750.658879] eth0: link up, 1000 Mbps, full duplex
+Dec 12 14:22:13 nw-db01 systemd[1]: Started Session 3557 of user m.patel.
+Dec 12 14:24:04 nw-web01 systemd[1]: Started Session 4121 of user deploy.
+Dec 12 14:26:02 nw-db01 CRON[3564]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:26:08 nw-web01 CRON[2738]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:31:44 nw-web01 CRON[795]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:32:04 nw-db01 postfix/smtpd[5004]: connect from mail.northwind.example[10.20.2.195]
+Dec 12 14:33:55 nw-db01 CRON[3579]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:34:00 nw-web01 CRON[2138]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:40:31 nw-web01 CRON[1216]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:42:54 nw-db01 postfix/smtpd[1079]: connect from mail.northwind.example[10.20.2.76]
+Dec 12 14:44:07 nw-web01 CRON[1858]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:47:10 nw-db01 postfix/smtpd[882]: connect from mail.northwind.example[10.20.2.66]
+Dec 12 14:49:14 nw-web01 kernel: [663470.266472] eth0: link up, 1000 Mbps, full duplex
+Dec 12 14:51:17 nw-web01 systemd[1]: Started Session 783 of user m.patel.
+Dec 12 14:53:18 nw-db01 systemd[1]: Started Session 8715 of user m.patel.
+Dec 12 14:56:46 nw-db01 CRON[1192]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:59:30 nw-web01 CRON[4798]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:00:54 nw-web01 CRON[966]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:02:30 nw-db01 postfix/smtpd[3374]: connect from mail.northwind.example[10.20.2.49]
+Dec 12 15:07:33 nw-web01 systemd[1]: Started Session 8334 of user m.patel.
+Dec 12 15:09:00 nw-web01 CRON[4036]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:09:35 nw-db01 systemd[1]: Started Session 1456 of user m.patel.
+Dec 12 15:14:21 nw-db01 systemd[1]: Started Session 5769 of user m.patel.
+Dec 12 15:14:43 nw-web01 CRON[3507]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:18:06 nw-web01 CRON[2297]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:20:51 nw-db01 CRON[5051]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:23:50 nw-web01 postfix/smtpd[2531]: connect from mail.northwind.example[10.20.2.64]
+Dec 12 15:24:04 nw-db01 CRON[1403]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:28:22 nw-web01 CRON[1418]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:28:41 nw-db01 CRON[672]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:32:08 nw-web01 systemd[1]: Started Session 1866 of user deploy.
+Dec 12 15:33:56 nw-db01 postfix/smtpd[1977]: connect from mail.northwind.example[10.20.2.49]
+Dec 12 15:36:59 nw-web01 systemd[1]: Started Session 9644 of user deploy.
+Dec 12 15:38:34 nw-web01 CRON[1731]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:41:38 nw-db01 kernel: [132196.467944] eth0: link up, 1000 Mbps, full duplex
+Dec 12 15:46:14 nw-db01 systemd[1]: Started Session 193 of user m.patel.
+Dec 12 15:46:26 nw-web01 CRON[927]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:48:01 nw-web01 CRON[5476]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:53:37 nw-db01 systemd[1]: Started Session 3160 of user m.patel.
+Dec 12 15:54:15 nw-web01 systemd[1]: Started Session 1009 of user deploy.
+Dec 12 15:54:43 nw-db01 systemd[1]: Started Session 6589 of user m.patel.
+Dec 12 15:59:09 nw-web01 CRON[4935]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:02:08 nw-web01 postfix/smtpd[663]: connect from mail.northwind.example[10.20.2.142]
+Dec 12 16:02:47 nw-db01 systemd[1]: Started Session 256 of user deploy.
+Dec 12 16:07:29 nw-web01 systemd[1]: Started Session 6406 of user m.patel.
+Dec 12 16:09:46 nw-db01 postfix/smtpd[552]: connect from mail.northwind.example[10.20.2.10]
+Dec 12 16:12:24 nw-web01 CRON[1017]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:14:15 nw-db01 kernel: [694538.720995] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:16:52 nw-web01 postfix/smtpd[3244]: connect from mail.northwind.example[10.20.2.182]
+Dec 12 16:18:25 nw-db01 CRON[4700]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:18:33 nw-web01 systemd[1]: Started Session 8189 of user m.patel.
+Dec 12 16:22:34 nw-web01 systemd[1]: Started Session 2395 of user deploy.
+Dec 12 16:24:13 nw-db01 kernel: [796346.416694] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:29:15 nw-web01 CRON[985]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:30:25 nw-db01 systemd[1]: Started Session 3599 of user deploy.
+Dec 12 16:32:57 nw-web01 kernel: [532569.384061] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:34:28 nw-db01 systemd[1]: Started Session 3443 of user m.patel.
+Dec 12 16:36:05 nw-web01 kernel: [186974.623747] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:40:10 nw-web01 systemd[1]: Started Session 3329 of user m.patel.
+Dec 12 16:41:09 nw-db01 systemd[1]: Started Session 8308 of user m.patel.
+Dec 12 16:43:42 nw-db01 kernel: [819593.760349] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:47:28 nw-web01 CRON[2464]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:48:19 nw-web01 CRON[577]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:52:47 nw-db01 systemd[1]: Started Session 8423 of user deploy.
+Dec 12 16:53:56 nw-web01 postfix/smtpd[4306]: connect from mail.northwind.example[10.20.2.50]
+Dec 12 16:57:39 nw-db01 CRON[2987]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:00:05 nw-db01 systemd[1]: Started Session 8324 of user m.patel.
+Dec 12 17:00:23 nw-web01 systemd[1]: Started Session 6711 of user m.patel.
+Dec 12 17:03:20 nw-web01 systemd[1]: Started Session 1094 of user deploy.
+Dec 12 17:07:18 nw-web01 CRON[941]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:08:32 nw-db01 kernel: [773711.869689] eth0: link up, 1000 Mbps, full duplex
+Dec 12 17:11:40 nw-web01 CRON[3646]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:12:41 nw-db01 systemd[1]: Started Session 9043 of user m.patel.
+Dec 12 17:17:51 nw-web01 CRON[2022]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:18:20 nw-db01 postfix/smtpd[3056]: connect from mail.northwind.example[10.20.2.142]
+Dec 12 17:19:30 nw-web01 postfix/smtpd[1082]: connect from mail.northwind.example[10.20.2.164]
+Dec 12 17:21:18 nw-db01 systemd[1]: Started Session 5744 of user deploy.
+Dec 12 17:25:54 nw-web01 CRON[4974]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:28:53 nw-web01 systemd[1]: Started Session 7096 of user deploy.
+Dec 12 17:31:31 nw-db01 CRON[2649]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:33:07 nw-web01 systemd[1]: Started Session 6941 of user deploy.
+Dec 12 17:35:14 nw-db01 postfix/smtpd[610]: connect from mail.northwind.example[10.20.2.149]
+Dec 12 17:36:49 nw-web01 systemd[1]: Started Session 7729 of user m.patel.
+Dec 12 17:39:01 nw-db01 systemd[1]: Started Session 1068 of user m.patel.
+Dec 12 17:42:40 nw-web01 CRON[3939]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:43:58 nw-db01 CRON[2409]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:44:53 nw-web01 CRON[3875]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:50:10 nw-web01 CRON[4043]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:52:45 nw-db01 CRON[2996]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:55:32 nw-web01 systemd[1]: Started Session 6918 of user m.patel.
+Dec 12 17:58:02 nw-db01 CRON[1840]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:00:52 nw-web01 kernel: [150457.089004] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:03:45 nw-db01 postfix/smtpd[3627]: connect from mail.northwind.example[10.20.2.165]
+Dec 12 18:04:38 nw-web01 systemd[1]: Started Session 6641 of user m.patel.
+Dec 12 18:06:18 nw-db01 postfix/smtpd[2770]: connect from mail.northwind.example[10.20.2.41]
+Dec 12 18:07:24 nw-web01 CRON[1557]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:10:15 nw-db01 CRON[5088]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:11:12 nw-web01 kernel: [800773.358443] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:16:04 nw-db01 CRON[3305]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:16:37 nw-web01 systemd[1]: Started Session 6434 of user deploy.
+Dec 12 18:20:10 nw-web01 kernel: [518052.860851] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:23:19 nw-db01 systemd[1]: Started Session 2477 of user deploy.
+Dec 12 18:25:02 nw-web01 systemd[1]: Started Session 445 of user deploy.
+Dec 12 18:29:22 nw-web01 systemd[1]: Started Session 7098 of user m.patel.
+Dec 12 18:29:24 nw-db01 postfix/smtpd[4201]: connect from mail.northwind.example[10.20.2.13]
+Dec 12 18:32:43 nw-db01 CRON[1915]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:34:38 nw-web01 systemd[1]: Started Session 8519 of user m.patel.
+Dec 12 18:36:40 nw-web01 systemd[1]: Started Session 716 of user m.patel.
+Dec 12 18:40:03 nw-db01 CRON[2457]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:41:12 nw-web01 kernel: [423970.719556] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:45:46 nw-web01 systemd[1]: Started Session 1605 of user m.patel.
+Dec 12 18:46:00 nw-db01 CRON[3584]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:52:21 nw-db01 systemd[1]: Started Session 5419 of user deploy.
+Dec 12 18:52:48 nw-web01 systemd[1]: Started Session 4858 of user deploy.
+Dec 12 18:56:05 nw-web01 CRON[3636]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:56:11 nw-db01 kernel: [828830.289198] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:59:10 nw-db01 CRON[4163]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:01:44 nw-web01 systemd[1]: Started Session 4256 of user m.patel.
+Dec 12 19:04:40 nw-web01 systemd[1]: Started Session 8565 of user deploy.
+Dec 12 19:09:03 nw-db01 systemd[1]: Started Session 1888 of user deploy.
+Dec 12 19:09:54 nw-web01 postfix/smtpd[704]: connect from mail.northwind.example[10.20.2.118]
+Dec 12 19:13:04 nw-db01 CRON[4607]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:13:30 nw-web01 postfix/smtpd[5394]: connect from mail.northwind.example[10.20.2.3]
+Dec 12 19:16:25 nw-db01 systemd[1]: Started Session 4858 of user deploy.
+Dec 12 19:17:09 nw-web01 systemd[1]: Started Session 6675 of user deploy.
+Dec 12 19:20:54 nw-db01 CRON[2642]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:22:10 nw-web01 kernel: [141309.861587] eth0: link up, 1000 Mbps, full duplex
+Dec 12 19:24:17 nw-web01 CRON[4407]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:26:52 nw-db01 kernel: [35168.678333] eth0: link up, 1000 Mbps, full duplex
+Dec 12 19:31:17 nw-db01 postfix/smtpd[2954]: connect from mail.northwind.example[10.20.2.44]
+Dec 12 19:31:49 nw-web01 CRON[1657]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:33:13 nw-web01 kernel: [539864.102948] eth0: link up, 1000 Mbps, full duplex
+Dec 12 19:37:21 nw-web01 CRON[3930]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:39:02 nw-db01 CRON[2288]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:43:30 nw-web01 CRON[2729]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:44:11 nw-db01 CRON[3357]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:46:29 nw-web01 systemd[1]: Started Session 3101 of user deploy.
+Dec 12 19:49:39 nw-db01 CRON[1600]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:53:12 nw-web01 CRON[1290]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:53:40 nw-db01 systemd[1]: Started Session 6948 of user deploy.
+Dec 12 19:57:47 nw-web01 CRON[2483]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:00:41 nw-db01 systemd[1]: Started Session 9417 of user m.patel.
+Dec 12 20:02:46 nw-web01 kernel: [171318.805474] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:04:25 nw-web01 systemd[1]: Started Session 5224 of user m.patel.
+Dec 12 20:07:46 nw-db01 systemd[1]: Started Session 3069 of user m.patel.
+Dec 12 20:10:48 nw-db01 kernel: [789196.899440] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:11:04 nw-web01 systemd[1]: Started Session 4303 of user deploy.
+Dec 12 20:15:22 nw-web01 postfix/smtpd[1200]: connect from mail.northwind.example[10.20.2.173]
+Dec 12 20:19:12 nw-web01 kernel: [342377.918814] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:19:19 nw-db01 kernel: [150344.244168] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:20:01 nw-db01 CRON[5332]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:23:17 nw-web01 CRON[604]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:25:05 nw-web01 kernel: [408110.667249] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:26:30 nw-db01 systemd[1]: Started Session 6378 of user deploy.
+Dec 12 20:31:51 nw-db01 CRON[4790]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:31:53 nw-web01 kernel: [678918.788591] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:36:38 nw-web01 systemd[1]: Started Session 6561 of user deploy.
+Dec 12 20:38:40 nw-db01 systemd[1]: Started Session 9888 of user deploy.
+Dec 12 20:40:15 nw-web01 CRON[1695]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:42:05 nw-web01 kernel: [377898.896702] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:45:28 nw-db01 CRON[4973]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:47:30 nw-db01 kernel: [192448.479363] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:49:10 nw-web01 systemd[1]: Started Session 2867 of user m.patel.
+Dec 12 20:52:17 nw-web01 systemd[1]: Started Session 3284 of user deploy.
+Dec 12 20:54:06 nw-db01 kernel: [239362.838710] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:56:45 nw-web01 systemd[1]: Started Session 3055 of user m.patel.
+Dec 12 20:59:24 nw-web01 systemd[1]: Started Session 6298 of user m.patel.
+Dec 12 21:00:39 nw-db01 CRON[3202]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:03:12 nw-db01 CRON[4091]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:06:23 nw-web01 kernel: [395713.801499] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:09:55 nw-web01 systemd[1]: Started Session 9423 of user m.patel.
+Dec 12 21:11:53 nw-db01 CRON[2440]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:12:22 nw-web01 CRON[1826]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:17:27 nw-db01 kernel: [672533.756042] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:19:36 nw-web01 systemd[1]: Started Session 6085 of user m.patel.
+Dec 12 21:21:05 nw-db01 postfix/smtpd[1197]: connect from mail.northwind.example[10.20.2.169]
+Dec 12 21:21:09 nw-web01 CRON[5039]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:27:45 nw-web01 CRON[5467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:27:46 nw-db01 CRON[4863]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:33:25 nw-web01 kernel: [515300.766638] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:34:31 nw-db01 CRON[749]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:34:50 nw-web01 CRON[3690]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:40:10 nw-db01 systemd[1]: Started Session 3959 of user m.patel.
+Dec 12 21:40:20 nw-web01 kernel: [36755.542705] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:41:21 nw-db01 CRON[3456]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:45:49 nw-web01 systemd[1]: Started Session 2305 of user m.patel.
+Dec 12 21:48:53 nw-web01 kernel: [850829.476707] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:49:54 nw-db01 CRON[1696]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:55:07 nw-web01 kernel: [425507.470260] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:55:44 nw-web01 postfix/smtpd[2424]: connect from mail.northwind.example[10.20.2.15]
+Dec 12 21:56:02 nw-db01 systemd[1]: Started Session 8592 of user deploy.
+Dec 12 21:59:25 nw-db01 postfix/smtpd[3940]: connect from mail.northwind.example[10.20.2.152]
+Dec 12 22:00:19 nw-web01 CRON[1603]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:04:10 nw-db01 kernel: [828928.628766] eth0: link up, 1000 Mbps, full duplex
+Dec 12 22:08:12 nw-web01 postfix/smtpd[2918]: connect from mail.northwind.example[10.20.2.99]
+Dec 12 22:09:32 nw-web01 CRON[4668]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:09:46 nw-db01 kernel: [639078.647199] eth0: link up, 1000 Mbps, full duplex
+Dec 12 22:15:40 nw-web01 systemd[1]: Started Session 8997 of user m.patel.
+Dec 12 22:17:17 nw-web01 kernel: [92184.317679] eth0: link up, 1000 Mbps, full duplex
+Dec 12 22:17:37 nw-db01 CRON[1787]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:21:20 nw-db01 systemd[1]: Started Session 6602 of user deploy.
+Dec 12 22:25:39 nw-web01 systemd[1]: Started Session 3579 of user m.patel.
+Dec 12 22:25:57 nw-web01 kernel: [419210.375984] eth0: link up, 1000 Mbps, full duplex
+Dec 12 22:28:19 nw-db01 systemd[1]: Started Session 8113 of user m.patel.
+Dec 12 22:33:14 nw-web01 CRON[980]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:33:55 nw-db01 CRON[4384]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:38:15 nw-web01 systemd[1]: Started Session 8832 of user deploy.
+Dec 12 22:39:53 nw-db01 CRON[2382]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:40:54 nw-db01 systemd[1]: Started Session 2844 of user m.patel.
+Dec 12 22:42:57 nw-web01 systemd[1]: Started Session 2751 of user deploy.
+Dec 12 22:44:33 nw-web01 CRON[987]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:49:21 nw-web01 systemd[1]: Started Session 609 of user deploy.
+Dec 12 22:51:04 nw-db01 systemd[1]: Started Session 2282 of user deploy.
+Dec 12 22:53:33 nw-web01 systemd[1]: Started Session 496 of user m.patel.
+Dec 12 22:55:05 nw-db01 postfix/smtpd[3422]: connect from mail.northwind.example[10.20.2.17]
+Dec 12 22:57:34 nw-web01 systemd[1]: Started Session 6253 of user deploy.
+Dec 12 23:00:10 nw-db01 systemd[1]: Started Session 2148 of user deploy.
+Dec 12 23:04:39 nw-web01 kernel: [74087.653401] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:05:07 nw-db01 kernel: [389511.878513] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:06:38 nw-web01 systemd[1]: Started Session 3631 of user deploy.
+Dec 12 23:09:13 nw-web01 systemd[1]: Started Session 8082 of user m.patel.
+Dec 12 23:09:17 nw-db01 systemd[1]: Started Session 7421 of user deploy.
+Dec 12 23:14:52 nw-db01 postfix/smtpd[892]: connect from mail.northwind.example[10.20.2.149]
+Dec 12 23:16:27 nw-web01 CRON[1937]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:19:00 nw-web01 systemd[1]: Started Session 1605 of user m.patel.
+Dec 12 23:19:21 nw-db01 kernel: [552892.136314] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:25:59 nw-web01 kernel: [872457.720035] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:27:08 nw-db01 CRON[2572]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:29:06 nw-web01 CRON[5497]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:34:36 nw-db01 postfix/smtpd[1522]: connect from mail.northwind.example[10.20.2.153]
+Dec 12 23:35:07 nw-web01 kernel: [542747.055343] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:37:54 nw-db01 CRON[5175]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:38:05 nw-web01 systemd[1]: Started Session 6872 of user deploy.
+Dec 12 23:42:33 nw-web01 CRON[4378]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:44:22 nw-web01 CRON[4259]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:44:51 nw-db01 postfix/smtpd[5299]: connect from mail.northwind.example[10.20.2.153]
+Dec 12 23:46:20 nw-db01 systemd[1]: Started Session 3502 of user m.patel.
+Dec 12 23:51:45 nw-web01 CRON[3100]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:52:11 nw-db01 CRON[5202]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:54:43 nw-web01 kernel: [817287.974842] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:57:23 nw-db01 systemd[1]: Started Session 8503 of user m.patel.
+Dec 12 23:58:47 nw-web01 kernel: [173575.251465] eth0: link up, 1000 Mbps, full duplex
+Dec 13 00:02:23 nw-web01 systemd[1]: Started Session 1775 of user deploy.
+Dec 13 00:06:49 nw-web01 systemd[1]: Started Session 7108 of user m.patel.
+Dec 13 00:06:53 nw-db01 kernel: [717902.120779] eth0: link up, 1000 Mbps, full duplex
+Dec 13 00:11:27 nw-web01 systemd[1]: Started Session 9934 of user m.patel.
+Dec 13 00:12:00 nw-db01 systemd[1]: Started Session 7749 of user m.patel.
+Dec 13 00:15:01 nw-db01 CRON[1681]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:16:44 nw-web01 CRON[2764]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:18:56 nw-web01 postfix/smtpd[2059]: connect from mail.northwind.example[10.20.2.83]
+Dec 13 00:21:11 nw-db01 CRON[2662]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:23:50 nw-db01 CRON[1130]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:24:14 nw-web01 systemd[1]: Started Session 1074 of user deploy.
+Dec 13 00:28:56 nw-web01 CRON[2900]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:33:29 nw-db01 CRON[2863]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:34:32 nw-web01 systemd[1]: Started Session 2863 of user m.patel.
+Dec 13 00:36:39 nw-db01 CRON[3802]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:36:50 nw-web01 postfix/smtpd[3121]: connect from mail.northwind.example[10.20.2.164]
+Dec 13 00:40:36 nw-web01 CRON[3126]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:41:25 nw-db01 systemd[1]: Started Session 9289 of user m.patel.
+Dec 13 00:47:53 nw-web01 CRON[5414]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:49:30 nw-db01 CRON[1654]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:52:30 nw-web01 systemd[1]: Started Session 520 of user deploy.
+Dec 13 00:52:41 nw-db01 systemd[1]: Started Session 3448 of user m.patel.
+Dec 13 00:54:12 nw-web01 systemd[1]: Started Session 5322 of user deploy.
+Dec 13 01:00:26 nw-db01 postfix/smtpd[1961]: connect from mail.northwind.example[10.20.2.193]
+Dec 13 01:00:57 nw-web01 CRON[2968]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:04:51 nw-web01 systemd[1]: Started Session 9772 of user m.patel.
+Dec 13 01:04:54 nw-db01 kernel: [336801.373972] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:07:26 nw-db01 kernel: [250951.363057] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:08:25 nw-web01 CRON[4513]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:10:44 nw-web01 systemd[1]: Started Session 4998 of user deploy.
+Dec 13 01:15:29 nw-web01 systemd[1]: Started Session 399 of user deploy.
+Dec 13 01:15:51 nw-db01 kernel: [460387.376652] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:19:27 nw-web01 systemd[1]: Started Session 5731 of user m.patel.
+Dec 13 01:21:49 nw-db01 systemd[1]: Started Session 3957 of user m.patel.
+Dec 13 01:23:47 nw-web01 postfix/smtpd[1972]: connect from mail.northwind.example[10.20.2.192]
+Dec 13 01:26:33 nw-db01 postfix/smtpd[3901]: connect from mail.northwind.example[10.20.2.3]
+Dec 13 01:28:34 nw-web01 CRON[3552]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:30:48 nw-db01 CRON[5305]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:34:40 nw-db01 CRON[3564]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:34:52 nw-web01 kernel: [304293.833953] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:39:55 nw-web01 postfix/smtpd[5389]: connect from mail.northwind.example[10.20.2.84]
+Dec 13 01:44:13 nw-db01 CRON[3219]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:44:14 nw-web01 kernel: [627910.702912] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:45:46 nw-web01 postfix/smtpd[1773]: connect from mail.northwind.example[10.20.2.168]
+Dec 13 01:48:17 nw-db01 systemd[1]: Started Session 9671 of user m.patel.
+Dec 13 01:53:09 nw-db01 CRON[4806]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:53:35 nw-web01 CRON[3455]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:54:38 nw-web01 kernel: [72171.949130] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:59:58 nw-db01 CRON[2775]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:01:51 nw-web01 CRON[2372]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:02:02 nw-db01 systemd[1]: Started Session 4878 of user deploy.
+Dec 13 02:02:54 nw-web01 systemd[1]: Started Session 9885 of user m.patel.
+Dec 13 02:07:22 nw-web01 postfix/smtpd[3466]: connect from mail.northwind.example[10.20.2.117]
+Dec 13 02:10:42 nw-db01 systemd[1]: Started Session 5612 of user deploy.
+Dec 13 02:11:15 nw-web01 kernel: [806377.526891] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:16:17 nw-web01 postfix/smtpd[4007]: connect from mail.northwind.example[10.20.2.100]
+Dec 13 02:16:47 nw-db01 kernel: [456038.596203] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:17:31 nw-db01 kernel: [842428.408797] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:21:24 nw-web01 postfix/smtpd[1527]: connect from mail.northwind.example[10.20.2.190]
+Dec 13 02:25:28 nw-web01 kernel: [306267.109787] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:26:10 nw-db01 systemd[1]: Started Session 5621 of user deploy.
+Dec 13 02:29:51 nw-db01 CRON[4046]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:30:32 nw-web01 CRON[1229]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:33:56 nw-db01 systemd[1]: Started Session 6364 of user deploy.
+Dec 13 02:34:49 nw-web01 CRON[1251]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:40:11 nw-web01 systemd[1]: Started Session 4498 of user m.patel.
+Dec 13 02:41:09 nw-db01 systemd[1]: Started Session 4936 of user m.patel.
+Dec 13 02:42:36 nw-web01 postfix/smtpd[2604]: connect from mail.northwind.example[10.20.2.159]
+Dec 13 02:47:34 nw-db01 CRON[3789]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:47:48 nw-web01 CRON[4564]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:52:02 nw-db01 systemd[1]: Started Session 737 of user deploy.
+Dec 13 02:53:18 nw-web01 CRON[5295]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:56:04 nw-db01 kernel: [584805.895312] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:56:23 nw-web01 postfix/smtpd[5413]: connect from mail.northwind.example[10.20.2.78]
+Dec 13 03:00:22 nw-web01 postfix/smtpd[1736]: connect from mail.northwind.example[10.20.2.155]
+Dec 13 03:04:52 nw-db01 postfix/smtpd[1018]: connect from mail.northwind.example[10.20.2.73]
+Dec 13 03:05:27 nw-web01 postfix/smtpd[770]: connect from mail.northwind.example[10.20.2.126]
+Dec 13 03:08:26 nw-web01 kernel: [331214.751624] eth0: link up, 1000 Mbps, full duplex
+Dec 13 03:10:21 nw-db01 systemd[1]: Started Session 3472 of user m.patel.
+Dec 13 03:12:41 nw-web01 kernel: [646236.549487] eth0: link up, 1000 Mbps, full duplex
+Dec 13 03:14:10 nw-db01 systemd[1]: Started Session 8314 of user m.patel.
+Dec 13 03:19:30 nw-web01 CRON[5124]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:21:22 nw-db01 CRON[2075]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:23:42 nw-web01 systemd[1]: Started Session 315 of user m.patel.
+Dec 13 03:23:57 nw-db01 systemd[1]: Started Session 3019 of user deploy.
+Dec 13 03:28:09 nw-web01 CRON[1649]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:30:11 nw-db01 CRON[2661]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:31:09 nw-web01 systemd[1]: Started Session 7204 of user m.patel.
+Dec 13 03:34:13 nw-web01 systemd[1]: Started Session 9847 of user deploy.
+Dec 13 03:35:23 nw-db01 systemd[1]: Started Session 8748 of user m.patel.
+Dec 13 03:38:17 nw-web01 CRON[5194]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:42:02 nw-db01 postfix/smtpd[3201]: connect from mail.northwind.example[10.20.2.174]
+Dec 13 03:43:43 nw-web01 CRON[2558]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:43:46 nw-db01 CRON[1008]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:49:23 nw-web01 postfix/smtpd[1034]: connect from mail.northwind.example[10.20.2.75]
+Dec 13 03:52:08 nw-web01 systemd[1]: Started Session 7839 of user m.patel.
+Dec 13 03:52:37 nw-db01 CRON[5079]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:56:29 nw-web01 CRON[3112]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:57:51 nw-db01 systemd[1]: Started Session 3482 of user m.patel.
+Dec 13 04:01:39 nw-web01 CRON[3556]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:03:59 nw-web01 CRON[3555]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:04:25 nw-db01 CRON[3408]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:05:33 nw-db01 systemd[1]: Started Session 8610 of user deploy.
+Dec 13 04:10:27 nw-web01 CRON[1394]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:13:10 nw-db01 postfix/smtpd[1624]: connect from mail.northwind.example[10.20.2.31]
+Dec 13 04:13:32 nw-web01 CRON[2357]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:19:05 nw-web01 systemd[1]: Started Session 851 of user deploy.
+Dec 13 04:19:32 nw-db01 systemd[1]: Started Session 1058 of user deploy.
+Dec 13 04:21:27 nw-web01 kernel: [788144.573903] eth0: link up, 1000 Mbps, full duplex
+Dec 13 04:24:28 nw-db01 CRON[2176]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:28:52 nw-web01 systemd[1]: Started Session 1333 of user m.patel.
+Dec 13 04:30:45 nw-web01 systemd[1]: Started Session 3887 of user m.patel.
+Dec 13 04:31:59 nw-db01 systemd[1]: Started Session 5853 of user deploy.
+Dec 13 04:33:31 nw-db01 CRON[4229]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:38:00 nw-web01 CRON[2117]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:41:25 nw-web01 systemd[1]: Started Session 8926 of user deploy.
+Dec 13 04:42:38 nw-db01 CRON[3890]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:43:09 nw-web01 CRON[3991]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:43:44 nw-db01 systemd[1]: Started Session 919 of user deploy.
+Dec 13 04:48:36 nw-web01 CRON[5355]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:50:07 nw-db01 kernel: [518312.154362] eth0: link up, 1000 Mbps, full duplex
+Dec 13 04:53:48 nw-web01 systemd[1]: Started Session 9097 of user m.patel.
+Dec 13 04:56:26 nw-db01 CRON[2692]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:57:05 nw-web01 postfix/smtpd[2028]: connect from mail.northwind.example[10.20.2.149]
+Dec 13 04:59:49 nw-db01 CRON[2378]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:00:54 nw-web01 CRON[1775]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:05:50 nw-web01 CRON[915]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:10:06 nw-db01 systemd[1]: Started Session 4405 of user m.patel.
+Dec 13 05:12:56 nw-web01 systemd[1]: Started Session 861 of user deploy.
+Dec 13 05:14:28 nw-db01 CRON[2643]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:16:15 nw-web01 CRON[3470]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:19:12 nw-web01 CRON[4946]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:19:14 nw-db01 systemd[1]: Started Session 9035 of user deploy.
+Dec 13 05:23:32 nw-db01 kernel: [34950.881351] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:25:27 nw-web01 kernel: [390572.009581] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:26:25 nw-web01 systemd[1]: Started Session 7468 of user m.patel.
+Dec 13 05:26:54 nw-db01 systemd[1]: Started Session 9455 of user m.patel.
+Dec 13 05:30:48 nw-web01 kernel: [872210.321845] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:34:20 nw-db01 systemd[1]: Started Session 4719 of user deploy.
+Dec 13 05:35:03 nw-web01 CRON[585]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:40:19 nw-db01 CRON[4138]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:41:16 nw-web01 systemd[1]: Started Session 4119 of user m.patel.
+Dec 13 05:43:35 nw-web01 systemd[1]: Started Session 5051 of user m.patel.
+Dec 13 05:44:40 nw-db01 systemd[1]: Started Session 9927 of user m.patel.
+Dec 13 05:50:01 nw-web01 CRON[5324]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:52:21 nw-db01 systemd[1]: Started Session 4275 of user deploy.
+Dec 13 05:52:44 nw-web01 CRON[868]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:55:58 nw-db01 CRON[1851]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:56:41 nw-web01 systemd[1]: Started Session 3385 of user deploy.
+Dec 13 06:02:27 nw-db01 systemd[1]: Started Session 9826 of user m.patel.
+Dec 13 06:04:35 nw-web01 postfix/smtpd[2345]: connect from mail.northwind.example[10.20.2.144]
+Dec 13 06:05:13 nw-db01 CRON[2308]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:07:44 nw-web01 CRON[965]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:11:20 nw-web01 systemd[1]: Started Session 6423 of user m.patel.
+Dec 13 06:12:23 nw-db01 systemd[1]: Started Session 4862 of user m.patel.
+Dec 13 06:14:06 nw-web01 systemd[1]: Started Session 5166 of user deploy.
+Dec 13 06:16:41 nw-db01 systemd[1]: Started Session 3457 of user deploy.
+Dec 13 06:21:41 nw-web01 systemd[1]: Started Session 3971 of user m.patel.
+Dec 13 06:24:13 nw-web01 systemd[1]: Started Session 4652 of user m.patel.
+Dec 13 06:25:22 nw-db01 CRON[3966]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:26:12 nw-db01 CRON[4990]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:28:14 nw-web01 CRON[2569]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:35:14 nw-web01 systemd[1]: Started Session 6515 of user m.patel.
+Dec 13 06:36:37 nw-db01 CRON[1275]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:37:03 nw-web01 CRON[4016]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:41:48 nw-db01 CRON[1149]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:44:05 nw-web01 CRON[2959]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:46:00 nw-db01 CRON[4866]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:46:22 nw-web01 CRON[4945]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:49:31 nw-web01 CRON[3891]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:50:53 nw-db01 CRON[1935]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:56:50 nw-web01 CRON[766]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:57:19 nw-db01 systemd[1]: Started Session 2314 of user deploy.
+Dec 13 06:59:28 nw-web01 CRON[4112]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:02:00 nw-db01 postfix/smtpd[2605]: connect from mail.northwind.example[10.20.2.120]
+Dec 13 07:04:20 nw-db01 postfix/smtpd[4285]: connect from mail.northwind.example[10.20.2.108]
+Dec 13 07:05:16 nw-web01 systemd[1]: Started Session 3557 of user deploy.
+Dec 13 07:07:31 nw-web01 CRON[3049]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:10:40 nw-db01 kernel: [745096.137327] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:12:38 nw-web01 CRON[3841]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:15:48 nw-web01 postfix/smtpd[2139]: connect from mail.northwind.example[10.20.2.110]
+Dec 13 07:18:37 nw-db01 postfix/smtpd[1321]: connect from mail.northwind.example[10.20.2.13]
+Dec 13 07:22:02 nw-web01 kernel: [265675.149803] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:23:14 nw-db01 systemd[1]: Started Session 9251 of user m.patel.
+Dec 13 07:26:32 nw-web01 CRON[3974]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:29:04 nw-web01 CRON[2796]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:29:31 nw-db01 CRON[612]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:32:10 nw-web01 postfix/smtpd[761]: connect from mail.northwind.example[10.20.2.122]
+Dec 13 07:32:32 nw-db01 systemd[1]: Started Session 3637 of user m.patel.
+Dec 13 07:40:18 nw-web01 systemd[1]: Started Session 5060 of user deploy.
+Dec 13 07:41:35 nw-db01 kernel: [290359.922734] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:41:56 nw-db01 CRON[2873]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:42:28 nw-web01 CRON[2063]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:48:26 nw-web01 systemd[1]: Started Session 8739 of user m.patel.
+Dec 13 07:50:09 nw-db01 systemd[1]: Started Session 6126 of user m.patel.
+Dec 13 07:50:35 nw-web01 CRON[897]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:52:48 nw-db01 systemd[1]: Started Session 4325 of user deploy.
+Dec 13 07:53:31 nw-web01 CRON[4286]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:59:28 nw-db01 postfix/smtpd[4151]: connect from mail.northwind.example[10.20.2.58]
+Dec 13 07:59:31 nw-web01 systemd[1]: Started Session 6703 of user deploy.
+Dec 13 08:04:42 nw-db01 systemd[1]: Started Session 2920 of user m.patel.
+Dec 13 08:06:05 nw-web01 CRON[5458]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:06:40 nw-web01 CRON[3143]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:10:55 nw-db01 CRON[4347]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:11:44 nw-web01 systemd[1]: Started Session 2664 of user deploy.
+Dec 13 08:18:05 nw-web01 systemd[1]: Started Session 1859 of user deploy.
+Dec 13 08:19:23 nw-db01 postfix/smtpd[3786]: connect from mail.northwind.example[10.20.2.77]
+Dec 13 08:20:40 nw-web01 systemd[1]: Started Session 2131 of user m.patel.
+Dec 13 08:21:04 nw-db01 kernel: [858081.559710] eth0: link up, 1000 Mbps, full duplex
+Dec 13 08:25:29 nw-db01 CRON[1582]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:26:34 nw-web01 postfix/smtpd[3404]: connect from mail.northwind.example[10.20.2.187]
+Dec 13 08:29:28 nw-web01 systemd[1]: Started Session 8536 of user deploy.
+Dec 13 08:32:29 nw-web01 CRON[4701]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:33:52 nw-db01 CRON[4434]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:37:23 nw-web01 CRON[2784]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:41:07 nw-db01 CRON[613]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:42:54 nw-db01 systemd[1]: Started Session 3918 of user deploy.
+Dec 13 08:45:16 nw-web01 CRON[3111]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:47:35 nw-web01 kernel: [559351.011894] eth0: link up, 1000 Mbps, full duplex
+Dec 13 08:50:23 nw-db01 postfix/smtpd[3260]: connect from mail.northwind.example[10.20.2.58]
+Dec 13 08:53:37 nw-web01 CRON[2591]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:56:37 nw-db01 CRON[4859]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:57:50 nw-web01 systemd[1]: Started Session 3198 of user m.patel.
+Dec 13 09:01:19 nw-db01 systemd[1]: Started Session 3224 of user m.patel.
+Dec 13 09:01:58 nw-web01 CRON[1747]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:06:38 nw-web01 CRON[1492]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:07:30 nw-db01 systemd[1]: Started Session 5243 of user deploy.
+Dec 13 09:07:53 nw-web01 kernel: [735553.883724] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:08:58 nw-db01 CRON[4547]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:13:13 nw-web01 CRON[1654]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:18:15 nw-web01 CRON[1896]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:18:16 nw-db01 CRON[834]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:21:14 nw-db01 postfix/smtpd[4385]: connect from mail.northwind.example[10.20.2.77]
+Dec 13 09:21:32 nw-web01 kernel: [126192.272505] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:26:11 nw-db01 kernel: [177992.646745] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:26:26 nw-web01 postfix/smtpd[1203]: connect from mail.northwind.example[10.20.2.59]
+Dec 13 09:31:05 nw-web01 systemd[1]: Started Session 2094 of user deploy.
+Dec 13 09:31:57 nw-db01 systemd[1]: Started Session 5476 of user deploy.
+Dec 13 09:35:51 nw-db01 CRON[4201]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:37:16 nw-web01 CRON[2359]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:39:10 nw-web01 kernel: [773507.463724] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:42:12 nw-db01 CRON[539]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:42:59 nw-web01 CRON[4125]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:47:25 nw-db01 kernel: [537148.318088] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:48:07 nw-web01 CRON[3537]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:52:29 nw-web01 systemd[1]: Started Session 3496 of user m.patel.
+Dec 13 09:53:47 nw-db01 systemd[1]: Started Session 2271 of user deploy.
+Dec 13 09:57:12 nw-web01 CRON[4404]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:59:59 nw-web01 CRON[2060]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:00:22 nw-db01 systemd[1]: Started Session 4507 of user m.patel.
+Dec 13 10:06:34 nw-web01 CRON[4465]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:06:44 nw-db01 CRON[2493]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:09:02 nw-db01 systemd[1]: Started Session 6962 of user deploy.
+Dec 13 10:10:00 nw-web01 CRON[5208]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:13:36 nw-web01 systemd[1]: Started Session 4526 of user m.patel.
+Dec 13 10:18:06 nw-web01 CRON[1519]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:18:49 nw-db01 systemd[1]: Started Session 3091 of user m.patel.
+Dec 13 10:20:56 nw-web01 systemd[1]: Started Session 3421 of user m.patel.
+Dec 13 10:21:20 nw-db01 CRON[4207]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:27:00 nw-db01 systemd[1]: Started Session 3712 of user m.patel.
+Dec 13 10:28:49 nw-web01 systemd[1]: Started Session 100 of user deploy.
+Dec 13 10:31:07 nw-web01 postfix/smtpd[841]: connect from mail.northwind.example[10.20.2.109]
+Dec 13 10:32:15 nw-db01 kernel: [796066.459831] eth0: link up, 1000 Mbps, full duplex
+Dec 13 10:33:54 nw-web01 systemd[1]: Started Session 6255 of user m.patel.
+Dec 13 10:39:20 nw-db01 CRON[707]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:41:14 nw-web01 postfix/smtpd[1471]: connect from mail.northwind.example[10.20.2.100]
+Dec 13 10:45:10 nw-db01 CRON[5212]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:45:37 nw-web01 kernel: [319712.582657] eth0: link up, 1000 Mbps, full duplex
+Dec 13 10:46:46 nw-web01 CRON[3563]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:47:00 nw-db01 postfix/smtpd[4530]: connect from mail.northwind.example[10.20.2.36]
+Dec 13 10:53:49 nw-web01 CRON[4807]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:53:57 nw-db01 systemd[1]: Started Session 2173 of user deploy.
+Dec 13 10:57:13 nw-web01 CRON[3619]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:00:49 nw-db01 systemd[1]: Started Session 1975 of user deploy.
+Dec 13 11:03:18 nw-web01 postfix/smtpd[1082]: connect from mail.northwind.example[10.20.2.58]
+Dec 13 11:04:14 nw-web01 CRON[549]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:04:37 nw-db01 CRON[1549]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:07:37 nw-db01 postfix/smtpd[3033]: connect from mail.northwind.example[10.20.2.106]
+Dec 13 11:12:41 nw-web01 kernel: [783041.807724] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:15:08 nw-web01 kernel: [617924.413069] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:15:45 nw-db01 CRON[4845]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:19:08 nw-web01 CRON[2122]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:21:29 nw-web01 CRON[3793]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:22:41 nw-db01 kernel: [102341.831790] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:26:44 nw-web01 CRON[2822]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:28:00 nw-db01 CRON[2179]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:30:36 nw-web01 kernel: [854947.266617] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:34:29 nw-db01 CRON[619]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:34:47 nw-web01 kernel: [535609.412692] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:36:23 nw-db01 CRON[5188]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:39:41 nw-web01 systemd[1]: Started Session 4794 of user m.patel.
+Dec 13 11:43:35 nw-db01 systemd[1]: Started Session 6693 of user m.patel.
+Dec 13 11:45:28 nw-web01 kernel: [576539.733742] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:48:00 nw-db01 CRON[669]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:51:44 nw-web01 kernel: [115756.100858] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:54:18 nw-db01 systemd[1]: Started Session 3127 of user deploy.
+Dec 13 11:54:37 nw-web01 systemd[1]: Started Session 2989 of user deploy.
+Dec 13 12:00:17 nw-web01 systemd[1]: Started Session 3148 of user m.patel.
+Dec 13 12:00:48 nw-web01 systemd[1]: Started Session 8664 of user m.patel.
+Dec 13 12:01:06 nw-db01 systemd[1]: Started Session 3147 of user deploy.
+Dec 13 12:04:53 nw-db01 kernel: [303881.706019] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:07:45 nw-web01 kernel: [605791.840373] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:09:30 nw-web01 postfix/smtpd[2988]: connect from mail.northwind.example[10.20.2.129]
+Dec 13 12:11:45 nw-db01 systemd[1]: Started Session 3312 of user deploy.
+Dec 13 12:13:11 nw-db01 systemd[1]: Started Session 837 of user deploy.
+Dec 13 12:14:29 nw-web01 CRON[2551]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:20:15 nw-db01 systemd[1]: Started Session 9687 of user deploy.
+Dec 13 12:21:11 nw-web01 CRON[2509]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:24:21 nw-web01 CRON[2324]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:26:32 nw-db01 kernel: [482133.663405] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:27:07 nw-web01 postfix/smtpd[1015]: connect from mail.northwind.example[10.20.2.84]
+Dec 13 12:30:16 nw-db01 kernel: [500879.304156] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:32:18 nw-web01 CRON[2541]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:38:04 nw-web01 systemd[1]: Started Session 2650 of user deploy.
+Dec 13 12:38:30 nw-db01 CRON[5042]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:41:47 nw-db01 kernel: [839837.173127] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:42:25 nw-web01 kernel: [199890.842228] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:45:15 nw-web01 CRON[2984]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:48:51 nw-db01 systemd[1]: Started Session 2489 of user m.patel.
+Dec 13 12:51:07 nw-web01 CRON[2071]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:51:47 nw-db01 CRON[3752]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:55:10 nw-web01 systemd[1]: Started Session 232 of user deploy.
+Dec 13 12:59:59 nw-db01 CRON[539]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:59:59 nw-web01 CRON[982]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:04:36 nw-web01 CRON[505]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:05:25 nw-web01 kernel: [485775.523203] eth0: link up, 1000 Mbps, full duplex
+Dec 13 13:06:35 nw-db01 CRON[3429]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:11:20 nw-db01 systemd[1]: Started Session 9407 of user deploy.
+Dec 13 13:13:36 nw-web01 systemd[1]: Started Session 2912 of user deploy.
+Dec 13 13:15:03 nw-web01 kernel: [454642.440945] eth0: link up, 1000 Mbps, full duplex
+Dec 13 13:16:50 nw-db01 CRON[2669]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:19:24 nw-db01 CRON[2232]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:22:33 nw-web01 CRON[5104]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:25:43 nw-db01 CRON[873]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:26:03 nw-web01 systemd[1]: Started Session 4397 of user deploy.
+Dec 13 13:29:15 nw-web01 CRON[2037]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:30:55 nw-db01 CRON[1284]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:33:14 nw-web01 CRON[2135]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:34:57 nw-db01 CRON[2285]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:37:06 nw-web01 systemd[1]: Started Session 8402 of user deploy.
+Dec 13 13:39:42 nw-db01 CRON[4452]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:43:59 nw-web01 CRON[2251]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:45:00 nw-web01 CRON[1219]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:47:56 nw-db01 CRON[820]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:52:46 nw-web01 CRON[3786]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:53:31 nw-db01 systemd[1]: Started Session 5762 of user deploy.
+Dec 13 13:55:34 nw-web01 CRON[3772]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:56:01 nw-db01 CRON[1390]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:57:47 nw-web01 CRON[4086]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:02:26 nw-web01 systemd[1]: Started Session 2610 of user m.patel.
+Dec 13 14:05:14 nw-db01 CRON[2950]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:07:02 nw-web01 CRON[3882]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:10:33 nw-db01 kernel: [711350.025551] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:11:14 nw-web01 CRON[786]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:14:14 nw-db01 kernel: [712271.011689] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:14:57 nw-web01 systemd[1]: Started Session 7582 of user m.patel.
+Dec 13 14:19:20 nw-db01 kernel: [243673.781914] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:21:11 nw-web01 CRON[1211]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:27:34 nw-web01 systemd[1]: Started Session 3943 of user m.patel.
+Dec 13 14:27:46 nw-db01 systemd[1]: Started Session 1708 of user deploy.
+Dec 13 14:29:15 nw-web01 systemd[1]: Started Session 5358 of user m.patel.
+Dec 13 14:32:12 nw-db01 systemd[1]: Started Session 4952 of user m.patel.
+Dec 13 14:34:03 nw-web01 CRON[716]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:37:03 nw-db01 CRON[822]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:39:13 nw-db01 CRON[528]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:39:13 nw-web01 CRON[2007]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:43:43 nw-web01 systemd[1]: Started Session 8799 of user deploy.
+Dec 13 14:44:42 nw-db01 CRON[5467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:45:30 nw-web01 kernel: [475347.731583] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:50:13 nw-db01 kernel: [754173.545809] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:50:25 nw-web01 kernel: [898557.939907] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:54:16 nw-web01 postfix/smtpd[5284]: connect from mail.northwind.example[10.20.2.116]
+Dec 13 14:57:28 nw-db01 CRON[1384]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:00:51 nw-web01 systemd[1]: Started Session 2206 of user m.patel.
+Dec 13 15:03:20 nw-db01 systemd[1]: Started Session 1368 of user deploy.
+Dec 13 15:04:50 nw-web01 CRON[2058]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:06:24 nw-db01 CRON[5037]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:10:35 nw-web01 CRON[3951]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:15:16 nw-web01 CRON[5398]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:15:39 nw-db01 CRON[600]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:15:51 nw-web01 systemd[1]: Started Session 4771 of user m.patel.
+Dec 13 15:20:04 nw-db01 CRON[3565]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:20:40 nw-web01 CRON[5467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:25:33 nw-web01 systemd[1]: Started Session 4934 of user m.patel.
+Dec 13 15:26:05 nw-db01 CRON[680]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:30:57 nw-web01 systemd[1]: Started Session 4842 of user m.patel.
+Dec 13 15:32:14 nw-db01 CRON[2409]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:33:08 nw-web01 CRON[2140]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:34:41 nw-db01 CRON[2575]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:39:01 nw-web01 postfix/smtpd[3047]: connect from mail.northwind.example[10.20.2.29]
+Dec 13 15:42:24 nw-web01 postfix/smtpd[4470]: connect from mail.northwind.example[10.20.2.9]
+Dec 13 15:42:48 nw-db01 kernel: [391033.659831] eth0: link up, 1000 Mbps, full duplex
+Dec 13 15:46:04 nw-web01 CRON[1882]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:47:23 nw-db01 CRON[2886]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:50:18 nw-db01 CRON[1750]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:50:51 nw-web01 systemd[1]: Started Session 8239 of user deploy.
+Dec 13 15:54:46 nw-db01 systemd[1]: Started Session 485 of user m.patel.
+Dec 13 15:57:22 nw-web01 CRON[4280]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:00:19 nw-web01 CRON[686]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:03:05 nw-db01 systemd[1]: Started Session 5523 of user deploy.
+Dec 13 16:06:26 nw-web01 CRON[4276]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:07:13 nw-db01 kernel: [41106.674886] eth0: link up, 1000 Mbps, full duplex
+Dec 13 16:07:57 nw-web01 CRON[2989]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:11:35 nw-db01 systemd[1]: Started Session 7872 of user m.patel.
+Dec 13 16:12:18 nw-web01 kernel: [46311.531869] eth0: link up, 1000 Mbps, full duplex
+Dec 13 16:16:43 nw-web01 CRON[2861]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:20:13 nw-db01 systemd[1]: Started Session 7762 of user m.patel.
+Dec 13 16:22:21 nw-web01 systemd[1]: Started Session 5087 of user m.patel.
+Dec 13 16:23:31 nw-db01 systemd[1]: Started Session 6971 of user deploy.
+Dec 13 16:26:07 nw-web01 systemd[1]: Started Session 8567 of user m.patel.
+Dec 13 16:30:24 nw-db01 CRON[4227]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:31:43 nw-web01 systemd[1]: Started Session 8779 of user m.patel.
+Dec 13 16:35:05 nw-web01 CRON[1258]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:35:49 nw-db01 systemd[1]: Started Session 1638 of user deploy.
+Dec 13 16:40:18 nw-web01 CRON[4609]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:40:57 nw-db01 CRON[4878]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:42:06 nw-web01 CRON[2419]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:46:32 nw-db01 CRON[3757]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:49:11 nw-web01 postfix/smtpd[1438]: connect from mail.northwind.example[10.20.2.140]
+Dec 13 16:50:06 nw-db01 CRON[659]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:50:59 nw-web01 CRON[4923]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:54:39 nw-db01 CRON[5447]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:57:03 nw-web01 CRON[3323]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:01:45 nw-db01 CRON[5421]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:02:54 nw-web01 systemd[1]: Started Session 3767 of user m.patel.
+Dec 13 17:05:19 nw-web01 systemd[1]: Started Session 4089 of user m.patel.
+Dec 13 17:07:13 nw-db01 CRON[5201]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:10:08 nw-web01 CRON[2690]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:12:53 nw-db01 postfix/smtpd[4690]: connect from mail.northwind.example[10.20.2.173]
+Dec 13 17:14:40 nw-web01 postfix/smtpd[2669]: connect from mail.northwind.example[10.20.2.62]
+Dec 13 17:16:36 nw-db01 CRON[1935]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:20:04 nw-web01 CRON[790]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:22:52 nw-web01 systemd[1]: Started Session 1268 of user deploy.
+Dec 13 17:25:01 nw-db01 kernel: [791438.132029] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:28:21 nw-web01 postfix/smtpd[4355]: connect from mail.northwind.example[10.20.2.67]
+Dec 13 17:30:21 nw-web01 kernel: [341941.132120] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:31:45 nw-db01 kernel: [619020.203281] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:33:45 nw-db01 kernel: [441947.963285] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:35:57 nw-web01 CRON[3955]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:39:07 nw-db01 CRON[3126]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:42:03 nw-web01 kernel: [113604.281040] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:45:11 nw-db01 CRON[5243]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:45:28 nw-web01 kernel: [737467.827473] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:51:23 nw-web01 CRON[1244]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:51:30 nw-web01 CRON[3651]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:52:17 nw-db01 CRON[3031]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:56:37 nw-db01 systemd[1]: Started Session 285 of user m.patel.
+Dec 13 17:57:46 nw-web01 kernel: [843565.715154] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:03:14 nw-web01 kernel: [654355.444509] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:04:10 nw-db01 systemd[1]: Started Session 1855 of user m.patel.
+Dec 13 18:04:48 nw-web01 postfix/smtpd[957]: connect from mail.northwind.example[10.20.2.15]
+Dec 13 18:04:50 nw-db01 systemd[1]: Started Session 1479 of user m.patel.
+Dec 13 18:11:43 nw-web01 systemd[1]: Started Session 6079 of user m.patel.
+Dec 13 18:14:27 nw-db01 CRON[1370]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:15:16 nw-web01 CRON[2700]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:15:53 nw-db01 systemd[1]: Started Session 7202 of user deploy.
+Dec 13 18:18:03 nw-web01 CRON[4246]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:22:13 nw-db01 postfix/smtpd[3908]: connect from mail.northwind.example[10.20.2.155]
+Dec 13 18:25:10 nw-web01 CRON[4154]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:27:16 nw-web01 kernel: [851156.906421] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:29:21 nw-db01 systemd[1]: Started Session 4869 of user deploy.
+Dec 13 18:30:53 nw-web01 CRON[4915]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:36:00 nw-db01 systemd[1]: Started Session 1077 of user m.patel.
+Dec 13 18:37:49 nw-web01 CRON[5192]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:38:20 nw-db01 CRON[4961]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:43:22 nw-web01 kernel: [22819.400788] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:44:55 nw-web01 systemd[1]: Started Session 125 of user deploy.
+Dec 13 18:47:08 nw-db01 systemd[1]: Started Session 9083 of user deploy.

@@ -1,0 +1,1599 @@
+Dec 10 18:48:51 RS-APP01 sshd[3758]: Failed password for invalid user oracle from 10.20.7.51 port 55961 ssh2
+Dec 10 18:50:34 RS-APP01 sshd[7086]: Accepted password for deploy from 10.20.1.21 port 57725 ssh2
+Dec 10 18:53:26 RS-APP01 sshd[8072]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 10 18:56:04 RS-APP01 su: Successful su for j.okafor by root
+Dec 10 18:58:48 RS-APP01 sshd[6125]: Accepted password for j.okafor from 10.20.1.21 port 44684 ssh2
+Dec 10 19:01:36 RS-APP01 sshd[7244]: Accepted password for it.admin from 10.20.1.21 port 50959 ssh2
+Dec 10 19:06:17 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 19:06:55 RS-APP01 sshd[6883]: Accepted password for deploy from 10.20.1.21 port 54952 ssh2
+Dec 10 19:10:58 RS-APP01 sshd[7879]: Accepted password for it.admin from 10.20.1.21 port 42883 ssh2
+Dec 10 19:14:08 RS-APP01 sshd[5851]: Disconnected from user j.okafor 10.20.1.21 port 57972
+Dec 10 19:16:49 RS-APP01 sshd[7485]: Accepted publickey for deploy from 10.20.1.21 port 45195 ssh2
+Dec 10 19:19:41 RS-APP01 su: Successful su for it.admin by root
+Dec 10 19:20:30 RS-APP01 sshd[5826]: Accepted password for j.okafor from 10.20.1.21 port 43662 ssh2
+Dec 10 19:22:56 RS-APP01 sshd[5448]: Failed password for invalid user admin from 10.20.7.51 port 52563 ssh2
+Dec 10 19:26:19 RS-APP01 sshd[7399]: Disconnected from user it.admin 10.20.1.21 port 43114
+Dec 10 19:29:45 RS-APP01 sshd[3070]: Accepted password for it.admin from 10.20.1.21 port 41097 ssh2
+Dec 10 19:31:45 RS-APP01 sshd[6926]: Disconnected from user j.okafor 10.20.1.21 port 58787
+Dec 10 19:35:36 RS-APP01 sshd[4289]: Accepted password for j.okafor from 10.20.1.21 port 41684 ssh2
+Dec 10 19:37:32 RS-APP01 sshd[4452]: Accepted publickey for j.okafor from 10.20.1.21 port 46002 ssh2
+Dec 10 19:40:37 RS-APP01 sshd[5901]: Accepted password for j.okafor from 10.20.1.21 port 51622 ssh2
+Dec 10 19:43:42 RS-APP01 sshd[2775]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 10 19:45:55 RS-APP01 sshd[4730]: Accepted publickey for j.okafor from 10.20.1.21 port 41140 ssh2
+Dec 10 19:48:45 RS-APP01 sshd[8112]: Accepted password for it.admin from 10.20.1.21 port 43484 ssh2
+Dec 10 19:51:04 RS-APP01 sshd[5876]: Accepted password for j.okafor from 10.20.1.21 port 42030 ssh2
+Dec 10 19:54:46 RS-APP01 sshd[4646]: Accepted password for deploy from 10.20.1.21 port 57876 ssh2
+Dec 10 19:55:59 RS-APP01 sshd[4301]: Accepted password for deploy from 10.20.1.21 port 58785 ssh2
+Dec 10 19:59:48 RS-APP01 su: Successful su for it.admin by root
+Dec 10 20:00:56 RS-APP01 sshd[3374]: Accepted password for it.admin from 10.20.1.21 port 48139 ssh2
+Dec 10 20:05:07 RS-APP01 sshd[6192]: Accepted password for deploy from 10.20.1.21 port 59608 ssh2
+Dec 10 20:08:29 RS-APP01 sshd[2527]: Accepted password for deploy from 10.20.1.21 port 48898 ssh2
+Dec 10 20:10:34 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 20:13:17 RS-APP01 sshd[5499]: Accepted password for it.admin from 10.20.1.21 port 51588 ssh2
+Dec 10 20:15:30 RS-APP01 sshd[4630]: Accepted publickey for deploy from 10.20.1.21 port 56039 ssh2
+Dec 10 20:18:42 RS-APP01 sshd[8718]: Accepted password for it.admin from 10.20.1.21 port 40083 ssh2
+Dec 10 20:21:23 RS-APP01 sshd[3442]: Accepted password for it.admin from 10.20.1.21 port 49264 ssh2
+Dec 10 20:24:57 RS-APP01 sshd[8576]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 10 20:26:33 RS-APP01 sshd[2725]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 10 20:29:17 RS-APP01 sshd[8533]: Accepted password for it.admin from 10.20.1.21 port 43995 ssh2
+Dec 10 20:32:22 RS-APP01 sshd[8206]: Accepted password for it.admin from 10.20.1.21 port 42068 ssh2
+Dec 10 20:34:34 RS-APP01 sshd[7297]: Accepted password for deploy from 10.20.1.21 port 53506 ssh2
+Dec 10 20:38:33 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 20:39:02 RS-APP01 sshd[8889]: Accepted password for deploy from 10.20.1.21 port 43604 ssh2
+Dec 10 20:43:33 RS-APP01 sshd[7364]: Accepted password for j.okafor from 10.20.1.21 port 54291 ssh2
+Dec 10 20:44:33 RS-APP01 sshd[2323]: Accepted publickey for j.okafor from 10.20.1.21 port 54958 ssh2
+Dec 10 20:48:02 RS-APP01 sshd[6994]: Accepted password for it.admin from 10.20.1.21 port 53245 ssh2
+Dec 10 20:50:09 RS-APP01 sshd[4010]: Accepted password for j.okafor from 10.20.1.21 port 53619 ssh2
+Dec 10 20:52:50 RS-APP01 sshd[5416]: Accepted password for deploy from 10.20.1.21 port 47543 ssh2
+Dec 10 20:55:11 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 20:58:13 RS-APP01 sshd[3734]: Accepted password for it.admin from 10.20.1.21 port 45598 ssh2
+Dec 10 21:00:27 RS-APP01 sshd[4677]: Accepted password for j.okafor from 10.20.1.21 port 44782 ssh2
+Dec 10 21:05:39 RS-APP01 sshd[8960]: Failed password for invalid user ubuntu from 10.20.7.51 port 49517 ssh2
+Dec 10 21:07:23 RS-APP01 sshd[3214]: Accepted password for deploy from 10.20.1.21 port 53752 ssh2
+Dec 10 21:10:36 RS-APP01 sshd[5877]: Accepted publickey for j.okafor from 10.20.1.21 port 45520 ssh2
+Dec 10 21:12:54 RS-APP01 sshd[4280]: Disconnected from user deploy 10.20.1.21 port 59032
+Dec 10 21:15:25 RS-APP01 sshd[3155]: Connection closed by authenticating user deploy 10.20.1.21 port 47900
+Dec 10 21:17:57 RS-APP01 sshd[7571]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 10 21:19:24 RS-APP01 sshd[5969]: Disconnected from user deploy 10.20.1.21 port 52861
+Dec 10 21:22:13 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:25:57 RS-APP01 sshd[4835]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 10 21:29:37 RS-APP01 sshd[3980]: Accepted password for it.admin from 10.20.1.21 port 53184 ssh2
+Dec 10 21:31:04 RS-APP01 sshd[4013]: Accepted password for deploy from 10.20.1.21 port 53294 ssh2
+Dec 10 21:33:24 RS-APP01 sshd[3080]: Accepted password for it.admin from 10.20.1.21 port 51909 ssh2
+Dec 10 21:36:27 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:40:42 RS-APP01 sshd[8305]: Accepted password for deploy from 10.20.1.21 port 47606 ssh2
+Dec 10 21:43:32 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:45:33 RS-APP01 sshd[2338]: Accepted password for it.admin from 10.20.1.21 port 40020 ssh2
+Dec 10 21:46:45 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:50:30 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:53:02 RS-APP01 sshd[4059]: Accepted password for deploy from 10.20.1.21 port 53026 ssh2
+Dec 10 21:54:32 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 21:59:01 RS-APP01 sshd[5955]: Accepted publickey for deploy from 10.20.1.21 port 59680 ssh2
+Dec 10 22:00:45 RS-APP01 sshd[6572]: Disconnected from user it.admin 10.20.1.21 port 51931
+Dec 10 22:03:22 RS-APP01 sshd[5183]: Accepted publickey for j.okafor from 10.20.1.21 port 50103 ssh2
+Dec 10 22:07:28 RS-APP01 sshd[2151]: Disconnected from user it.admin 10.20.1.21 port 49475
+Dec 10 22:08:04 RS-APP01 sshd[3723]: Accepted publickey for deploy from 10.20.1.21 port 55746 ssh2
+Dec 10 22:11:32 RS-APP01 sshd[4995]: Accepted password for j.okafor from 10.20.1.21 port 44655 ssh2
+Dec 10 22:13:48 RS-APP01 sshd[7064]: Accepted password for it.admin from 10.20.1.21 port 47353 ssh2
+Dec 10 22:18:37 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 22:21:25 RS-APP01 sshd[2158]: Accepted password for it.admin from 10.20.1.21 port 54601 ssh2
+Dec 10 22:22:39 RS-APP01 sshd[5785]: Accepted password for deploy from 10.20.1.21 port 55482 ssh2
+Dec 10 22:25:16 RS-APP01 sshd[7389]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 10 22:27:10 RS-APP01 sshd[3980]: Accepted publickey for j.okafor from 10.20.1.21 port 50352 ssh2
+Dec 10 22:30:08 RS-APP01 sshd[4214]: Connection closed by authenticating user j.okafor 10.20.1.21 port 49074
+Dec 10 22:35:00 RS-APP01 sshd[7840]: Accepted password for it.admin from 10.20.1.21 port 54666 ssh2
+Dec 10 22:36:25 RS-APP01 sshd[6491]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 10 22:40:23 RS-APP01 sshd[4018]: Accepted password for it.admin from 10.20.1.21 port 49135 ssh2
+Dec 10 22:41:24 RS-APP01 sshd[5974]: Accepted password for it.admin from 10.20.1.21 port 44673 ssh2
+Dec 10 22:45:03 RS-APP01 sshd[4426]: Accepted password for it.admin from 10.20.1.21 port 54354 ssh2
+Dec 10 22:48:20 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 22:50:55 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 22:51:30 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 22:54:22 RS-APP01 su: Successful su for it.admin by root
+Dec 10 22:57:36 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 23:01:08 RS-APP01 sshd[2273]: Accepted password for it.admin from 10.20.1.21 port 52655 ssh2
+Dec 10 23:04:13 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 23:06:21 RS-APP01 sshd[6132]: Accepted password for deploy from 10.20.1.21 port 47806 ssh2
+Dec 10 23:09:26 RS-APP01 sshd[8681]: Accepted password for j.okafor from 10.20.1.21 port 53950 ssh2
+Dec 10 23:11:01 RS-APP01 sshd[7205]: Accepted publickey for it.admin from 10.20.1.21 port 42589 ssh2
+Dec 10 23:15:37 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 10 23:16:47 RS-APP01 sshd[5448]: Disconnected from user j.okafor 10.20.1.21 port 53096
+Dec 10 23:19:49 RS-APP01 sshd[5813]: Accepted password for it.admin from 10.20.1.21 port 48130 ssh2
+Dec 10 23:22:58 RS-APP01 sshd[3214]: Accepted publickey for j.okafor from 10.20.1.21 port 55080 ssh2
+Dec 10 23:24:16 RS-APP01 sshd[6225]: Accepted password for deploy from 10.20.1.21 port 43692 ssh2
+Dec 10 23:28:00 RS-APP01 sshd[6402]: Accepted password for it.admin from 10.20.1.21 port 49995 ssh2
+Dec 10 23:29:22 RS-APP01 sshd[5818]: Accepted password for deploy from 10.20.1.21 port 59433 ssh2
+Dec 10 23:33:57 RS-APP01 sshd[6474]: Accepted publickey for j.okafor from 10.20.1.21 port 41940 ssh2
+Dec 10 23:36:27 RS-APP01 sshd[4996]: Disconnected from user it.admin 10.20.1.21 port 45259
+Dec 10 23:39:18 RS-APP01 sshd[5655]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 10 23:42:22 RS-APP01 sshd[7961]: Accepted publickey for deploy from 10.20.1.21 port 40196 ssh2
+Dec 10 23:42:57 RS-APP01 sshd[3364]: Accepted password for j.okafor from 10.20.1.21 port 54950 ssh2
+Dec 10 23:48:01 RS-APP01 sshd[2596]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 10 23:48:55 RS-APP01 sshd[4881]: Accepted password for j.okafor from 10.20.1.21 port 44476 ssh2
+Dec 10 23:50:57 RS-APP01 sshd[8073]: Accepted publickey for j.okafor from 10.20.1.21 port 41002 ssh2
+Dec 10 23:56:07 RS-APP01 sshd[5119]: Accepted password for it.admin from 10.20.1.21 port 54664 ssh2
+Dec 10 23:56:59 RS-APP01 sshd[7229]: Accepted password for it.admin from 10.20.1.21 port 56685 ssh2
+Dec 11 00:00:23 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 00:02:57 RS-APP01 sshd[8271]: Accepted password for deploy from 10.20.1.21 port 44038 ssh2
+Dec 11 00:05:28 RS-APP01 sshd[3814]: Accepted password for deploy from 10.20.1.21 port 59890 ssh2
+Dec 11 00:07:49 RS-APP01 sshd[3258]: Accepted password for deploy from 10.20.1.21 port 50069 ssh2
+Dec 11 00:12:00 RS-APP01 sshd[7185]: Accepted password for deploy from 10.20.1.21 port 56245 ssh2
+Dec 11 00:14:43 RS-APP01 sshd[2269]: Connection closed by authenticating user deploy 10.20.1.21 port 58057
+Dec 11 00:15:19 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 00:20:15 RS-APP01 sshd[5861]: Accepted publickey for j.okafor from 10.20.1.21 port 58865 ssh2
+Dec 11 00:22:13 RS-APP01 sshd[3886]: Accepted publickey for j.okafor from 10.20.1.21 port 57750 ssh2
+Dec 11 00:23:41 RS-APP01 sshd[6154]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 00:28:03 RS-APP01 sshd[6740]: Accepted publickey for deploy from 10.20.1.21 port 55789 ssh2
+Dec 11 00:30:43 RS-APP01 sshd[8024]: Accepted password for deploy from 10.20.1.21 port 58189 ssh2
+Dec 11 00:33:21 RS-APP01 sshd[3092]: Accepted password for deploy from 10.20.1.21 port 43380 ssh2
+Dec 11 00:34:56 RS-APP01 sshd[5139]: Accepted password for it.admin from 10.20.1.21 port 51399 ssh2
+Dec 11 00:39:12 RS-APP01 su: Successful su for it.admin by root
+Dec 11 00:40:27 RS-APP01 sshd[4284]: Accepted password for deploy from 10.20.1.21 port 49357 ssh2
+Dec 11 00:43:22 RS-APP01 sshd[8480]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 00:46:04 RS-APP01 sshd[3394]: Accepted publickey for it.admin from 10.20.1.21 port 53389 ssh2
+Dec 11 00:48:09 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 00:52:30 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 00:54:04 RS-APP01 sshd[6065]: Accepted password for it.admin from 10.20.1.21 port 44790 ssh2
+Dec 11 00:56:17 RS-APP01 sshd[7838]: Accepted password for j.okafor from 10.20.1.21 port 42903 ssh2
+Dec 11 01:00:38 RS-APP01 sshd[5409]: Accepted password for deploy from 10.20.1.21 port 52035 ssh2
+Dec 11 01:01:37 RS-APP01 sshd[6093]: Accepted password for j.okafor from 10.20.1.21 port 48675 ssh2
+Dec 11 01:06:21 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 01:07:13 RS-APP01 sshd[6042]: Accepted password for deploy from 10.20.1.21 port 43555 ssh2
+Dec 11 01:12:05 RS-APP01 sshd[6785]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 01:13:11 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 01:14:49 RS-APP01 sshd[4962]: Accepted password for deploy from 10.20.1.21 port 58027 ssh2
+Dec 11 01:19:19 RS-APP01 sshd[8393]: Accepted password for it.admin from 10.20.1.21 port 59817 ssh2
+Dec 11 01:20:58 RS-APP01 sshd[2852]: Accepted publickey for j.okafor from 10.20.1.21 port 42625 ssh2
+Dec 11 01:23:32 RS-APP01 sshd[7897]: Disconnected from user it.admin 10.20.1.21 port 59615
+Dec 11 01:26:11 RS-APP01 sshd[3253]: Accepted password for it.admin from 10.20.1.21 port 49052 ssh2
+Dec 11 01:28:32 RS-APP01 sshd[8649]: Accepted password for it.admin from 10.20.1.21 port 59102 ssh2
+Dec 11 01:32:55 RS-APP01 sshd[5729]: Accepted password for j.okafor from 10.20.1.21 port 49610 ssh2
+Dec 11 01:35:54 RS-APP01 sshd[4093]: Accepted password for deploy from 10.20.1.21 port 59883 ssh2
+Dec 11 01:37:05 RS-APP01 sshd[7633]: Accepted password for j.okafor from 10.20.1.21 port 55856 ssh2
+Dec 11 01:40:48 RS-APP01 sshd[5182]: Accepted password for deploy from 10.20.1.21 port 48221 ssh2
+Dec 11 01:43:34 RS-APP01 sshd[2794]: Accepted publickey for deploy from 10.20.1.21 port 53089 ssh2
+Dec 11 01:45:46 RS-APP01 sshd[2165]: Accepted password for deploy from 10.20.1.21 port 57616 ssh2
+Dec 11 01:47:22 RS-APP01 sshd[6703]: Accepted password for it.admin from 10.20.1.21 port 49308 ssh2
+Dec 11 01:50:47 RS-APP01 sshd[3635]: Disconnected from user deploy 10.20.1.21 port 48785
+Dec 11 01:53:49 RS-APP01 sshd[4400]: Failed password for invalid user oracle from 10.20.7.51 port 42813 ssh2
+Dec 11 01:57:19 RS-APP01 sshd[6021]: Failed password for invalid user test from 10.20.7.51 port 59621 ssh2
+Dec 11 01:59:52 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 02:02:44 RS-APP01 sshd[6129]: Disconnected from user j.okafor 10.20.1.21 port 53106
+Dec 11 02:03:37 RS-APP01 sshd[6627]: Accepted password for j.okafor from 10.20.1.21 port 54195 ssh2
+Dec 11 02:08:12 RS-APP01 sshd[7386]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 02:11:07 RS-APP01 sshd[5583]: Accepted password for it.admin from 10.20.1.21 port 52043 ssh2
+Dec 11 02:14:14 RS-APP01 sshd[8840]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 02:16:26 RS-APP01 sshd[3219]: Disconnected from user j.okafor 10.20.1.21 port 46553
+Dec 11 02:19:24 RS-APP01 sshd[6490]: Accepted password for j.okafor from 10.20.1.21 port 47750 ssh2
+Dec 11 02:22:22 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 02:24:18 RS-APP01 su: Successful su for it.admin by root
+Dec 11 02:25:22 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 02:28:57 RS-APP01 sshd[7799]: Accepted publickey for it.admin from 10.20.1.21 port 51185 ssh2
+Dec 11 02:31:37 RS-APP01 sshd[8555]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 02:35:50 RS-APP01 sshd[6618]: Accepted password for it.admin from 10.20.1.21 port 49467 ssh2
+Dec 11 02:37:57 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 02:39:16 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 02:43:11 RS-APP01 sshd[7058]: Accepted password for j.okafor from 10.20.1.21 port 47882 ssh2
+Dec 11 02:44:17 RS-APP01 sshd[7572]: Accepted password for deploy from 10.20.1.21 port 58748 ssh2
+Dec 11 02:49:02 RS-APP01 sshd[3646]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 02:51:34 RS-APP01 sshd[7968]: Accepted password for j.okafor from 10.20.1.21 port 40955 ssh2
+Dec 11 02:52:14 RS-APP01 sshd[6494]: Accepted publickey for it.admin from 10.20.1.21 port 55326 ssh2
+Dec 11 02:55:02 RS-APP01 sshd[8285]: Accepted password for deploy from 10.20.1.21 port 55260 ssh2
+Dec 11 02:59:49 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:02:46 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:03:16 RS-APP01 sshd[2632]: Accepted password for it.admin from 10.20.1.21 port 40500 ssh2
+Dec 11 03:08:04 RS-APP01 sshd[6243]: Connection closed by authenticating user deploy 10.20.1.21 port 54915
+Dec 11 03:09:26 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:11:24 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:16:03 RS-APP01 sshd[7191]: Accepted publickey for j.okafor from 10.20.1.21 port 40983 ssh2
+Dec 11 03:18:50 RS-APP01 sshd[8623]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 03:21:48 RS-APP01 sshd[2828]: Accepted password for deploy from 10.20.1.21 port 42992 ssh2
+Dec 11 03:22:08 RS-APP01 sshd[6089]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 03:27:00 RS-APP01 sshd[6159]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 03:29:49 RS-APP01 sshd[6254]: Accepted password for it.admin from 10.20.1.21 port 54695 ssh2
+Dec 11 03:32:08 RS-APP01 sshd[4478]: Accepted publickey for it.admin from 10.20.1.21 port 44497 ssh2
+Dec 11 03:34:56 RS-APP01 sshd[7459]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 03:36:52 RS-APP01 sshd[2256]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 03:38:35 RS-APP01 sshd[2402]: Accepted publickey for deploy from 10.20.1.21 port 53558 ssh2
+Dec 11 03:42:12 RS-APP01 sshd[6525]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 03:44:37 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:48:45 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 03:50:39 RS-APP01 sshd[7361]: Failed password for invalid user admin from 10.20.7.51 port 58019 ssh2
+Dec 11 03:53:57 RS-APP01 sshd[3043]: Accepted password for it.admin from 10.20.1.21 port 48413 ssh2
+Dec 11 03:55:52 RS-APP01 sshd[7852]: Accepted password for deploy from 10.20.1.21 port 40173 ssh2
+Dec 11 03:58:55 RS-APP01 sshd[2477]: Accepted publickey for deploy from 10.20.1.21 port 47885 ssh2
+Dec 11 04:00:33 RS-APP01 sshd[6181]: Accepted publickey for deploy from 10.20.1.21 port 58641 ssh2
+Dec 11 04:03:08 RS-APP01 sshd[3721]: Accepted publickey for it.admin from 10.20.1.21 port 43962 ssh2
+Dec 11 04:06:56 RS-APP01 sshd[7623]: Accepted password for j.okafor from 10.20.1.21 port 50955 ssh2
+Dec 11 04:10:12 RS-APP01 sshd[7846]: Disconnected from user j.okafor 10.20.1.21 port 58863
+Dec 11 04:12:31 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 04:14:45 RS-APP01 sshd[3399]: Accepted password for j.okafor from 10.20.1.21 port 54107 ssh2
+Dec 11 04:18:15 RS-APP01 sshd[6863]: Accepted password for deploy from 10.20.1.21 port 57553 ssh2
+Dec 11 04:21:22 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 04:23:20 RS-APP01 sshd[7111]: Connection closed by authenticating user it.admin 10.20.1.21 port 43556
+Dec 11 04:24:44 RS-APP01 sshd[5442]: Disconnected from user deploy 10.20.1.21 port 57111
+Dec 11 04:28:24 RS-APP01 su: Successful su for deploy by root
+Dec 11 04:30:05 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 04:33:13 RS-APP01 sshd[5951]: Accepted password for j.okafor from 10.20.1.21 port 46036 ssh2
+Dec 11 04:36:17 RS-APP01 sshd[5803]: Disconnected from user j.okafor 10.20.1.21 port 55048
+Dec 11 04:39:10 RS-APP01 sshd[5874]: Accepted password for j.okafor from 10.20.1.21 port 47924 ssh2
+Dec 11 04:40:50 RS-APP01 sshd[6395]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 04:45:44 RS-APP01 sshd[4937]: Accepted publickey for it.admin from 10.20.1.21 port 42985 ssh2
+Dec 11 04:46:33 RS-APP01 sshd[7772]: Accepted publickey for j.okafor from 10.20.1.21 port 58480 ssh2
+Dec 11 04:50:12 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 04:51:36 RS-APP01 sshd[2568]: Accepted password for deploy from 10.20.1.21 port 50643 ssh2
+Dec 11 04:56:35 RS-APP01 sshd[5639]: Accepted password for j.okafor from 10.20.1.21 port 40608 ssh2
+Dec 11 04:59:07 RS-APP01 sshd[8654]: Accepted publickey for j.okafor from 10.20.1.21 port 43576 ssh2
+Dec 11 05:01:47 RS-APP01 sshd[4290]: Accepted publickey for j.okafor from 10.20.1.21 port 42611 ssh2
+Dec 11 05:03:32 RS-APP01 sshd[3353]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 05:05:39 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 05:08:55 RS-APP01 sshd[3035]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 05:10:21 RS-APP01 sshd[7995]: Disconnected from user j.okafor 10.20.1.21 port 45394
+Dec 11 05:15:31 RS-APP01 sshd[4764]: Disconnected from user deploy 10.20.1.21 port 44211
+Dec 11 05:15:47 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 05:18:26 RS-APP01 sshd[4270]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 05:23:33 RS-APP01 sshd[3479]: Accepted publickey for deploy from 10.20.1.21 port 42816 ssh2
+Dec 11 05:24:28 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 05:28:07 RS-APP01 sshd[6065]: Disconnected from user j.okafor 10.20.1.21 port 44357
+Dec 11 05:31:16 RS-APP01 sshd[4166]: Accepted password for j.okafor from 10.20.1.21 port 56060 ssh2
+Dec 11 05:33:28 RS-APP01 sshd[3572]: Accepted password for j.okafor from 10.20.1.21 port 47432 ssh2
+Dec 11 05:36:52 RS-APP01 su: Successful su for deploy by root
+Dec 11 05:37:30 RS-APP01 sshd[6244]: Accepted publickey for deploy from 10.20.1.21 port 58245 ssh2
+Dec 11 05:42:07 RS-APP01 sshd[8912]: Accepted password for it.admin from 10.20.1.21 port 43368 ssh2
+Dec 11 05:44:17 RS-APP01 sshd[7723]: Disconnected from user it.admin 10.20.1.21 port 57993
+Dec 11 05:45:30 RS-APP01 sshd[5279]: Accepted password for deploy from 10.20.1.21 port 57213 ssh2
+Dec 11 05:49:26 RS-APP01 sshd[2624]: Accepted password for it.admin from 10.20.1.21 port 56475 ssh2
+Dec 11 05:51:46 RS-APP01 sshd[5794]: Accepted password for j.okafor from 10.20.1.21 port 57799 ssh2
+Dec 11 05:55:17 RS-APP01 sshd[2977]: Accepted publickey for it.admin from 10.20.1.21 port 53207 ssh2
+Dec 11 05:56:51 RS-APP01 sshd[6207]: Accepted password for j.okafor from 10.20.1.21 port 43695 ssh2
+Dec 11 05:59:23 RS-APP01 sshd[3098]: Accepted password for deploy from 10.20.1.21 port 53131 ssh2
+Dec 11 06:03:51 RS-APP01 sshd[4644]: Connection closed by authenticating user j.okafor 10.20.1.21 port 43147
+Dec 11 06:04:55 RS-APP01 sshd[4276]: Accepted password for j.okafor from 10.20.1.21 port 58648 ssh2
+Dec 11 06:07:53 RS-APP01 sshd[8195]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 06:10:45 RS-APP01 sshd[4395]: Accepted password for j.okafor from 10.20.1.21 port 51776 ssh2
+Dec 11 06:14:28 RS-APP01 sshd[7829]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 06:15:25 RS-APP01 sshd[6376]: Accepted password for j.okafor from 10.20.1.21 port 59776 ssh2
+Dec 11 06:20:19 RS-APP01 su: Successful su for deploy by root
+Dec 11 06:20:49 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 06:25:10 RS-APP01 sshd[5011]: Accepted publickey for it.admin from 10.20.1.21 port 47239 ssh2
+Dec 11 06:27:53 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 06:29:47 RS-APP01 sshd[6758]: Accepted password for it.admin from 10.20.1.21 port 51327 ssh2
+Dec 11 06:33:54 RS-APP01 sshd[2416]: Accepted password for it.admin from 10.20.1.21 port 41079 ssh2
+Dec 11 06:35:23 RS-APP01 sshd[6520]: Accepted password for j.okafor from 10.20.1.21 port 50997 ssh2
+Dec 11 06:38:36 RS-APP01 sshd[2293]: Accepted password for j.okafor from 10.20.1.21 port 44110 ssh2
+Dec 11 06:41:37 RS-APP01 sshd[5509]: Disconnected from user it.admin 10.20.1.21 port 58245
+Dec 11 06:44:13 RS-APP01 sshd[7748]: Accepted password for it.admin from 10.20.1.21 port 59982 ssh2
+Dec 11 06:46:08 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 06:47:45 RS-APP01 sshd[5651]: Accepted publickey for j.okafor from 10.20.1.21 port 58329 ssh2
+Dec 11 06:52:18 RS-APP01 sshd[4564]: Accepted password for j.okafor from 10.20.1.21 port 47845 ssh2
+Dec 11 06:54:43 RS-APP01 sshd[3646]: Accepted password for j.okafor from 10.20.1.21 port 42123 ssh2
+Dec 11 06:57:37 RS-APP01 sshd[5473]: Accepted publickey for it.admin from 10.20.1.21 port 52455 ssh2
+Dec 11 07:00:10 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 07:02:17 RS-APP01 sshd[3132]: Accepted publickey for it.admin from 10.20.1.21 port 54240 ssh2
+Dec 11 07:05:35 RS-APP01 sshd[7316]: Accepted password for it.admin from 10.20.1.21 port 41683 ssh2
+Dec 11 07:07:34 RS-APP01 sshd[5764]: Accepted password for it.admin from 10.20.1.21 port 49152 ssh2
+Dec 11 07:10:29 RS-APP01 sshd[4371]: Accepted password for it.admin from 10.20.1.21 port 55928 ssh2
+Dec 11 07:13:59 RS-APP01 sshd[6283]: Accepted publickey for j.okafor from 10.20.1.21 port 42309 ssh2
+Dec 11 07:15:00 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 07:18:58 RS-APP01 sshd[3078]: Disconnected from user j.okafor 10.20.1.21 port 55216
+Dec 11 07:20:14 RS-APP01 sshd[8180]: Accepted password for deploy from 10.20.1.21 port 50145 ssh2
+Dec 11 07:24:44 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 07:26:37 RS-APP01 sshd[2923]: Accepted password for it.admin from 10.20.1.21 port 51521 ssh2
+Dec 11 07:30:09 RS-APP01 sshd[2435]: Accepted password for it.admin from 10.20.1.21 port 51193 ssh2
+Dec 11 07:32:47 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 07:34:38 RS-APP01 sshd[8400]: Accepted password for it.admin from 10.20.1.21 port 42946 ssh2
+Dec 11 07:37:20 RS-APP01 sshd[3560]: Accepted password for it.admin from 10.20.1.21 port 42354 ssh2
+Dec 11 07:39:22 RS-APP01 sshd[2764]: Connection closed by authenticating user deploy 10.20.1.21 port 53545
+Dec 11 07:44:32 RS-APP01 sshd[6155]: Disconnected from user j.okafor 10.20.1.21 port 42243
+Dec 11 07:45:39 RS-APP01 sshd[3845]: Accepted publickey for deploy from 10.20.1.21 port 49419 ssh2
+Dec 11 07:48:49 RS-APP01 sshd[7887]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 07:52:29 RS-APP01 sshd[8375]: Disconnected from user j.okafor 10.20.1.21 port 56203
+Dec 11 07:54:08 RS-APP01 sshd[8597]: Accepted password for deploy from 10.20.1.21 port 58715 ssh2
+Dec 11 07:57:54 RS-APP01 sshd[2759]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 07:59:44 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:01:48 RS-APP01 sshd[4473]: Accepted password for j.okafor from 10.20.1.21 port 42350 ssh2
+Dec 11 08:05:37 RS-APP01 sshd[4635]: Accepted password for it.admin from 10.20.1.21 port 43308 ssh2
+Dec 11 08:08:42 RS-APP01 sshd[2736]: Accepted password for j.okafor from 10.20.1.21 port 46153 ssh2
+Dec 11 08:10:08 RS-APP01 sshd[7716]: Accepted publickey for it.admin from 10.20.1.21 port 44879 ssh2
+Dec 11 08:13:06 RS-APP01 su: Successful su for it.admin by root
+Dec 11 08:15:22 RS-APP01 sshd[7583]: Accepted password for it.admin from 10.20.1.21 port 50900 ssh2
+Dec 11 08:19:15 RS-APP01 sshd[5363]: Accepted password for it.admin from 10.20.1.21 port 41959 ssh2
+Dec 11 08:22:00 RS-APP01 sshd[3792]: Accepted password for deploy from 10.20.1.21 port 40039 ssh2
+Dec 11 08:24:33 RS-APP01 sshd[4175]: Accepted password for j.okafor from 10.20.1.21 port 54076 ssh2
+Dec 11 08:26:59 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:29:33 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:31:14 RS-APP01 sshd[7635]: Disconnected from user j.okafor 10.20.1.21 port 44425
+Dec 11 08:33:45 RS-APP01 sshd[5374]: Accepted password for j.okafor from 10.20.1.21 port 58199 ssh2
+Dec 11 08:38:20 RS-APP01 sshd[6083]: Connection closed by authenticating user deploy 10.20.1.21 port 55061
+Dec 11 08:38:57 RS-APP01 sshd[3149]: Accepted password for j.okafor from 10.20.1.21 port 43860 ssh2
+Dec 11 08:43:49 RS-APP01 sshd[4923]: Connection closed by authenticating user deploy 10.20.1.21 port 42459
+Dec 11 08:45:32 RS-APP01 sshd[6537]: Disconnected from user it.admin 10.20.1.21 port 42621
+Dec 11 08:48:08 RS-APP01 sshd[6105]: Accepted password for j.okafor from 10.20.1.21 port 43895 ssh2
+Dec 11 08:51:32 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:53:26 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:56:17 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 08:58:08 RS-APP01 sshd[4902]: Failed password for invalid user oracle from 10.20.7.51 port 50356 ssh2
+Dec 11 09:00:27 RS-APP01 sshd[2761]: Accepted password for deploy from 10.20.1.21 port 50407 ssh2
+Dec 11 09:05:38 RS-APP01 sshd[3740]: Accepted password for it.admin from 10.20.1.21 port 57630 ssh2
+Dec 11 09:06:32 RS-APP01 sshd[7414]: Accepted password for deploy from 10.20.1.21 port 50988 ssh2
+Dec 11 09:11:08 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 09:11:44 RS-APP01 sshd[5076]: Accepted password for it.admin from 10.20.1.21 port 42019 ssh2
+Dec 11 09:16:16 RS-APP01 sshd[6593]: Accepted publickey for deploy from 10.20.1.21 port 42014 ssh2
+Dec 11 09:18:57 RS-APP01 sshd[3735]: Disconnected from user it.admin 10.20.1.21 port 57263
+Dec 11 09:19:51 RS-APP01 sshd[6004]: Disconnected from user j.okafor 10.20.1.21 port 48372
+Dec 11 09:24:39 RS-APP01 sshd[6027]: Accepted password for j.okafor from 10.20.1.21 port 44844 ssh2
+Dec 11 09:24:47 RS-APP01 sshd[6106]: Accepted password for it.admin from 10.20.1.21 port 46012 ssh2
+Dec 11 09:29:54 RS-APP01 sshd[5869]: Accepted publickey for j.okafor from 10.20.1.21 port 53152 ssh2
+Dec 11 09:31:22 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 09:34:07 RS-APP01 sshd[6774]: Accepted password for it.admin from 10.20.1.21 port 50402 ssh2
+Dec 11 09:37:29 RS-APP01 sshd[8480]: Disconnected from user j.okafor 10.20.1.21 port 55830
+Dec 11 09:38:16 RS-APP01 sshd[8775]: Accepted password for j.okafor from 10.20.1.21 port 45222 ssh2
+Dec 11 09:42:12 RS-APP01 sshd[2410]: Accepted password for j.okafor from 10.20.1.21 port 47596 ssh2
+Dec 11 09:44:19 RS-APP01 sshd[6557]: Accepted password for j.okafor from 10.20.1.21 port 52777 ssh2
+Dec 11 09:48:35 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 09:50:59 RS-APP01 su: Successful su for deploy by root
+Dec 11 09:54:22 RS-APP01 sshd[8804]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 09:57:11 RS-APP01 sshd[7147]: Accepted publickey for j.okafor from 10.20.1.21 port 46153 ssh2
+Dec 11 09:58:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 09:59:56 RS-APP01 sshd[8640]: Accepted password for j.okafor from 10.20.1.21 port 59837 ssh2
+Dec 11 10:03:23 RS-APP01 sshd[2205]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 10:05:27 RS-APP01 sshd[2517]: Accepted password for it.admin from 10.20.1.21 port 53239 ssh2
+Dec 11 10:08:09 RS-APP01 sshd[2820]: Accepted password for deploy from 10.20.1.21 port 58587 ssh2
+Dec 11 10:10:47 RS-APP01 sshd[6881]: Accepted password for deploy from 10.20.1.21 port 53989 ssh2
+Dec 11 10:16:00 RS-APP01 sshd[8305]: Accepted password for deploy from 10.20.1.21 port 53011 ssh2
+Dec 11 10:16:35 RS-APP01 sshd[8876]: Accepted password for it.admin from 10.20.1.21 port 40092 ssh2
+Dec 11 10:19:02 RS-APP01 sshd[6048]: Disconnected from user it.admin 10.20.1.21 port 42154
+Dec 11 10:23:44 RS-APP01 sshd[2210]: Accepted password for j.okafor from 10.20.1.21 port 55187 ssh2
+Dec 11 10:26:18 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 10:29:10 RS-APP01 sshd[8743]: Accepted password for it.admin from 10.20.1.21 port 57966 ssh2
+Dec 11 10:30:27 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 10:32:33 RS-APP01 sshd[6887]: Accepted publickey for deploy from 10.20.1.21 port 50329 ssh2
+Dec 11 10:37:06 RS-APP01 sshd[7031]: Accepted publickey for j.okafor from 10.20.1.21 port 57169 ssh2
+Dec 11 10:39:32 RS-APP01 sshd[8892]: Accepted password for j.okafor from 10.20.1.21 port 47059 ssh2
+Dec 11 10:40:47 RS-APP01 sshd[3464]: Disconnected from user it.admin 10.20.1.21 port 42111
+Dec 11 10:44:46 RS-APP01 sshd[5276]: Accepted password for it.admin from 10.20.1.21 port 49500 ssh2
+Dec 11 10:47:48 RS-APP01 sshd[5207]: Accepted publickey for deploy from 10.20.1.21 port 41931 ssh2
+Dec 11 10:49:27 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 10:53:47 RS-APP01 sshd[8241]: Accepted password for j.okafor from 10.20.1.21 port 41060 ssh2
+Dec 11 10:56:40 RS-APP01 sshd[5225]: Accepted password for j.okafor from 10.20.1.21 port 41713 ssh2
+Dec 11 10:56:56 RS-APP01 sshd[5206]: Accepted password for deploy from 10.20.1.21 port 56913 ssh2
+Dec 11 11:01:46 RS-APP01 sshd[5229]: Accepted password for j.okafor from 10.20.1.21 port 47234 ssh2
+Dec 11 11:04:05 RS-APP01 sshd[2307]: Disconnected from user it.admin 10.20.1.21 port 45984
+Dec 11 11:06:07 RS-APP01 sshd[8839]: Accepted password for j.okafor from 10.20.1.21 port 44139 ssh2
+Dec 11 11:08:34 RS-APP01 sshd[6944]: Disconnected from user deploy 10.20.1.21 port 46516
+Dec 11 11:12:31 RS-APP01 sshd[6151]: Accepted password for it.admin from 10.20.1.21 port 53101 ssh2
+Dec 11 11:13:15 RS-APP01 sshd[3067]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 11:18:03 RS-APP01 sshd[3162]: Accepted password for it.admin from 10.20.1.21 port 41987 ssh2
+Dec 11 11:20:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 11:23:35 RS-APP01 sshd[4835]: Accepted password for it.admin from 10.20.1.21 port 50010 ssh2
+Dec 11 11:24:28 RS-APP01 sshd[3686]: Accepted publickey for it.admin from 10.20.1.21 port 57595 ssh2
+Dec 11 11:26:38 RS-APP01 sshd[7008]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 11:30:23 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 11:32:59 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 11:34:58 RS-APP01 sshd[3979]: Accepted password for it.admin from 10.20.1.21 port 42288 ssh2
+Dec 11 11:39:27 RS-APP01 sshd[5478]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 11:40:15 RS-APP01 sshd[2048]: Accepted publickey for j.okafor from 10.20.1.21 port 43933 ssh2
+Dec 11 11:43:44 RS-APP01 sshd[6565]: Accepted publickey for it.admin from 10.20.1.21 port 45979 ssh2
+Dec 11 11:45:51 RS-APP01 sshd[2344]: Accepted publickey for it.admin from 10.20.1.21 port 44401 ssh2
+Dec 11 11:49:26 RS-APP01 sshd[6339]: Disconnected from user j.okafor 10.20.1.21 port 49065
+Dec 11 11:51:55 RS-APP01 sshd[8320]: Accepted password for it.admin from 10.20.1.21 port 54419 ssh2
+Dec 11 11:54:00 RS-APP01 sshd[5375]: Accepted publickey for j.okafor from 10.20.1.21 port 47880 ssh2
+Dec 11 11:58:31 RS-APP01 sshd[4417]: Disconnected from user it.admin 10.20.1.21 port 57116
+Dec 11 12:01:01 RS-APP01 sshd[7490]: Accepted password for it.admin from 10.20.1.21 port 41517 ssh2
+Dec 11 12:02:43 RS-APP01 sshd[4694]: Accepted password for it.admin from 10.20.1.21 port 48542 ssh2
+Dec 11 12:06:55 RS-APP01 sshd[8219]: Accepted password for deploy from 10.20.1.21 port 55635 ssh2
+Dec 11 12:09:39 RS-APP01 sshd[5003]: Disconnected from user deploy 10.20.1.21 port 48633
+Dec 11 12:12:00 RS-APP01 sshd[3758]: Accepted password for it.admin from 10.20.1.21 port 41473 ssh2
+Dec 11 12:13:57 RS-APP01 sshd[6103]: Disconnected from user it.admin 10.20.1.21 port 44852
+Dec 11 12:15:18 RS-APP01 sshd[8947]: Accepted password for j.okafor from 10.20.1.21 port 44924 ssh2
+Dec 11 12:19:48 RS-APP01 sshd[6556]: Accepted password for deploy from 10.20.1.21 port 41013 ssh2
+Dec 11 12:23:12 RS-APP01 sshd[4542]: Accepted password for j.okafor from 10.20.1.21 port 45829 ssh2
+Dec 11 12:23:43 RS-APP01 sshd[4881]: Accepted password for j.okafor from 10.20.1.21 port 51343 ssh2
+Dec 11 12:27:35 RS-APP01 sshd[7575]: Accepted password for it.admin from 10.20.1.21 port 57064 ssh2
+Dec 11 12:29:43 RS-APP01 sshd[5921]: Accepted publickey for it.admin from 10.20.1.21 port 41104 ssh2
+Dec 11 12:31:41 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 12:35:50 RS-APP01 sshd[3192]: Disconnected from user j.okafor 10.20.1.21 port 43332
+Dec 11 12:37:50 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 12:39:50 RS-APP01 sshd[3454]: Disconnected from user deploy 10.20.1.21 port 59967
+Dec 11 12:43:54 RS-APP01 sshd[5378]: Accepted publickey for j.okafor from 10.20.1.21 port 44223 ssh2
+Dec 11 12:46:32 RS-APP01 sshd[8308]: Accepted password for it.admin from 10.20.1.21 port 55925 ssh2
+Dec 11 12:49:36 RS-APP01 sshd[2855]: Accepted password for it.admin from 10.20.1.21 port 56516 ssh2
+Dec 11 12:50:32 RS-APP01 sshd[3532]: Accepted password for it.admin from 10.20.1.21 port 53392 ssh2
+Dec 11 12:54:48 RS-APP01 sshd[2417]: Accepted publickey for j.okafor from 10.20.1.21 port 53126 ssh2
+Dec 11 12:57:11 RS-APP01 sshd[2247]: Disconnected from user it.admin 10.20.1.21 port 45316
+Dec 11 12:58:49 RS-APP01 sshd[3717]: Accepted password for it.admin from 10.20.1.21 port 56080 ssh2
+Dec 11 13:03:19 RS-APP01 sshd[8275]: Accepted password for it.admin from 10.20.1.21 port 56544 ssh2
+Dec 11 13:05:16 RS-APP01 sshd[4419]: Accepted password for j.okafor from 10.20.1.21 port 52534 ssh2
+Dec 11 13:08:31 RS-APP01 sshd[5004]: Accepted password for deploy from 10.20.1.21 port 41404 ssh2
+Dec 11 13:11:50 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:14:09 RS-APP01 sshd[7006]: Accepted password for deploy from 10.20.1.21 port 46018 ssh2
+Dec 11 13:16:59 RS-APP01 sshd[8956]: Accepted publickey for it.admin from 10.20.1.21 port 42564 ssh2
+Dec 11 13:17:35 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:20:46 RS-APP01 sshd[2420]: Accepted password for deploy from 10.20.1.21 port 49842 ssh2
+Dec 11 13:24:46 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:26:53 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:28:25 RS-APP01 sshd[3416]: Accepted publickey for j.okafor from 10.20.1.21 port 46553 ssh2
+Dec 11 13:33:10 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:34:30 RS-APP01 sshd[3795]: Accepted publickey for j.okafor from 10.20.1.21 port 57274 ssh2
+Dec 11 13:37:29 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:40:37 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:43:50 RS-APP01 sshd[2605]: Accepted password for deploy from 10.20.1.21 port 58715 ssh2
+Dec 11 13:46:28 RS-APP01 sshd[7789]: Accepted password for j.okafor from 10.20.1.21 port 51710 ssh2
+Dec 11 13:49:43 RS-APP01 sshd[8670]: Accepted password for it.admin from 10.20.1.21 port 58463 ssh2
+Dec 11 13:50:08 RS-APP01 sshd[3162]: Accepted password for j.okafor from 10.20.1.21 port 55215 ssh2
+Dec 11 13:54:33 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 13:58:01 RS-APP01 sshd[7675]: Accepted password for j.okafor from 10.20.1.21 port 52662 ssh2
+Dec 11 13:59:27 RS-APP01 sshd[4593]: Accepted password for j.okafor from 10.20.1.21 port 42252 ssh2
+Dec 11 14:02:20 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:04:57 RS-APP01 sshd[5502]: Accepted password for it.admin from 10.20.1.21 port 44346 ssh2
+Dec 11 14:08:01 RS-APP01 sshd[5147]: Accepted password for deploy from 10.20.1.21 port 40464 ssh2
+Dec 11 14:11:38 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:13:39 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:16:54 RS-APP01 sshd[2454]: Accepted password for it.admin from 10.20.1.21 port 44182 ssh2
+Dec 11 14:19:43 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:21:36 RS-APP01 sshd[3254]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 14:25:00 RS-APP01 sshd[4331]: Accepted password for j.okafor from 10.20.1.21 port 48652 ssh2
+Dec 11 14:26:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:30:33 RS-APP01 sshd[8648]: Accepted publickey for deploy from 10.20.1.21 port 58270 ssh2
+Dec 11 14:33:14 RS-APP01 sshd[2644]: Accepted password for j.okafor from 10.20.1.21 port 40558 ssh2
+Dec 11 14:34:38 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 14:37:10 RS-APP01 sshd[3168]: Disconnected from user deploy 10.20.1.21 port 56695
+Dec 11 14:39:18 RS-APP01 sshd[3214]: Disconnected from user deploy 10.20.1.21 port 52830
+Dec 11 14:44:03 RS-APP01 sshd[5810]: Accepted password for deploy from 10.20.1.21 port 50850 ssh2
+Dec 11 14:46:10 RS-APP01 sshd[2084]: Disconnected from user deploy 10.20.1.21 port 57219
+Dec 11 14:48:15 RS-APP01 sshd[3092]: Accepted password for it.admin from 10.20.1.21 port 40332 ssh2
+Dec 11 14:50:44 RS-APP01 sshd[2849]: Accepted publickey for j.okafor from 10.20.1.21 port 47457 ssh2
+Dec 11 14:53:32 RS-APP01 sshd[7771]: Accepted publickey for deploy from 10.20.1.21 port 55453 ssh2
+Dec 11 14:55:34 RS-APP01 sshd[4720]: Connection closed by authenticating user it.admin 10.20.1.21 port 55645
+Dec 11 14:57:56 RS-APP01 sshd[8406]: Accepted password for j.okafor from 10.20.1.21 port 41072 ssh2
+Dec 11 15:02:13 RS-APP01 sshd[5864]: Accepted password for j.okafor from 10.20.1.21 port 41635 ssh2
+Dec 11 15:04:30 RS-APP01 sshd[6974]: Accepted password for it.admin from 10.20.1.21 port 55987 ssh2
+Dec 11 15:07:32 RS-APP01 sshd[4604]: Accepted password for deploy from 10.20.1.21 port 40787 ssh2
+Dec 11 15:09:13 RS-APP01 sshd[6839]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 15:11:32 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:14:20 RS-APP01 sshd[8171]: Accepted password for j.okafor from 10.20.1.21 port 55867 ssh2
+Dec 11 15:18:36 RS-APP01 sshd[5105]: Accepted password for deploy from 10.20.1.21 port 50634 ssh2
+Dec 11 15:21:18 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:24:06 RS-APP01 sshd[3685]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 15:25:55 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:28:10 RS-APP01 sshd[4927]: Accepted password for deploy from 10.20.1.21 port 47417 ssh2
+Dec 11 15:31:23 RS-APP01 sshd[2962]: Accepted publickey for j.okafor from 10.20.1.21 port 48376 ssh2
+Dec 11 15:32:58 RS-APP01 sshd[8557]: Accepted password for deploy from 10.20.1.21 port 59603 ssh2
+Dec 11 15:36:53 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:38:29 RS-APP01 sshd[5009]: Disconnected from user it.admin 10.20.1.21 port 45405
+Dec 11 15:43:05 RS-APP01 sshd[7415]: Accepted password for deploy from 10.20.1.21 port 51796 ssh2
+Dec 11 15:45:53 RS-APP01 sshd[5023]: Accepted password for deploy from 10.20.1.21 port 56871 ssh2
+Dec 11 15:47:49 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:51:41 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 15:53:44 RS-APP01 sshd[7747]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 15:54:41 RS-APP01 sshd[6274]: Connection closed by authenticating user deploy 10.20.1.21 port 55847
+Dec 11 15:58:22 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:01:55 RS-APP01 sshd[8305]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 16:04:40 RS-APP01 sshd[2088]: Failed password for invalid user test from 10.20.7.51 port 52323 ssh2
+Dec 11 16:06:47 RS-APP01 sshd[5946]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 16:08:04 RS-APP01 sshd[2680]: Accepted password for it.admin from 10.20.1.21 port 56642 ssh2
+Dec 11 16:11:19 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:15:29 RS-APP01 sshd[3860]: Accepted password for j.okafor from 10.20.1.21 port 48918 ssh2
+Dec 11 16:16:57 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:19:39 RS-APP01 sshd[3214]: Accepted publickey for it.admin from 10.20.1.21 port 50692 ssh2
+Dec 11 16:23:10 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:25:47 RS-APP01 sshd[3961]: Accepted password for deploy from 10.20.1.21 port 42360 ssh2
+Dec 11 16:27:08 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:30:45 RS-APP01 sshd[2506]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 16:33:48 RS-APP01 sshd[7160]: Connection closed by authenticating user j.okafor 10.20.1.21 port 45747
+Dec 11 16:36:29 RS-APP01 sshd[8498]: Accepted password for it.admin from 10.20.1.21 port 43115 ssh2
+Dec 11 16:38:57 RS-APP01 sshd[6258]: Accepted password for j.okafor from 10.20.1.21 port 45861 ssh2
+Dec 11 16:40:33 RS-APP01 sshd[4420]: Connection closed by authenticating user it.admin 10.20.1.21 port 54490
+Dec 11 16:44:46 RS-APP01 sshd[4408]: Accepted publickey for it.admin from 10.20.1.21 port 44371 ssh2
+Dec 11 16:46:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 16:50:12 RS-APP01 sshd[4430]: Accepted password for it.admin from 10.20.1.21 port 45093 ssh2
+Dec 11 16:51:44 RS-APP01 sshd[6738]: Accepted password for it.admin from 10.20.1.21 port 47239 ssh2
+Dec 11 16:55:45 RS-APP01 sshd[5848]: Accepted password for j.okafor from 10.20.1.21 port 56015 ssh2
+Dec 11 16:57:24 RS-APP01 sshd[8831]: Disconnected from user j.okafor 10.20.1.21 port 48162
+Dec 11 17:01:23 RS-APP01 sshd[4154]: Accepted publickey for j.okafor from 10.20.1.21 port 42140 ssh2
+Dec 11 17:03:24 RS-APP01 sshd[5977]: Accepted publickey for j.okafor from 10.20.1.21 port 44374 ssh2
+Dec 11 17:06:49 RS-APP01 sshd[6282]: Disconnected from user it.admin 10.20.1.21 port 54075
+Dec 11 17:08:09 RS-APP01 sshd[5095]: Disconnected from user j.okafor 10.20.1.21 port 48013
+Dec 11 17:12:31 RS-APP01 sshd[7818]: Accepted password for it.admin from 10.20.1.21 port 46828 ssh2
+Dec 11 17:14:25 RS-APP01 sshd[7567]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 17:17:29 RS-APP01 sshd[5455]: Accepted password for it.admin from 10.20.1.21 port 44356 ssh2
+Dec 11 17:19:38 RS-APP01 sshd[5557]: Accepted password for it.admin from 10.20.1.21 port 59092 ssh2
+Dec 11 17:22:26 RS-APP01 sshd[2658]: Accepted password for deploy from 10.20.1.21 port 49721 ssh2
+Dec 11 17:24:35 RS-APP01 sshd[3778]: Accepted password for it.admin from 10.20.1.21 port 53485 ssh2
+Dec 11 17:27:36 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 17:30:02 RS-APP01 sshd[3444]: Accepted publickey for j.okafor from 10.20.1.21 port 58281 ssh2
+Dec 11 17:33:50 RS-APP01 sshd[6632]: Accepted password for deploy from 10.20.1.21 port 47544 ssh2
+Dec 11 17:36:22 RS-APP01 sshd[5470]: Accepted password for it.admin from 10.20.1.21 port 50995 ssh2
+Dec 11 17:39:58 RS-APP01 sshd[7195]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 17:40:47 RS-APP01 sshd[4110]: Accepted publickey for j.okafor from 10.20.1.21 port 53704 ssh2
+Dec 11 17:42:57 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 17:45:50 RS-APP01 sshd[7245]: Accepted publickey for it.admin from 10.20.1.21 port 56968 ssh2
+Dec 11 17:50:37 RS-APP01 sshd[2858]: Accepted publickey for deploy from 10.20.1.21 port 50969 ssh2
+Dec 11 17:52:04 RS-APP01 sshd[3053]: Failed password for invalid user oracle from 10.20.7.51 port 40363 ssh2
+Dec 11 17:55:39 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 17:58:18 RS-APP01 sshd[2368]: Accepted password for it.admin from 10.20.1.21 port 51751 ssh2
+Dec 11 17:59:31 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 18:02:45 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 18:04:57 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 18:08:42 RS-APP01 sshd[8520]: Accepted password for deploy from 10.20.1.21 port 52593 ssh2
+Dec 11 18:10:27 RS-APP01 sshd[7600]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 18:14:27 RS-APP01 sshd[8874]: Accepted password for j.okafor from 10.20.1.21 port 50489 ssh2
+Dec 11 18:15:39 RS-APP01 sshd[5989]: Connection closed by authenticating user it.admin 10.20.1.21 port 57097
+Dec 11 18:19:32 RS-APP01 sshd[2812]: Accepted publickey for it.admin from 10.20.1.21 port 44760 ssh2
+Dec 11 18:23:15 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 18:24:41 RS-APP01 sshd[3320]: Accepted password for it.admin from 10.20.1.21 port 58907 ssh2
+Dec 11 18:27:16 RS-APP01 sshd[5237]: Disconnected from user it.admin 10.20.1.21 port 55748
+Dec 11 18:31:13 RS-APP01 sshd[7732]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 18:34:04 RS-APP01 sshd[3265]: Connection closed by authenticating user j.okafor 10.20.1.21 port 59754
+Dec 11 18:34:55 RS-APP01 sshd[6978]: Accepted password for it.admin from 10.20.1.21 port 52003 ssh2
+Dec 11 18:37:00 RS-APP01 sshd[7213]: Accepted password for deploy from 10.20.1.21 port 57673 ssh2
+Dec 11 18:40:25 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 18:44:47 RS-APP01 sshd[5790]: Accepted publickey for deploy from 10.20.1.21 port 51254 ssh2
+Dec 11 18:46:24 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 18:49:08 RS-APP01 sshd[3191]: Accepted publickey for it.admin from 10.20.1.21 port 59559 ssh2
+Dec 11 18:52:51 RS-APP01 sshd[2109]: Accepted password for it.admin from 10.20.1.21 port 56282 ssh2
+Dec 11 18:54:48 RS-APP01 sshd[2500]: Accepted publickey for j.okafor from 10.20.1.21 port 41652 ssh2
+Dec 11 18:58:29 RS-APP01 sshd[7949]: Accepted password for deploy from 10.20.1.21 port 56951 ssh2
+Dec 11 19:00:08 RS-APP01 sshd[6079]: Accepted password for j.okafor from 10.20.1.21 port 40556 ssh2
+Dec 11 19:03:15 RS-APP01 sshd[8611]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 19:06:27 RS-APP01 sshd[7270]: Accepted publickey for j.okafor from 10.20.1.21 port 56867 ssh2
+Dec 11 19:07:45 RS-APP01 su: Successful su for deploy by root
+Dec 11 19:11:17 RS-APP01 sshd[7010]: Accepted password for j.okafor from 10.20.1.21 port 41442 ssh2
+Dec 11 19:14:43 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 19:17:27 RS-APP01 su: Successful su for j.okafor by root
+Dec 11 19:18:56 RS-APP01 sshd[7465]: Accepted password for deploy from 10.20.1.21 port 57158 ssh2
+Dec 11 19:21:40 RS-APP01 sshd[3518]: Accepted password for deploy from 10.20.1.21 port 59791 ssh2
+Dec 11 19:23:18 RS-APP01 sshd[7188]: Accepted password for deploy from 10.20.1.21 port 43286 ssh2
+Dec 11 19:27:31 RS-APP01 sshd[5502]: Accepted password for deploy from 10.20.1.21 port 41188 ssh2
+Dec 11 19:30:13 RS-APP01 sshd[6896]: Accepted publickey for j.okafor from 10.20.1.21 port 43724 ssh2
+Dec 11 19:31:30 RS-APP01 sshd[4525]: Accepted publickey for it.admin from 10.20.1.21 port 49112 ssh2
+Dec 11 19:35:52 RS-APP01 sshd[7630]: Disconnected from user j.okafor 10.20.1.21 port 45374
+Dec 11 19:37:05 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 19:41:48 RS-APP01 su: Successful su for deploy by root
+Dec 11 19:44:27 RS-APP01 sshd[2932]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 19:46:51 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 19:49:02 RS-APP01 su: Successful su for it.admin by root
+Dec 11 19:51:35 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 19:53:01 RS-APP01 sshd[2829]: Accepted publickey for deploy from 10.20.1.21 port 48424 ssh2
+Dec 11 19:55:29 RS-APP01 sshd[8800]: Accepted password for deploy from 10.20.1.21 port 56559 ssh2
+Dec 11 19:59:26 RS-APP01 sshd[7679]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 20:01:03 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 20:04:17 RS-APP01 sshd[2692]: Accepted password for it.admin from 10.20.1.21 port 53903 ssh2
+Dec 11 20:06:30 RS-APP01 sshd[4974]: Disconnected from user it.admin 10.20.1.21 port 46590
+Dec 11 20:10:05 RS-APP01 sshd[7202]: Accepted password for it.admin from 10.20.1.21 port 54256 ssh2
+Dec 11 20:12:38 RS-APP01 sshd[8860]: Accepted publickey for it.admin from 10.20.1.21 port 51697 ssh2
+Dec 11 20:16:44 RS-APP01 sshd[8916]: Accepted password for it.admin from 10.20.1.21 port 56385 ssh2
+Dec 11 20:19:10 RS-APP01 sshd[5291]: Accepted password for it.admin from 10.20.1.21 port 41693 ssh2
+Dec 11 20:20:37 RS-APP01 sshd[5228]: Accepted password for it.admin from 10.20.1.21 port 56776 ssh2
+Dec 11 20:23:14 RS-APP01 sshd[6098]: Accepted publickey for deploy from 10.20.1.21 port 59345 ssh2
+Dec 11 20:25:31 RS-APP01 sshd[4072]: Connection closed by authenticating user deploy 10.20.1.21 port 42583
+Dec 11 20:28:09 RS-APP01 sshd[8906]: Accepted password for deploy from 10.20.1.21 port 53009 ssh2
+Dec 11 20:32:41 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 20:35:25 RS-APP01 sshd[4509]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 11 20:37:47 RS-APP01 sshd[7902]: Connection closed by authenticating user j.okafor 10.20.1.21 port 51293
+Dec 11 20:41:17 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 20:43:18 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 20:44:07 RS-APP01 sshd[4799]: Accepted publickey for deploy from 10.20.1.21 port 47999 ssh2
+Dec 11 20:48:41 RS-APP01 sshd[8637]: Accepted publickey for it.admin from 10.20.1.21 port 50938 ssh2
+Dec 11 20:51:33 RS-APP01 sshd[6460]: Accepted password for it.admin from 10.20.1.21 port 51121 ssh2
+Dec 11 20:53:09 RS-APP01 sshd[7739]: Accepted password for it.admin from 10.20.1.21 port 57093 ssh2
+Dec 11 20:55:17 RS-APP01 sshd[4491]: Accepted password for deploy from 10.20.1.21 port 41947 ssh2
+Dec 11 20:59:49 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:02:59 RS-APP01 sshd[7704]: Accepted password for it.admin from 10.20.1.21 port 52157 ssh2
+Dec 11 21:05:26 RS-APP01 sshd[6488]: Accepted publickey for deploy from 10.20.1.21 port 53717 ssh2
+Dec 11 21:07:15 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:10:08 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:13:10 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:15:32 RS-APP01 sshd[3361]: Connection closed by authenticating user it.admin 10.20.1.21 port 50514
+Dec 11 21:18:43 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:21:38 RS-APP01 sshd[6802]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 11 21:23:34 RS-APP01 sshd[7813]: Accepted password for deploy from 10.20.1.21 port 41984 ssh2
+Dec 11 21:24:57 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:27:41 RS-APP01 sshd[4203]: Accepted password for j.okafor from 10.20.1.21 port 40167 ssh2
+Dec 11 21:30:18 RS-APP01 sshd[8588]: Accepted password for j.okafor from 10.20.1.21 port 46200 ssh2
+Dec 11 21:32:51 RS-APP01 sshd[8884]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 11 21:37:58 RS-APP01 sshd[2784]: Accepted publickey for j.okafor from 10.20.1.21 port 46670 ssh2
+Dec 11 21:39:24 RS-APP01 sshd[6953]: Accepted publickey for deploy from 10.20.1.21 port 45777 ssh2
+Dec 11 21:42:44 RS-APP01 sshd[8108]: Accepted publickey for deploy from 10.20.1.21 port 57205 ssh2
+Dec 11 21:45:45 RS-APP01 sshd[8627]: Disconnected from user deploy 10.20.1.21 port 42307
+Dec 11 21:48:34 RS-APP01 sshd[3658]: Connection closed by authenticating user j.okafor 10.20.1.21 port 50850
+Dec 11 21:50:35 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 21:51:50 RS-APP01 sshd[6201]: Connection closed by authenticating user deploy 10.20.1.21 port 46139
+Dec 11 21:56:53 RS-APP01 sshd[4714]: Accepted password for it.admin from 10.20.1.21 port 41458 ssh2
+Dec 11 21:59:24 RS-APP01 sshd[2094]: Accepted password for it.admin from 10.20.1.21 port 41316 ssh2
+Dec 11 22:01:45 RS-APP01 sshd[6523]: Accepted publickey for it.admin from 10.20.1.21 port 46107 ssh2
+Dec 11 22:05:18 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 22:06:27 RS-APP01 sshd[5220]: Accepted password for it.admin from 10.20.1.21 port 56011 ssh2
+Dec 11 22:08:18 RS-APP01 sshd[6520]: Accepted password for deploy from 10.20.1.21 port 59682 ssh2
+Dec 11 22:12:13 RS-APP01 sshd[4508]: Accepted password for it.admin from 10.20.1.21 port 42752 ssh2
+Dec 11 22:13:27 RS-APP01 sshd[4928]: Accepted password for deploy from 10.20.1.21 port 49166 ssh2
+Dec 11 22:16:31 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 22:20:21 RS-APP01 su: Successful su for deploy by root
+Dec 11 22:22:07 RS-APP01 sshd[3810]: Accepted password for deploy from 10.20.1.21 port 59137 ssh2
+Dec 11 22:26:26 RS-APP01 sshd[8990]: Accepted publickey for j.okafor from 10.20.1.21 port 49746 ssh2
+Dec 11 22:28:20 RS-APP01 sshd[4187]: Accepted password for deploy from 10.20.1.21 port 59787 ssh2
+Dec 11 22:30:00 RS-APP01 sshd[2652]: Accepted password for deploy from 10.20.1.21 port 57322 ssh2
+Dec 11 22:33:57 RS-APP01 sshd[5502]: Accepted password for deploy from 10.20.1.21 port 59000 ssh2
+Dec 11 22:37:28 RS-APP01 sshd[4223]: Accepted password for it.admin from 10.20.1.21 port 58918 ssh2
+Dec 11 22:39:40 RS-APP01 sshd[7795]: Accepted password for deploy from 10.20.1.21 port 48233 ssh2
+Dec 11 22:42:38 RS-APP01 sshd[2902]: Connection closed by authenticating user j.okafor 10.20.1.21 port 56987
+Dec 11 22:43:33 RS-APP01 sshd[2838]: Connection closed by authenticating user j.okafor 10.20.1.21 port 47418
+Dec 11 22:47:55 RS-APP01 sshd[2931]: Accepted publickey for deploy from 10.20.1.21 port 41661 ssh2
+Dec 11 22:50:12 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 22:53:54 RS-APP01 sshd[8386]: Accepted password for it.admin from 10.20.1.21 port 45921 ssh2
+Dec 11 22:56:37 RS-APP01 sshd[6279]: Accepted password for it.admin from 10.20.1.21 port 50776 ssh2
+Dec 11 22:57:11 RS-APP01 sshd[2884]: Accepted publickey for deploy from 10.20.1.21 port 55429 ssh2
+Dec 11 23:01:16 RS-APP01 sshd[7416]: Accepted password for deploy from 10.20.1.21 port 53207 ssh2
+Dec 11 23:04:38 RS-APP01 sshd[5581]: Accepted password for it.admin from 10.20.1.21 port 42305 ssh2
+Dec 11 23:07:15 RS-APP01 sshd[6525]: Accepted password for deploy from 10.20.1.21 port 44650 ssh2
+Dec 11 23:09:50 RS-APP01 sshd[7441]: Failed password for invalid user test from 10.20.7.51 port 50765 ssh2
+Dec 11 23:11:41 RS-APP01 sshd[5089]: Accepted password for j.okafor from 10.20.1.21 port 45338 ssh2
+Dec 11 23:15:08 RS-APP01 sshd[7515]: Disconnected from user j.okafor 10.20.1.21 port 41206
+Dec 11 23:16:58 RS-APP01 sshd[5474]: Accepted password for j.okafor from 10.20.1.21 port 45941 ssh2
+Dec 11 23:19:15 RS-APP01 sshd[7442]: Accepted password for j.okafor from 10.20.1.21 port 55338 ssh2
+Dec 11 23:22:00 RS-APP01 sshd[4423]: Disconnected from user j.okafor 10.20.1.21 port 55687
+Dec 11 23:25:32 RS-APP01 sshd[2443]: Disconnected from user it.admin 10.20.1.21 port 47549
+Dec 11 23:27:48 RS-APP01 sshd[3859]: Accepted password for j.okafor from 10.20.1.21 port 55666 ssh2
+Dec 11 23:31:09 RS-APP01 sshd[8635]: Accepted password for j.okafor from 10.20.1.21 port 43638 ssh2
+Dec 11 23:32:56 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 23:35:47 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 11 23:38:55 RS-APP01 sshd[5211]: Accepted publickey for it.admin from 10.20.1.21 port 51500 ssh2
+Dec 11 23:40:21 RS-APP01 sshd[5966]: Accepted password for it.admin from 10.20.1.21 port 53819 ssh2
+Dec 11 23:43:27 RS-APP01 sshd[2818]: Accepted password for deploy from 10.20.1.21 port 50626 ssh2
+Dec 11 23:45:29 RS-APP01 sshd[2321]: Accepted password for deploy from 10.20.1.21 port 55287 ssh2
+Dec 11 23:49:56 RS-APP01 sshd[4435]: Accepted password for it.admin from 10.20.1.21 port 42038 ssh2
+Dec 11 23:53:23 RS-APP01 sshd[8148]: Connection closed by authenticating user j.okafor 10.20.1.21 port 55000
+Dec 11 23:56:13 RS-APP01 sshd[4623]: Accepted publickey for j.okafor from 10.20.1.21 port 56986 ssh2
+Dec 11 23:58:12 RS-APP01 sshd[8949]: Accepted publickey for j.okafor from 10.20.1.21 port 46909 ssh2
+Dec 11 23:59:29 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 00:03:57 RS-APP01 sshd[6044]: Accepted publickey for j.okafor from 10.20.1.21 port 54083 ssh2
+Dec 12 00:05:53 RS-APP01 sshd[6871]: Accepted password for it.admin from 10.20.1.21 port 40322 ssh2
+Dec 12 00:07:36 RS-APP01 su: Successful su for it.admin by root
+Dec 12 00:10:32 RS-APP01 sshd[8088]: Accepted password for it.admin from 10.20.1.21 port 59094 ssh2
+Dec 12 00:14:35 RS-APP01 sshd[2232]: Accepted password for it.admin from 10.20.1.21 port 46211 ssh2
+Dec 12 00:16:38 RS-APP01 sshd[8820]: Accepted password for deploy from 10.20.1.21 port 53390 ssh2
+Dec 12 00:20:08 RS-APP01 sshd[3620]: Accepted publickey for deploy from 10.20.1.21 port 59718 ssh2
+Dec 12 00:21:31 RS-APP01 sshd[5299]: Connection closed by authenticating user deploy 10.20.1.21 port 43862
+Dec 12 00:23:23 RS-APP01 sshd[7474]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 00:27:06 RS-APP01 sshd[4168]: Accepted password for j.okafor from 10.20.1.21 port 48302 ssh2
+Dec 12 00:31:00 RS-APP01 sshd[5161]: Accepted password for it.admin from 10.20.1.21 port 47009 ssh2
+Dec 12 00:33:35 RS-APP01 sshd[6063]: Accepted publickey for j.okafor from 10.20.1.21 port 59845 ssh2
+Dec 12 00:35:36 RS-APP01 sshd[4349]: Accepted password for j.okafor from 10.20.1.21 port 57795 ssh2
+Dec 12 00:38:14 RS-APP01 sshd[7096]: Disconnected from user deploy 10.20.1.21 port 47238
+Dec 12 00:40:56 RS-APP01 sshd[8690]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 00:44:22 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 00:45:36 RS-APP01 sshd[2683]: Accepted publickey for it.admin from 10.20.1.21 port 43263 ssh2
+Dec 12 00:49:12 RS-APP01 sshd[7727]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 00:50:50 RS-APP01 sshd[4826]: Accepted password for j.okafor from 10.20.1.21 port 51835 ssh2
+Dec 12 00:55:26 RS-APP01 sshd[8847]: Accepted publickey for deploy from 10.20.1.21 port 47550 ssh2
+Dec 12 00:58:30 RS-APP01 sshd[3236]: Disconnected from user j.okafor 10.20.1.21 port 54256
+Dec 12 00:58:47 RS-APP01 sshd[4871]: Accepted password for deploy from 10.20.1.21 port 41741 ssh2
+Dec 12 01:01:54 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 01:06:32 RS-APP01 sshd[3346]: Accepted password for j.okafor from 10.20.1.21 port 58955 ssh2
+Dec 12 01:08:11 RS-APP01 sshd[5681]: Disconnected from user j.okafor 10.20.1.21 port 55232
+Dec 12 01:09:45 RS-APP01 sshd[6206]: Accepted publickey for deploy from 10.20.1.21 port 45309 ssh2
+Dec 12 01:13:43 RS-APP01 sshd[3376]: Accepted publickey for it.admin from 10.20.1.21 port 50823 ssh2
+Dec 12 01:16:07 RS-APP01 sshd[4035]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 01:19:01 RS-APP01 sshd[2121]: Accepted password for j.okafor from 10.20.1.21 port 45101 ssh2
+Dec 12 01:22:51 RS-APP01 sshd[3334]: Disconnected from user deploy 10.20.1.21 port 50449
+Dec 12 01:23:52 RS-APP01 sshd[8234]: Connection closed by authenticating user it.admin 10.20.1.21 port 45123
+Dec 12 01:26:02 RS-APP01 sshd[6775]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 01:30:40 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 01:32:36 RS-APP01 sshd[8204]: Disconnected from user j.okafor 10.20.1.21 port 41282
+Dec 12 01:34:43 RS-APP01 sshd[7354]: Accepted password for it.admin from 10.20.1.21 port 41994 ssh2
+Dec 12 01:38:14 RS-APP01 sshd[5066]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 01:40:53 RS-APP01 sshd[6858]: Accepted password for j.okafor from 10.20.1.21 port 43884 ssh2
+Dec 12 01:43:19 RS-APP01 sshd[5686]: Accepted password for deploy from 10.20.1.21 port 52291 ssh2
+Dec 12 01:47:12 RS-APP01 sshd[8651]: Disconnected from user deploy 10.20.1.21 port 58436
+Dec 12 01:48:26 RS-APP01 sshd[6684]: Accepted password for j.okafor from 10.20.1.21 port 46137 ssh2
+Dec 12 01:50:38 RS-APP01 sshd[5207]: Accepted publickey for deploy from 10.20.1.21 port 45720 ssh2
+Dec 12 01:55:16 RS-APP01 sshd[2451]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 01:55:41 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 01:59:05 RS-APP01 sshd[5803]: Accepted password for deploy from 10.20.1.21 port 58142 ssh2
+Dec 12 02:02:36 RS-APP01 sshd[4879]: Accepted password for it.admin from 10.20.1.21 port 47000 ssh2
+Dec 12 02:05:33 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 02:08:01 RS-APP01 sshd[3464]: Accepted password for j.okafor from 10.20.1.21 port 41063 ssh2
+Dec 12 02:09:14 RS-APP01 sshd[3358]: Disconnected from user it.admin 10.20.1.21 port 41699
+Dec 12 02:13:02 RS-APP01 sshd[7692]: Disconnected from user deploy 10.20.1.21 port 49585
+Dec 12 02:15:06 RS-APP01 sshd[3383]: Accepted password for j.okafor from 10.20.1.21 port 49741 ssh2
+Dec 12 02:17:06 RS-APP01 sshd[7960]: Disconnected from user j.okafor 10.20.1.21 port 51236
+Dec 12 02:20:43 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 02:22:39 RS-APP01 sshd[2743]: Disconnected from user j.okafor 10.20.1.21 port 40046
+Dec 12 02:25:50 RS-APP01 sshd[2398]: Accepted password for j.okafor from 10.20.1.21 port 47371 ssh2
+Dec 12 02:29:03 RS-APP01 sshd[7488]: Connection closed by authenticating user deploy 10.20.1.21 port 43878
+Dec 12 02:32:08 RS-APP01 sshd[5969]: Accepted password for j.okafor from 10.20.1.21 port 58466 ssh2
+Dec 12 02:35:44 RS-APP01 sshd[5291]: Accepted publickey for it.admin from 10.20.1.21 port 45220 ssh2
+Dec 12 02:36:39 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 02:39:42 RS-APP01 sshd[7061]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 02:43:45 RS-APP01 sshd[5955]: Accepted password for j.okafor from 10.20.1.21 port 56823 ssh2
+Dec 12 02:44:48 RS-APP01 sshd[7560]: Accepted password for j.okafor from 10.20.1.21 port 56799 ssh2
+Dec 12 02:49:06 RS-APP01 sshd[6082]: Accepted password for j.okafor from 10.20.1.21 port 45966 ssh2
+Dec 12 02:50:58 RS-APP01 sshd[7647]: Accepted publickey for j.okafor from 10.20.1.21 port 48925 ssh2
+Dec 12 02:54:36 RS-APP01 sshd[2337]: Accepted password for j.okafor from 10.20.1.21 port 47722 ssh2
+Dec 12 02:57:35 RS-APP01 sshd[6260]: Accepted publickey for deploy from 10.20.1.21 port 56828 ssh2
+Dec 12 02:59:26 RS-APP01 sshd[5501]: Accepted password for j.okafor from 10.20.1.21 port 49833 ssh2
+Dec 12 03:02:21 RS-APP01 sshd[3579]: Disconnected from user j.okafor 10.20.1.21 port 57173
+Dec 12 03:05:40 RS-APP01 sshd[5621]: Accepted publickey for it.admin from 10.20.1.21 port 57638 ssh2
+Dec 12 03:08:17 RS-APP01 sshd[5389]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 03:08:38 RS-APP01 sshd[7742]: Accepted publickey for deploy from 10.20.1.21 port 46652 ssh2
+Dec 12 03:12:29 RS-APP01 sshd[2607]: Accepted password for deploy from 10.20.1.21 port 44314 ssh2
+Dec 12 03:14:30 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 03:18:09 RS-APP01 sshd[4735]: Accepted password for deploy from 10.20.1.21 port 58370 ssh2
+Dec 12 03:20:19 RS-APP01 sshd[3832]: Disconnected from user deploy 10.20.1.21 port 43265
+Dec 12 03:23:57 RS-APP01 sshd[2364]: Accepted password for deploy from 10.20.1.21 port 43232 ssh2
+Dec 12 03:25:44 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 03:29:25 RS-APP01 sshd[5619]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 03:30:17 RS-APP01 sshd[2641]: Accepted password for j.okafor from 10.20.1.21 port 54470 ssh2
+Dec 12 03:35:16 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 03:37:51 RS-APP01 sshd[5300]: Accepted password for deploy from 10.20.1.21 port 54999 ssh2
+Dec 12 03:38:16 RS-APP01 sshd[5012]: Accepted password for j.okafor from 10.20.1.21 port 46060 ssh2
+Dec 12 03:41:30 RS-APP01 sshd[6421]: Disconnected from user it.admin 10.20.1.21 port 40538
+Dec 12 03:46:20 RS-APP01 sshd[4583]: Accepted publickey for j.okafor from 10.20.1.21 port 41255 ssh2
+Dec 12 03:48:39 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 03:51:23 RS-APP01 sshd[8259]: Accepted password for deploy from 10.20.1.21 port 52896 ssh2
+Dec 12 03:52:19 RS-APP01 sshd[4561]: Accepted password for j.okafor from 10.20.1.21 port 45289 ssh2
+Dec 12 03:56:57 RS-APP01 sshd[2862]: Accepted password for it.admin from 10.20.1.21 port 59834 ssh2
+Dec 12 03:58:31 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 04:01:52 RS-APP01 sshd[7960]: Accepted publickey for j.okafor from 10.20.1.21 port 54361 ssh2
+Dec 12 04:04:44 RS-APP01 sshd[3208]: Disconnected from user deploy 10.20.1.21 port 50085
+Dec 12 04:05:36 RS-APP01 sshd[2046]: Connection closed by authenticating user j.okafor 10.20.1.21 port 49518
+Dec 12 04:09:47 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 04:12:18 RS-APP01 sshd[3109]: Accepted password for deploy from 10.20.1.21 port 48377 ssh2
+Dec 12 04:15:02 RS-APP01 sshd[8723]: Accepted password for deploy from 10.20.1.21 port 52473 ssh2
+Dec 12 04:16:57 RS-APP01 sshd[4011]: Accepted password for it.admin from 10.20.1.21 port 51803 ssh2
+Dec 12 04:19:27 RS-APP01 sshd[5874]: Accepted password for j.okafor from 10.20.1.21 port 54007 ssh2
+Dec 12 04:22:32 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 04:26:00 RS-APP01 sshd[7463]: Disconnected from user it.admin 10.20.1.21 port 58306
+Dec 12 04:29:05 RS-APP01 sshd[8000]: Accepted password for it.admin from 10.20.1.21 port 50783 ssh2
+Dec 12 04:30:34 RS-APP01 sshd[3581]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 04:34:32 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 04:35:17 RS-APP01 sshd[7020]: Disconnected from user it.admin 10.20.1.21 port 48751
+Dec 12 04:38:04 RS-APP01 sshd[2562]: Accepted publickey for it.admin from 10.20.1.21 port 50476 ssh2
+Dec 12 04:42:29 RS-APP01 sshd[6939]: Accepted publickey for j.okafor from 10.20.1.21 port 43814 ssh2
+Dec 12 04:44:32 RS-APP01 sshd[3922]: Accepted password for deploy from 10.20.1.21 port 59507 ssh2
+Dec 12 04:45:59 RS-APP01 sshd[7609]: Accepted publickey for it.admin from 10.20.1.21 port 41502 ssh2
+Dec 12 04:50:52 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 04:53:25 RS-APP01 sshd[5512]: Accepted password for j.okafor from 10.20.1.21 port 41499 ssh2
+Dec 12 04:55:39 RS-APP01 sshd[3307]: Accepted password for deploy from 10.20.1.21 port 47585 ssh2
+Dec 12 04:59:05 RS-APP01 sshd[5450]: Connection closed by authenticating user j.okafor 10.20.1.21 port 44952
+Dec 12 05:01:33 RS-APP01 sshd[4716]: Accepted password for deploy from 10.20.1.21 port 48136 ssh2
+Dec 12 05:03:16 RS-APP01 sshd[2557]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 05:06:47 RS-APP01 sshd[8339]: Accepted password for it.admin from 10.20.1.21 port 57874 ssh2
+Dec 12 05:09:19 RS-APP01 su: Successful su for deploy by root
+Dec 12 05:11:43 RS-APP01 sshd[4939]: Accepted publickey for deploy from 10.20.1.21 port 51897 ssh2
+Dec 12 05:14:19 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 05:17:39 RS-APP01 sshd[7768]: Accepted publickey for j.okafor from 10.20.1.21 port 53834 ssh2
+Dec 12 05:20:20 RS-APP01 sshd[3912]: Accepted password for deploy from 10.20.1.21 port 54207 ssh2
+Dec 12 05:23:09 RS-APP01 sshd[8745]: Accepted password for deploy from 10.20.1.21 port 53723 ssh2
+Dec 12 05:24:05 RS-APP01 sshd[4571]: Accepted password for j.okafor from 10.20.1.21 port 53290 ssh2
+Dec 12 05:28:01 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 05:30:23 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 05:34:11 RS-APP01 sshd[7515]: Accepted password for it.admin from 10.20.1.21 port 50055 ssh2
+Dec 12 05:36:33 RS-APP01 sshd[4012]: Disconnected from user deploy 10.20.1.21 port 44074
+Dec 12 05:38:10 RS-APP01 sshd[6065]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 05:40:25 RS-APP01 sshd[7251]: Connection closed by authenticating user it.admin 10.20.1.21 port 44498
+Dec 12 05:43:55 RS-APP01 sshd[7634]: Accepted password for it.admin from 10.20.1.21 port 41293 ssh2
+Dec 12 05:47:11 RS-APP01 sshd[3763]: Accepted password for j.okafor from 10.20.1.21 port 55600 ssh2
+Dec 12 05:50:23 RS-APP01 sshd[7233]: Disconnected from user j.okafor 10.20.1.21 port 48183
+Dec 12 05:53:10 RS-APP01 sshd[2624]: Accepted password for deploy from 10.20.1.21 port 54164 ssh2
+Dec 12 05:54:38 RS-APP01 sshd[2257]: Accepted publickey for deploy from 10.20.1.21 port 41101 ssh2
+Dec 12 05:57:47 RS-APP01 su: Successful su for deploy by root
+Dec 12 06:00:48 RS-APP01 sshd[4895]: Disconnected from user it.admin 10.20.1.21 port 45350
+Dec 12 06:01:45 RS-APP01 sshd[8164]: Accepted password for deploy from 10.20.1.21 port 59154 ssh2
+Dec 12 06:06:27 RS-APP01 sshd[7172]: Accepted password for it.admin from 10.20.1.21 port 49188 ssh2
+Dec 12 06:08:31 RS-APP01 sshd[6339]: Connection closed by authenticating user it.admin 10.20.1.21 port 49610
+Dec 12 06:11:44 RS-APP01 sshd[2686]: Disconnected from user j.okafor 10.20.1.21 port 45010
+Dec 12 06:13:44 RS-APP01 sshd[4301]: Failed password for invalid user oracle from 10.20.7.51 port 43441 ssh2
+Dec 12 06:17:14 RS-APP01 sshd[8459]: Accepted password for j.okafor from 10.20.1.21 port 58034 ssh2
+Dec 12 06:19:45 RS-APP01 su: Successful su for it.admin by root
+Dec 12 06:20:49 RS-APP01 sshd[8548]: Accepted password for it.admin from 10.20.1.21 port 44424 ssh2
+Dec 12 06:25:51 RS-APP01 sshd[4830]: Accepted password for j.okafor from 10.20.1.21 port 45819 ssh2
+Dec 12 06:27:46 RS-APP01 sshd[4400]: Accepted publickey for j.okafor from 10.20.1.21 port 40990 ssh2
+Dec 12 06:28:51 RS-APP01 sshd[6629]: Accepted publickey for deploy from 10.20.1.21 port 45349 ssh2
+Dec 12 06:33:36 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 06:36:40 RS-APP01 sshd[6804]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 06:39:30 RS-APP01 sshd[8904]: Accepted password for deploy from 10.20.1.21 port 57951 ssh2
+Dec 12 06:40:08 RS-APP01 sshd[2664]: Accepted publickey for deploy from 10.20.1.21 port 43870 ssh2
+Dec 12 06:43:18 RS-APP01 sshd[2618]: Accepted password for j.okafor from 10.20.1.21 port 55912 ssh2
+Dec 12 06:45:19 RS-APP01 sshd[4982]: Accepted password for j.okafor from 10.20.1.21 port 53751 ssh2
+Dec 12 06:49:51 RS-APP01 su: Successful su for it.admin by root
+Dec 12 06:51:33 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 06:53:14 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 06:56:35 RS-APP01 sshd[4187]: Accepted password for deploy from 10.20.1.21 port 58578 ssh2
+Dec 12 07:00:53 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 07:02:05 RS-APP01 sshd[6781]: Accepted password for it.admin from 10.20.1.21 port 43859 ssh2
+Dec 12 07:06:22 RS-APP01 sshd[4839]: Disconnected from user deploy 10.20.1.21 port 54021
+Dec 12 07:07:17 RS-APP01 sshd[7565]: Accepted password for it.admin from 10.20.1.21 port 54634 ssh2
+Dec 12 07:11:13 RS-APP01 sshd[6293]: Accepted publickey for deploy from 10.20.1.21 port 42038 ssh2
+Dec 12 07:12:17 RS-APP01 sshd[7626]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 07:16:25 RS-APP01 sshd[8118]: Accepted password for deploy from 10.20.1.21 port 41638 ssh2
+Dec 12 07:18:30 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 07:21:01 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 07:24:10 RS-APP01 sshd[5110]: Accepted publickey for it.admin from 10.20.1.21 port 56089 ssh2
+Dec 12 07:26:44 RS-APP01 sshd[3817]: Disconnected from user j.okafor 10.20.1.21 port 40256
+Dec 12 07:30:45 RS-APP01 sshd[4253]: Accepted publickey for deploy from 10.20.1.21 port 47243 ssh2
+Dec 12 07:33:40 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 07:35:52 RS-APP01 sshd[4709]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 07:37:22 RS-APP01 sshd[2314]: Accepted password for deploy from 10.20.1.21 port 58587 ssh2
+Dec 12 07:40:55 RS-APP01 sshd[8138]: Accepted password for j.okafor from 10.20.1.21 port 52928 ssh2
+Dec 12 07:43:25 RS-APP01 sshd[7277]: Accepted password for j.okafor from 10.20.1.21 port 43761 ssh2
+Dec 12 07:47:12 RS-APP01 sshd[6196]: Accepted password for deploy from 10.20.1.21 port 51791 ssh2
+Dec 12 07:48:07 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 07:50:52 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 07:54:17 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 07:55:33 RS-APP01 sshd[5233]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 07:58:12 RS-APP01 sshd[2456]: Accepted password for j.okafor from 10.20.1.21 port 44938 ssh2
+Dec 12 08:01:00 RS-APP01 sshd[2247]: Accepted password for it.admin from 10.20.1.21 port 45737 ssh2
+Dec 12 08:05:52 RS-APP01 sshd[6352]: Disconnected from user j.okafor 10.20.1.21 port 46825
+Dec 12 08:06:29 RS-APP01 sshd[2930]: Disconnected from user j.okafor 10.20.1.21 port 50812
+Dec 12 08:10:20 RS-APP01 sshd[8111]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 08:12:21 RS-APP01 sshd[5232]: Accepted password for deploy from 10.20.1.21 port 40044 ssh2
+Dec 12 08:15:16 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 08:18:25 RS-APP01 sshd[8188]: Accepted password for it.admin from 10.20.1.21 port 49861 ssh2
+Dec 12 08:20:36 RS-APP01 sshd[2096]: Accepted publickey for j.okafor from 10.20.1.21 port 54589 ssh2
+Dec 12 08:22:51 RS-APP01 sshd[6644]: Accepted password for deploy from 10.20.1.21 port 48051 ssh2
+Dec 12 08:27:04 RS-APP01 sshd[7350]: Accepted publickey for j.okafor from 10.20.1.21 port 59089 ssh2
+Dec 12 08:28:55 RS-APP01 sshd[5021]: Disconnected from user deploy 10.20.1.21 port 55067
+Dec 12 08:31:21 RS-APP01 sshd[4529]: Accepted publickey for deploy from 10.20.1.21 port 53583 ssh2
+Dec 12 08:35:51 RS-APP01 sshd[6950]: Accepted password for deploy from 10.20.1.21 port 50610 ssh2
+Dec 12 08:38:18 RS-APP01 sshd[5732]: Accepted password for deploy from 10.20.1.21 port 40878 ssh2
+Dec 12 08:41:22 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 08:43:29 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 08:46:36 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 08:47:15 RS-APP01 sshd[4182]: Accepted publickey for deploy from 10.20.1.21 port 49798 ssh2
+Dec 12 08:51:29 RS-APP01 sshd[6379]: Accepted publickey for it.admin from 10.20.1.21 port 56472 ssh2
+Dec 12 08:54:08 RS-APP01 sshd[4090]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 08:57:26 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 08:58:07 RS-APP01 sshd[6758]: Accepted password for deploy from 10.20.1.21 port 51447 ssh2
+Dec 12 09:00:31 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 09:04:54 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 09:07:37 RS-APP01 sshd[3512]: Connection closed by authenticating user it.admin 10.20.1.21 port 46736
+Dec 12 09:10:43 RS-APP01 sshd[5550]: Disconnected from user it.admin 10.20.1.21 port 51633
+Dec 12 09:13:28 RS-APP01 sshd[8377]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 09:15:39 RS-APP01 sshd[5537]: Accepted password for j.okafor from 10.20.1.21 port 44281 ssh2
+Dec 12 09:19:05 RS-APP01 sshd[3220]: Accepted publickey for it.admin from 10.20.1.21 port 42855 ssh2
+Dec 12 09:19:38 RS-APP01 sshd[4016]: Accepted password for j.okafor from 10.20.1.21 port 58097 ssh2
+Dec 12 09:22:26 RS-APP01 su: Successful su for it.admin by root
+Dec 12 09:27:10 RS-APP01 sshd[8788]: Disconnected from user j.okafor 10.20.1.21 port 40430
+Dec 12 09:28:46 RS-APP01 sshd[6859]: Connection closed by authenticating user it.admin 10.20.1.21 port 57061
+Dec 12 09:30:28 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 09:33:19 RS-APP01 sshd[2096]: Disconnected from user j.okafor 10.20.1.21 port 58622
+Dec 12 09:36:14 RS-APP01 sshd[3844]: Accepted password for it.admin from 10.20.1.21 port 59678 ssh2
+Dec 12 09:39:37 RS-APP01 su: Successful su for deploy by root
+Dec 12 09:41:02 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 09:45:01 RS-APP01 sshd[3056]: Accepted password for deploy from 10.20.1.21 port 54008 ssh2
+Dec 12 09:48:30 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 09:49:53 RS-APP01 sshd[8089]: Accepted password for it.admin from 10.20.1.21 port 52066 ssh2
+Dec 12 09:53:10 RS-APP01 sshd[5385]: Accepted password for it.admin from 10.20.1.21 port 56824 ssh2
+Dec 12 09:55:14 RS-APP01 sshd[4169]: Disconnected from user it.admin 10.20.1.21 port 47209
+Dec 12 09:59:48 RS-APP01 sshd[4511]: Accepted password for j.okafor from 10.20.1.21 port 54041 ssh2
+Dec 12 10:01:52 RS-APP01 sshd[5509]: Accepted password for it.admin from 10.20.1.21 port 45464 ssh2
+Dec 12 10:03:11 RS-APP01 sshd[3533]: Disconnected from user j.okafor 10.20.1.21 port 41311
+Dec 12 10:06:39 RS-APP01 sshd[4370]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 10:08:03 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 10:13:10 RS-APP01 sshd[4679]: Disconnected from user j.okafor 10.20.1.21 port 56944
+Dec 12 10:13:31 RS-APP01 sshd[5772]: Accepted publickey for it.admin from 10.20.1.21 port 50449 ssh2
+Dec 12 10:17:18 RS-APP01 sshd[2821]: Accepted publickey for j.okafor from 10.20.1.21 port 59648 ssh2
+Dec 12 10:19:25 RS-APP01 sshd[6182]: Accepted password for j.okafor from 10.20.1.21 port 50012 ssh2
+Dec 12 10:22:43 RS-APP01 sshd[4723]: Accepted publickey for deploy from 10.20.1.21 port 46777 ssh2
+Dec 12 10:25:37 RS-APP01 sshd[2231]: Connection closed by authenticating user j.okafor 10.20.1.21 port 41265
+Dec 12 10:27:51 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 10:29:45 RS-APP01 sshd[4672]: Accepted password for deploy from 10.20.1.21 port 43610 ssh2
+Dec 12 10:34:36 RS-APP01 sshd[8920]: Accepted publickey for deploy from 10.20.1.21 port 55090 ssh2
+Dec 12 10:37:02 RS-APP01 sshd[3247]: Accepted publickey for it.admin from 10.20.1.21 port 43992 ssh2
+Dec 12 10:39:56 RS-APP01 sshd[8115]: Accepted password for it.admin from 10.20.1.21 port 51085 ssh2
+Dec 12 10:41:43 RS-APP01 sshd[2229]: Accepted publickey for it.admin from 10.20.1.21 port 40492 ssh2
+Dec 12 10:44:41 RS-APP01 sshd[7275]: Accepted password for it.admin from 10.20.1.21 port 49375 ssh2
+Dec 12 10:47:45 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 10:49:35 RS-APP01 su: Successful su for it.admin by root
+Dec 12 10:52:30 RS-APP01 sshd[5683]: Accepted password for it.admin from 10.20.1.21 port 47979 ssh2
+Dec 12 10:54:57 RS-APP01 sshd[4508]: Accepted password for it.admin from 10.20.1.21 port 43308 ssh2
+Dec 12 10:57:17 RS-APP01 sshd[7374]: Accepted password for deploy from 10.20.1.21 port 45656 ssh2
+Dec 12 11:01:07 RS-APP01 sshd[3722]: Disconnected from user deploy 10.20.1.21 port 59713
+Dec 12 11:02:13 RS-APP01 sshd[3719]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 11:07:12 RS-APP01 sshd[6862]: Accepted password for deploy from 10.20.1.21 port 53282 ssh2
+Dec 12 11:08:53 RS-APP01 sshd[2721]: Accepted password for j.okafor from 10.20.1.21 port 42833 ssh2
+Dec 12 11:11:08 RS-APP01 su: Successful su for it.admin by root
+Dec 12 11:13:55 RS-APP01 sshd[2323]: Accepted password for it.admin from 10.20.1.21 port 58580 ssh2
+Dec 12 11:17:07 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 11:19:07 RS-APP01 sshd[6000]: Accepted publickey for it.admin from 10.20.1.21 port 59220 ssh2
+Dec 12 11:23:36 RS-APP01 sshd[2748]: Accepted publickey for deploy from 10.20.1.21 port 46829 ssh2
+Dec 12 11:25:34 RS-APP01 sshd[5690]: Accepted password for j.okafor from 10.20.1.21 port 44128 ssh2
+Dec 12 11:29:02 RS-APP01 sshd[4859]: Accepted password for deploy from 10.20.1.21 port 59293 ssh2
+Dec 12 11:31:19 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 11:33:57 RS-APP01 sshd[6769]: Accepted password for it.admin from 10.20.1.21 port 41117 ssh2
+Dec 12 11:36:05 RS-APP01 sshd[7654]: Accepted password for deploy from 10.20.1.21 port 55131 ssh2
+Dec 12 11:37:23 RS-APP01 sshd[3228]: Accepted publickey for deploy from 10.20.1.21 port 45203 ssh2
+Dec 12 11:40:27 RS-APP01 sshd[6713]: Accepted publickey for deploy from 10.20.1.21 port 44869 ssh2
+Dec 12 11:45:17 RS-APP01 sshd[5359]: Accepted publickey for deploy from 10.20.1.21 port 49763 ssh2
+Dec 12 11:47:43 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 11:50:33 RS-APP01 sshd[5446]: Disconnected from user j.okafor 10.20.1.21 port 49907
+Dec 12 11:52:16 RS-APP01 sshd[5378]: Accepted password for deploy from 10.20.1.21 port 52834 ssh2
+Dec 12 11:55:20 RS-APP01 sshd[7429]: Connection closed by authenticating user deploy 10.20.1.21 port 40259
+Dec 12 11:56:31 RS-APP01 sshd[3286]: Accepted password for j.okafor from 10.20.1.21 port 57505 ssh2
+Dec 12 11:59:32 RS-APP01 sshd[4543]: Connection closed by authenticating user deploy 10.20.1.21 port 42414
+Dec 12 12:03:27 RS-APP01 sshd[7456]: Accepted password for j.okafor from 10.20.1.21 port 46772 ssh2
+Dec 12 12:06:02 RS-APP01 sshd[4115]: Accepted password for it.admin from 10.20.1.21 port 51096 ssh2
+Dec 12 12:08:02 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:11:27 RS-APP01 sshd[5188]: Accepted password for deploy from 10.20.1.21 port 47449 ssh2
+Dec 12 12:15:01 RS-APP01 sshd[3922]: Accepted password for j.okafor from 10.20.1.21 port 50972 ssh2
+Dec 12 12:16:41 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:18:04 RS-APP01 sshd[6046]: Accepted password for deploy from 10.20.1.21 port 46183 ssh2
+Dec 12 12:20:56 RS-APP01 sshd[5402]: Accepted publickey for j.okafor from 10.20.1.21 port 57427 ssh2
+Dec 12 12:23:33 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:27:55 RS-APP01 sshd[7955]: Accepted password for it.admin from 10.20.1.21 port 46077 ssh2
+Dec 12 12:30:37 RS-APP01 sshd[5820]: Accepted password for it.admin from 10.20.1.21 port 42706 ssh2
+Dec 12 12:33:53 RS-APP01 sshd[3540]: Disconnected from user it.admin 10.20.1.21 port 59896
+Dec 12 12:34:38 RS-APP01 sshd[2023]: Disconnected from user it.admin 10.20.1.21 port 41564
+Dec 12 12:37:53 RS-APP01 sshd[4916]: Accepted password for deploy from 10.20.1.21 port 47185 ssh2
+Dec 12 12:42:02 RS-APP01 sshd[5911]: Accepted password for deploy from 10.20.1.21 port 56103 ssh2
+Dec 12 12:44:07 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:47:37 RS-APP01 sshd[3968]: Accepted password for j.okafor from 10.20.1.21 port 57609 ssh2
+Dec 12 12:47:44 RS-APP01 useradd[731]: new user: name=backupops, UID=1002, GID=1002, home=/home/backupops, shell=/bin/bash
+Dec 12 12:48:44 RS-APP01 usermod[742]: add 'backupops' to group 'sudo'
+Dec 12 12:50:12 RS-APP01 sshd[4620]: Accepted password for deploy from 10.20.1.21 port 57121 ssh2
+Dec 12 12:50:44 RS-APP01 sudo: backupops : TTY=pts/1 ; PWD=/home/backupops ; USER=root ; COMMAND=/bin/bash -c id
+Dec 12 12:52:34 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:53:12 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 12:56:38 RS-APP01 sshd[7352]: Accepted password for deploy from 10.20.1.21 port 41036 ssh2
+Dec 12 12:59:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 13:02:24 RS-APP01 sshd[4828]: Accepted publickey for deploy from 10.20.1.21 port 54049 ssh2
+Dec 12 13:04:19 RS-APP01 sshd[7620]: Accepted password for it.admin from 10.20.1.21 port 42485 ssh2
+Dec 12 13:07:32 RS-APP01 sshd[6672]: Accepted password for deploy from 10.20.1.21 port 44285 ssh2
+Dec 12 13:11:14 RS-APP01 sshd[6305]: Accepted publickey for j.okafor from 10.20.1.21 port 52747 ssh2
+Dec 12 13:13:39 RS-APP01 sshd[4745]: Accepted publickey for it.admin from 10.20.1.21 port 47638 ssh2
+Dec 12 13:15:59 RS-APP01 sshd[7205]: Disconnected from user deploy 10.20.1.21 port 41459
+Dec 12 13:19:16 RS-APP01 sshd[5691]: Failed password for invalid user oracle from 10.20.7.51 port 56069 ssh2
+Dec 12 13:22:38 RS-APP01 sshd[2615]: Accepted password for j.okafor from 10.20.1.21 port 57309 ssh2
+Dec 12 13:23:37 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 13:28:10 RS-APP01 sshd[3249]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 13:29:28 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 13:33:10 RS-APP01 sshd[6059]: Accepted password for it.admin from 10.20.1.21 port 55419 ssh2
+Dec 12 13:36:12 RS-APP01 su: Successful su for it.admin by root
+Dec 12 13:37:44 RS-APP01 sshd[7896]: Accepted publickey for j.okafor from 10.20.1.21 port 47250 ssh2
+Dec 12 13:39:15 RS-APP01 sshd[8797]: Accepted publickey for j.okafor from 10.20.1.21 port 56240 ssh2
+Dec 12 13:43:29 RS-APP01 sshd[2278]: Accepted password for it.admin from 10.20.1.21 port 47158 ssh2
+Dec 12 13:46:21 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 13:49:03 RS-APP01 sshd[7105]: Disconnected from user j.okafor 10.20.1.21 port 50627
+Dec 12 13:50:17 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 13:54:37 RS-APP01 sshd[2313]: Accepted publickey for j.okafor from 10.20.1.21 port 52205 ssh2
+Dec 12 13:57:56 RS-APP01 sshd[5831]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 13:59:50 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 14:01:02 RS-APP01 su: Successful su for deploy by root
+Dec 12 14:04:04 RS-APP01 sshd[5037]: Accepted password for it.admin from 10.20.1.21 port 51661 ssh2
+Dec 12 14:08:08 RS-APP01 sshd[8915]: Accepted password for j.okafor from 10.20.1.21 port 55847 ssh2
+Dec 12 14:09:26 RS-APP01 sshd[2813]: Accepted password for deploy from 10.20.1.21 port 54800 ssh2
+Dec 12 14:14:09 RS-APP01 sshd[8755]: Disconnected from user deploy 10.20.1.21 port 43258
+Dec 12 14:16:33 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 14:18:58 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 14:20:21 RS-APP01 sshd[6806]: Accepted password for j.okafor from 10.20.1.21 port 59312 ssh2
+Dec 12 14:22:55 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 14:26:47 RS-APP01 sshd[7279]: Disconnected from user it.admin 10.20.1.21 port 50424
+Dec 12 14:28:25 RS-APP01 sshd[3262]: Accepted password for j.okafor from 10.20.1.21 port 48146 ssh2
+Dec 12 14:30:40 RS-APP01 su: Successful su for it.admin by root
+Dec 12 14:34:52 RS-APP01 sshd[4906]: Accepted password for it.admin from 10.20.1.21 port 40995 ssh2
+Dec 12 14:37:16 RS-APP01 sshd[5886]: Accepted password for j.okafor from 10.20.1.21 port 58032 ssh2
+Dec 12 14:39:43 RS-APP01 sshd[6949]: Accepted password for j.okafor from 10.20.1.21 port 48327 ssh2
+Dec 12 14:43:27 RS-APP01 sshd[6669]: Accepted password for it.admin from 10.20.1.21 port 54592 ssh2
+Dec 12 14:45:52 RS-APP01 sshd[5228]: Connection closed by authenticating user deploy 10.20.1.21 port 42601
+Dec 12 14:48:30 RS-APP01 sshd[4175]: Accepted password for it.admin from 10.20.1.21 port 42609 ssh2
+Dec 12 14:50:18 RS-APP01 sshd[4566]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 14:52:36 RS-APP01 sshd[6945]: Accepted password for deploy from 10.20.1.21 port 55836 ssh2
+Dec 12 14:55:23 RS-APP01 sshd[5063]: Accepted password for j.okafor from 10.20.1.21 port 44879 ssh2
+Dec 12 14:59:20 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:01:35 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 15:05:27 RS-APP01 sshd[7280]: Accepted password for j.okafor from 10.20.1.21 port 53377 ssh2
+Dec 12 15:06:51 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:09:27 RS-APP01 sshd[5885]: Accepted publickey for j.okafor from 10.20.1.21 port 54434 ssh2
+Dec 12 15:11:47 RS-APP01 su: Successful su for j.okafor by root
+Dec 12 15:14:20 RS-APP01 sshd[7959]: Accepted password for j.okafor from 10.20.1.21 port 53370 ssh2
+Dec 12 15:18:53 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:20:09 RS-APP01 sshd[7667]: Accepted password for deploy from 10.20.1.21 port 53028 ssh2
+Dec 12 15:22:21 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:25:27 RS-APP01 sshd[5703]: Accepted password for it.admin from 10.20.1.21 port 42698 ssh2
+Dec 12 15:29:41 RS-APP01 sshd[6984]: Accepted password for deploy from 10.20.1.21 port 50461 ssh2
+Dec 12 15:31:35 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:32:54 RS-APP01 sshd[5070]: Accepted password for it.admin from 10.20.1.21 port 59924 ssh2
+Dec 12 15:35:45 RS-APP01 sshd[2080]: Connection closed by authenticating user it.admin 10.20.1.21 port 51998
+Dec 12 15:40:22 RS-APP01 sshd[3964]: Accepted password for deploy from 10.20.1.21 port 57661 ssh2
+Dec 12 15:42:57 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:46:09 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:48:50 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 15:50:21 RS-APP01 sshd[6099]: Accepted password for j.okafor from 10.20.1.21 port 50820 ssh2
+Dec 12 15:51:57 RS-APP01 su: Successful su for deploy by root
+Dec 12 15:54:48 RS-APP01 sshd[7369]: Disconnected from user j.okafor 10.20.1.21 port 50801
+Dec 12 15:57:55 RS-APP01 sshd[3103]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 16:00:07 RS-APP01 sshd[6423]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 16:03:39 RS-APP01 sshd[3180]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 16:05:30 RS-APP01 sshd[3355]: Accepted password for it.admin from 10.20.1.21 port 57872 ssh2
+Dec 12 16:09:56 RS-APP01 sshd[3326]: Accepted password for j.okafor from 10.20.1.21 port 44993 ssh2
+Dec 12 16:12:53 RS-APP01 sshd[6333]: Accepted password for j.okafor from 10.20.1.21 port 59845 ssh2
+Dec 12 16:13:54 RS-APP01 sshd[4613]: Accepted password for it.admin from 10.20.1.21 port 57407 ssh2
+Dec 12 16:17:12 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 16:20:30 RS-APP01 sshd[4466]: Disconnected from user it.admin 10.20.1.21 port 55471
+Dec 12 16:22:48 RS-APP01 sshd[3014]: Accepted password for j.okafor from 10.20.1.21 port 40442 ssh2
+Dec 12 16:26:26 RS-APP01 sshd[4287]: Accepted password for it.admin from 10.20.1.21 port 55144 ssh2
+Dec 12 16:29:08 RS-APP01 sshd[6859]: Connection closed by authenticating user it.admin 10.20.1.21 port 43187
+Dec 12 16:30:09 RS-APP01 sshd[6116]: Accepted password for deploy from 10.20.1.21 port 40970 ssh2
+Dec 12 16:34:28 RS-APP01 sshd[5068]: Accepted publickey for deploy from 10.20.1.21 port 46665 ssh2
+Dec 12 16:37:11 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 16:37:57 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 16:42:10 RS-APP01 sshd[8706]: Accepted password for deploy from 10.20.1.21 port 45138 ssh2
+Dec 12 16:43:28 RS-APP01 sshd[2946]: Accepted password for j.okafor from 10.20.1.21 port 41448 ssh2
+Dec 12 16:47:26 RS-APP01 sshd[5267]: Accepted password for j.okafor from 10.20.1.21 port 48888 ssh2
+Dec 12 16:49:11 RS-APP01 sshd[7976]: Accepted publickey for deploy from 10.20.1.21 port 51914 ssh2
+Dec 12 16:53:22 RS-APP01 sshd[4172]: Accepted publickey for it.admin from 10.20.1.21 port 56555 ssh2
+Dec 12 16:56:04 RS-APP01 sshd[4826]: Accepted password for it.admin from 10.20.1.21 port 48234 ssh2
+Dec 12 16:56:55 RS-APP01 su: Successful su for deploy by root
+Dec 12 17:00:58 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 17:02:34 RS-APP01 sshd[7799]: Accepted password for deploy from 10.20.1.21 port 56457 ssh2
+Dec 12 17:05:54 RS-APP01 sshd[5360]: Accepted publickey for j.okafor from 10.20.1.21 port 55767 ssh2
+Dec 12 17:07:47 RS-APP01 sshd[5356]: Connection closed by authenticating user j.okafor 10.20.1.21 port 43305
+Dec 12 17:10:31 RS-APP01 sshd[7328]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 17:15:37 RS-APP01 sshd[4425]: Accepted password for it.admin from 10.20.1.21 port 45043 ssh2
+Dec 12 17:17:00 RS-APP01 sshd[4230]: Disconnected from user it.admin 10.20.1.21 port 59742
+Dec 12 17:20:00 RS-APP01 sshd[6948]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 17:21:50 RS-APP01 sshd[7836]: Accepted password for j.okafor from 10.20.1.21 port 52019 ssh2
+Dec 12 17:24:06 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 17:26:40 RS-APP01 sshd[2584]: Accepted password for it.admin from 10.20.1.21 port 57089 ssh2
+Dec 12 17:31:13 RS-APP01 sshd[8612]: Accepted publickey for deploy from 10.20.1.21 port 42477 ssh2
+Dec 12 17:32:45 RS-APP01 sshd[6777]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 17:36:22 RS-APP01 sshd[7941]: Accepted password for deploy from 10.20.1.21 port 46670 ssh2
+Dec 12 17:39:54 RS-APP01 sshd[6828]: Accepted password for it.admin from 10.20.1.21 port 58945 ssh2
+Dec 12 17:40:31 RS-APP01 sshd[5117]: Accepted publickey for deploy from 10.20.1.21 port 49079 ssh2
+Dec 12 17:44:27 RS-APP01 sshd[5482]: Accepted password for j.okafor from 10.20.1.21 port 49881 ssh2
+Dec 12 17:46:29 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 17:48:28 RS-APP01 sshd[5886]: Disconnected from user j.okafor 10.20.1.21 port 57821
+Dec 12 17:51:09 RS-APP01 sshd[5889]: Disconnected from user j.okafor 10.20.1.21 port 41185
+Dec 12 17:55:48 RS-APP01 sshd[2852]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 17:56:31 RS-APP01 sshd[5488]: Accepted publickey for it.admin from 10.20.1.21 port 59366 ssh2
+Dec 12 18:00:53 RS-APP01 sshd[6773]: Disconnected from user j.okafor 10.20.1.21 port 52057
+Dec 12 18:04:12 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:06:11 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:09:17 RS-APP01 sshd[3122]: Accepted password for j.okafor from 10.20.1.21 port 43310 ssh2
+Dec 12 18:10:50 RS-APP01 sshd[5288]: Accepted publickey for deploy from 10.20.1.21 port 46012 ssh2
+Dec 12 18:13:24 RS-APP01 sshd[4151]: Accepted password for it.admin from 10.20.1.21 port 59904 ssh2
+Dec 12 18:15:57 RS-APP01 sshd[2335]: Accepted password for it.admin from 10.20.1.21 port 44800 ssh2
+Dec 12 18:18:19 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:23:14 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:24:00 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:28:32 RS-APP01 sshd[5239]: Accepted publickey for j.okafor from 10.20.1.21 port 48526 ssh2
+Dec 12 18:30:07 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:32:53 RS-APP01 sshd[7931]: Accepted publickey for it.admin from 10.20.1.21 port 57086 ssh2
+Dec 12 18:34:36 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:37:31 RS-APP01 sshd[8851]: Accepted password for deploy from 10.20.1.21 port 43274 ssh2
+Dec 12 18:40:05 RS-APP01 sshd[3804]: Accepted publickey for it.admin from 10.20.1.21 port 56767 ssh2
+Dec 12 18:44:33 RS-APP01 su: Successful su for it.admin by root
+Dec 12 18:47:18 RS-APP01 sshd[6473]: Accepted publickey for j.okafor from 10.20.1.21 port 51542 ssh2
+Dec 12 18:49:54 RS-APP01 sshd[2272]: Accepted publickey for deploy from 10.20.1.21 port 56994 ssh2
+Dec 12 18:50:27 RS-APP01 sshd[4019]: Disconnected from user j.okafor 10.20.1.21 port 52026
+Dec 12 18:55:32 RS-APP01 sshd[3498]: Accepted password for j.okafor from 10.20.1.21 port 57198 ssh2
+Dec 12 18:58:13 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 18:59:08 RS-APP01 sshd[6301]: Accepted password for j.okafor from 10.20.1.21 port 43751 ssh2
+Dec 12 19:02:24 RS-APP01 sshd[5531]: Accepted publickey for deploy from 10.20.1.21 port 49228 ssh2
+Dec 12 19:06:19 RS-APP01 sshd[3709]: Accepted password for deploy from 10.20.1.21 port 56390 ssh2
+Dec 12 19:08:16 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:11:54 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:14:24 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:16:00 RS-APP01 sshd[2113]: Connection closed by authenticating user it.admin 10.20.1.21 port 53244
+Dec 12 19:17:41 RS-APP01 sshd[3219]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 19:22:36 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:24:20 RS-APP01 sshd[4930]: Accepted publickey for deploy from 10.20.1.21 port 46885 ssh2
+Dec 12 19:27:06 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:30:54 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:31:54 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 19:34:43 RS-APP01 sshd[8741]: Accepted password for j.okafor from 10.20.1.21 port 52229 ssh2
+Dec 12 19:38:28 RS-APP01 sshd[4346]: Accepted password for deploy from 10.20.1.21 port 47080 ssh2
+Dec 12 19:40:29 RS-APP01 sshd[2304]: Accepted password for j.okafor from 10.20.1.21 port 41821 ssh2
+Dec 12 19:42:38 RS-APP01 sshd[8507]: Accepted publickey for j.okafor from 10.20.1.21 port 44072 ssh2
+Dec 12 19:45:41 RS-APP01 sshd[6941]: Accepted password for it.admin from 10.20.1.21 port 42164 ssh2
+Dec 12 19:49:17 RS-APP01 sshd[4707]: Accepted password for j.okafor from 10.20.1.21 port 51380 ssh2
+Dec 12 19:52:40 RS-APP01 sshd[2370]: Accepted password for deploy from 10.20.1.21 port 55647 ssh2
+Dec 12 19:53:28 RS-APP01 sshd[2895]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 19:56:48 RS-APP01 sshd[7409]: Accepted password for j.okafor from 10.20.1.21 port 42325 ssh2
+Dec 12 20:00:46 RS-APP01 sshd[2704]: Accepted password for deploy from 10.20.1.21 port 51178 ssh2
+Dec 12 20:02:22 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 20:05:43 RS-APP01 sshd[3321]: Disconnected from user deploy 10.20.1.21 port 51514
+Dec 12 20:07:15 RS-APP01 sshd[6994]: Accepted publickey for deploy from 10.20.1.21 port 51390 ssh2
+Dec 12 20:10:52 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 20:13:25 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 20:15:46 RS-APP01 sshd[3366]: Accepted password for j.okafor from 10.20.1.21 port 45315 ssh2
+Dec 12 20:19:01 RS-APP01 sshd[2190]: Accepted password for it.admin from 10.20.1.21 port 54955 ssh2
+Dec 12 20:21:26 RS-APP01 sshd[7480]: Failed password for invalid user ubuntu from 10.20.7.51 port 44719 ssh2
+Dec 12 20:23:04 RS-APP01 sshd[2568]: Failed password for invalid user test from 10.20.7.51 port 40740 ssh2
+Dec 12 20:26:36 RS-APP01 sshd[7545]: Accepted publickey for it.admin from 10.20.1.21 port 58554 ssh2
+Dec 12 20:29:07 RS-APP01 sshd[6980]: Disconnected from user j.okafor 10.20.1.21 port 41957
+Dec 12 20:32:32 RS-APP01 sshd[8825]: Accepted password for deploy from 10.20.1.21 port 41406 ssh2
+Dec 12 20:34:15 RS-APP01 sshd[3467]: Accepted publickey for deploy from 10.20.1.21 port 40134 ssh2
+Dec 12 20:38:13 RS-APP01 sshd[5699]: Accepted password for j.okafor from 10.20.1.21 port 50196 ssh2
+Dec 12 20:38:46 RS-APP01 su: Successful su for it.admin by root
+Dec 12 20:42:53 RS-APP01 sshd[4568]: Accepted password for deploy from 10.20.1.21 port 56730 ssh2
+Dec 12 20:46:18 RS-APP01 sshd[8851]: Accepted publickey for j.okafor from 10.20.1.21 port 43035 ssh2
+Dec 12 20:47:03 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 20:50:57 RS-APP01 sshd[2296]: Disconnected from user deploy 10.20.1.21 port 47570
+Dec 12 20:54:17 RS-APP01 su: Successful su for deploy by root
+Dec 12 20:57:26 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 20:59:07 RS-APP01 sshd[4169]: Accepted publickey for j.okafor from 10.20.1.21 port 53521 ssh2
+Dec 12 21:02:03 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 21:03:46 RS-APP01 sshd[7914]: Failed password for invalid user oracle from 10.20.7.51 port 41836 ssh2
+Dec 12 21:06:13 RS-APP01 sshd[3956]: Connection closed by authenticating user j.okafor 10.20.1.21 port 52830
+Dec 12 21:08:47 RS-APP01 sshd[2845]: Accepted publickey for deploy from 10.20.1.21 port 55699 ssh2
+Dec 12 21:11:54 RS-APP01 sshd[7049]: Accepted password for it.admin from 10.20.1.21 port 51571 ssh2
+Dec 12 21:15:45 RS-APP01 sshd[7818]: Accepted password for j.okafor from 10.20.1.21 port 53336 ssh2
+Dec 12 21:17:41 RS-APP01 su: Successful su for it.admin by root
+Dec 12 21:20:10 RS-APP01 sshd[8320]: Accepted publickey for deploy from 10.20.1.21 port 57521 ssh2
+Dec 12 21:23:39 RS-APP01 sshd[4578]: Accepted password for j.okafor from 10.20.1.21 port 58385 ssh2
+Dec 12 21:24:46 RS-APP01 sshd[7974]: Accepted password for j.okafor from 10.20.1.21 port 50759 ssh2
+Dec 12 21:29:20 RS-APP01 sshd[6799]: Accepted password for it.admin from 10.20.1.21 port 47312 ssh2
+Dec 12 21:31:32 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 21:35:09 RS-APP01 su: Successful su for it.admin by root
+Dec 12 21:36:04 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 21:40:39 RS-APP01 sshd[7124]: Accepted password for it.admin from 10.20.1.21 port 42638 ssh2
+Dec 12 21:41:26 RS-APP01 sshd[5375]: Accepted password for it.admin from 10.20.1.21 port 49152 ssh2
+Dec 12 21:45:51 RS-APP01 sshd[4448]: Accepted publickey for it.admin from 10.20.1.21 port 59329 ssh2
+Dec 12 21:48:40 RS-APP01 sshd[8155]: Accepted publickey for j.okafor from 10.20.1.21 port 53339 ssh2
+Dec 12 21:49:36 RS-APP01 sshd[5868]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 21:53:57 RS-APP01 sshd[4672]: Accepted password for deploy from 10.20.1.21 port 50535 ssh2
+Dec 12 21:54:39 RS-APP01 sshd[4565]: Disconnected from user deploy 10.20.1.21 port 52835
+Dec 12 21:59:20 RS-APP01 sshd[5600]: Accepted password for j.okafor from 10.20.1.21 port 53571 ssh2
+Dec 12 22:00:59 RS-APP01 sshd[4004]: Failed password for invalid user test from 10.20.7.51 port 42801 ssh2
+Dec 12 22:05:00 RS-APP01 sshd[6078]: Accepted publickey for it.admin from 10.20.1.21 port 55691 ssh2
+Dec 12 22:06:46 RS-APP01 sshd[8382]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 22:09:05 RS-APP01 sshd[8466]: Accepted password for deploy from 10.20.1.21 port 52787 ssh2
+Dec 12 22:11:38 RS-APP01 sshd[6699]: Accepted password for j.okafor from 10.20.1.21 port 49752 ssh2
+Dec 12 22:14:36 RS-APP01 sshd[8792]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 22:17:01 RS-APP01 sshd[6274]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 22:21:12 RS-APP01 sshd[8571]: Accepted password for it.admin from 10.20.1.21 port 56599 ssh2
+Dec 12 22:23:54 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 22:24:26 RS-APP01 sshd[4211]: Accepted password for j.okafor from 10.20.1.21 port 49105 ssh2
+Dec 12 22:27:39 RS-APP01 sshd[5219]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 22:32:06 RS-APP01 sshd[3694]: Accepted password for deploy from 10.20.1.21 port 43760 ssh2
+Dec 12 22:34:29 RS-APP01 sshd[6059]: Accepted password for deploy from 10.20.1.21 port 56376 ssh2
+Dec 12 22:37:06 RS-APP01 sshd[6548]: Accepted password for j.okafor from 10.20.1.21 port 40763 ssh2
+Dec 12 22:40:18 RS-APP01 sshd[6756]: Accepted publickey for it.admin from 10.20.1.21 port 40599 ssh2
+Dec 12 22:43:12 RS-APP01 sshd[8813]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 22:43:45 RS-APP01 sshd[7096]: Disconnected from user deploy 10.20.1.21 port 41177
+Dec 12 22:48:13 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 12 22:49:30 RS-APP01 sshd[6973]: Accepted password for j.okafor from 10.20.1.21 port 41928 ssh2
+Dec 12 22:53:47 RS-APP01 sshd[3863]: Connection closed by authenticating user j.okafor 10.20.1.21 port 54621
+Dec 12 22:54:46 RS-APP01 sshd[2930]: Accepted publickey for deploy from 10.20.1.21 port 50441 ssh2
+Dec 12 22:59:21 RS-APP01 sshd[3202]: Accepted password for j.okafor from 10.20.1.21 port 53084 ssh2
+Dec 12 23:01:15 RS-APP01 sshd[6152]: Accepted publickey for j.okafor from 10.20.1.21 port 59055 ssh2
+Dec 12 23:03:21 RS-APP01 sshd[3018]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 23:06:38 RS-APP01 sshd[7256]: Connection closed by authenticating user deploy 10.20.1.21 port 59649
+Dec 12 23:08:49 RS-APP01 sshd[6608]: Accepted publickey for deploy from 10.20.1.21 port 47635 ssh2
+Dec 12 23:12:00 RS-APP01 sshd[4420]: Disconnected from user j.okafor 10.20.1.21 port 43748
+Dec 12 23:13:52 RS-APP01 sshd[2063]: Accepted password for it.admin from 10.20.1.21 port 51251 ssh2
+Dec 12 23:17:36 RS-APP01 sshd[4124]: Accepted password for it.admin from 10.20.1.21 port 48013 ssh2
+Dec 12 23:19:51 RS-APP01 sshd[4338]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 12 23:22:57 RS-APP01 sshd[6749]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 23:24:17 RS-APP01 su: Successful su for deploy by root
+Dec 12 23:26:55 RS-APP01 sshd[3762]: Accepted password for j.okafor from 10.20.1.21 port 41171 ssh2
+Dec 12 23:31:16 RS-APP01 sshd[7789]: Accepted password for it.admin from 10.20.1.21 port 46459 ssh2
+Dec 12 23:34:23 RS-APP01 sshd[5413]: Connection closed by authenticating user deploy 10.20.1.21 port 57540
+Dec 12 23:34:42 RS-APP01 sshd[8601]: Accepted password for it.admin from 10.20.1.21 port 57913 ssh2
+Dec 12 23:38:42 RS-APP01 sshd[3936]: Accepted publickey for j.okafor from 10.20.1.21 port 46136 ssh2
+Dec 12 23:41:59 RS-APP01 sshd[8538]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 12 23:43:28 RS-APP01 sshd[7468]: Accepted password for j.okafor from 10.20.1.21 port 43537 ssh2
+Dec 12 23:45:30 RS-APP01 sshd[6345]: Accepted publickey for it.admin from 10.20.1.21 port 55975 ssh2
+Dec 12 23:48:38 RS-APP01 sshd[2831]: Accepted password for it.admin from 10.20.1.21 port 44513 ssh2
+Dec 12 23:52:04 RS-APP01 sshd[8858]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 12 23:55:21 RS-APP01 sshd[7517]: Accepted password for it.admin from 10.20.1.21 port 57526 ssh2
+Dec 12 23:57:51 RS-APP01 sshd[8764]: Accepted publickey for j.okafor from 10.20.1.21 port 50181 ssh2
+Dec 13 00:00:47 RS-APP01 sshd[7195]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 00:04:24 RS-APP01 sshd[8607]: Accepted password for j.okafor from 10.20.1.21 port 44160 ssh2
+Dec 13 00:06:08 RS-APP01 sshd[6259]: Accepted publickey for it.admin from 10.20.1.21 port 51945 ssh2
+Dec 13 00:07:20 RS-APP01 sshd[7439]: Disconnected from user deploy 10.20.1.21 port 54938
+Dec 13 00:10:16 RS-APP01 sshd[5889]: Accepted password for it.admin from 10.20.1.21 port 56690 ssh2
+Dec 13 00:14:42 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 00:17:52 RS-APP01 sshd[2864]: Accepted password for it.admin from 10.20.1.21 port 48751 ssh2
+Dec 13 00:18:10 RS-APP01 sshd[8773]: Accepted password for it.admin from 10.20.1.21 port 40779 ssh2
+Dec 13 00:22:48 RS-APP01 sshd[8494]: Disconnected from user deploy 10.20.1.21 port 43454
+Dec 13 00:23:26 RS-APP01 sshd[6727]: Accepted publickey for it.admin from 10.20.1.21 port 44632 ssh2
+Dec 13 00:26:10 RS-APP01 sshd[6024]: Disconnected from user j.okafor 10.20.1.21 port 48667
+Dec 13 00:29:20 RS-APP01 su: Successful su for deploy by root
+Dec 13 00:32:46 RS-APP01 sshd[4472]: Accepted publickey for deploy from 10.20.1.21 port 52778 ssh2
+Dec 13 00:36:44 RS-APP01 sshd[8326]: Accepted password for it.admin from 10.20.1.21 port 43506 ssh2
+Dec 13 00:37:39 RS-APP01 sshd[7387]: Accepted password for deploy from 10.20.1.21 port 59799 ssh2
+Dec 13 00:40:30 RS-APP01 sshd[6923]: Accepted password for deploy from 10.20.1.21 port 48130 ssh2
+Dec 13 00:44:29 RS-APP01 sshd[3495]: Disconnected from user it.admin 10.20.1.21 port 47823
+Dec 13 00:46:14 RS-APP01 sshd[3044]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 00:50:11 RS-APP01 sshd[3397]: Accepted password for it.admin from 10.20.1.21 port 40650 ssh2
+Dec 13 00:51:04 RS-APP01 sshd[7201]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 00:55:24 RS-APP01 sshd[2506]: Accepted password for it.admin from 10.20.1.21 port 44448 ssh2
+Dec 13 00:56:48 RS-APP01 sshd[6617]: Accepted password for deploy from 10.20.1.21 port 56192 ssh2
+Dec 13 00:58:55 RS-APP01 sshd[7347]: Accepted password for deploy from 10.20.1.21 port 49368 ssh2
+Dec 13 01:02:12 RS-APP01 sshd[8568]: Accepted password for deploy from 10.20.1.21 port 56909 ssh2
+Dec 13 01:05:57 RS-APP01 sshd[7344]: Connection closed by authenticating user j.okafor 10.20.1.21 port 44027
+Dec 13 01:07:26 RS-APP01 sshd[6422]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 01:09:53 RS-APP01 sshd[8449]: Accepted publickey for it.admin from 10.20.1.21 port 48122 ssh2
+Dec 13 01:12:27 RS-APP01 sshd[2360]: Accepted publickey for it.admin from 10.20.1.21 port 54133 ssh2
+Dec 13 01:16:03 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 01:18:46 RS-APP01 sshd[3585]: Accepted password for deploy from 10.20.1.21 port 55759 ssh2
+Dec 13 01:21:14 RS-APP01 sshd[7561]: Accepted publickey for j.okafor from 10.20.1.21 port 41857 ssh2
+Dec 13 01:23:59 RS-APP01 sshd[2742]: Accepted publickey for deploy from 10.20.1.21 port 44609 ssh2
+Dec 13 01:26:52 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 01:30:02 RS-APP01 sshd[7758]: Accepted password for deploy from 10.20.1.21 port 50297 ssh2
+Dec 13 01:31:43 RS-APP01 sshd[4241]: Accepted publickey for it.admin from 10.20.1.21 port 50723 ssh2
+Dec 13 01:35:13 RS-APP01 sshd[3090]: Accepted publickey for j.okafor from 10.20.1.21 port 40990 ssh2
+Dec 13 01:38:40 RS-APP01 su: Successful su for deploy by root
+Dec 13 01:39:43 RS-APP01 sshd[6039]: Accepted publickey for deploy from 10.20.1.21 port 54515 ssh2
+Dec 13 01:42:47 RS-APP01 sshd[2783]: Accepted password for j.okafor from 10.20.1.21 port 56680 ssh2
+Dec 13 01:45:41 RS-APP01 sshd[3856]: Disconnected from user j.okafor 10.20.1.21 port 42490
+Dec 13 01:48:06 RS-APP01 sshd[6599]: Accepted password for it.admin from 10.20.1.21 port 55714 ssh2
+Dec 13 01:51:30 RS-APP01 sshd[3559]: Connection closed by authenticating user it.admin 10.20.1.21 port 59118
+Dec 13 01:55:17 RS-APP01 sshd[3052]: Accepted password for j.okafor from 10.20.1.21 port 52092 ssh2
+Dec 13 01:57:02 RS-APP01 sshd[8195]: Connection closed by authenticating user deploy 10.20.1.21 port 57658
+Dec 13 01:58:55 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 02:03:01 RS-APP01 sshd[4331]: Accepted publickey for deploy from 10.20.1.21 port 56449 ssh2
+Dec 13 02:04:01 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 02:08:48 RS-APP01 sshd[5688]: Accepted publickey for j.okafor from 10.20.1.21 port 49647 ssh2
+Dec 13 02:11:38 RS-APP01 sshd[4041]: Accepted password for deploy from 10.20.1.21 port 49666 ssh2
+Dec 13 02:13:34 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 02:15:51 RS-APP01 sshd[5876]: Connection closed by authenticating user j.okafor 10.20.1.21 port 59905
+Dec 13 02:18:35 RS-APP01 sshd[4405]: Accepted publickey for deploy from 10.20.1.21 port 40340 ssh2
+Dec 13 02:20:44 RS-APP01 sshd[4055]: Accepted password for deploy from 10.20.1.21 port 43160 ssh2
+Dec 13 02:23:39 RS-APP01 sshd[6139]: Accepted publickey for it.admin from 10.20.1.21 port 41947 ssh2
+Dec 13 02:26:36 RS-APP01 sshd[8466]: Accepted password for it.admin from 10.20.1.21 port 42673 ssh2
+Dec 13 02:29:03 RS-APP01 sshd[3888]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 02:31:38 RS-APP01 sshd[5027]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 02:34:09 RS-APP01 sshd[8335]: Accepted publickey for deploy from 10.20.1.21 port 41195 ssh2
+Dec 13 02:36:16 RS-APP01 sshd[2674]: Accepted password for it.admin from 10.20.1.21 port 50646 ssh2
+Dec 13 02:41:19 RS-APP01 sshd[7225]: Accepted password for it.admin from 10.20.1.21 port 45549 ssh2
+Dec 13 02:44:03 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 02:45:38 RS-APP01 sshd[6341]: Connection closed by authenticating user deploy 10.20.1.21 port 40265
+Dec 13 02:47:44 RS-APP01 sshd[5188]: Accepted password for deploy from 10.20.1.21 port 41028 ssh2
+Dec 13 02:51:45 RS-APP01 sshd[4000]: Accepted password for deploy from 10.20.1.21 port 45750 ssh2
+Dec 13 02:52:55 RS-APP01 sshd[4641]: Accepted password for j.okafor from 10.20.1.21 port 44562 ssh2
+Dec 13 02:57:22 RS-APP01 sshd[3994]: Accepted password for it.admin from 10.20.1.21 port 44874 ssh2
+Dec 13 02:59:14 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 03:00:55 RS-APP01 sshd[3986]: Accepted password for j.okafor from 10.20.1.21 port 55211 ssh2
+Dec 13 03:05:00 RS-APP01 su: Successful su for it.admin by root
+Dec 13 03:07:29 RS-APP01 sshd[5204]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 03:08:55 RS-APP01 sshd[6120]: Disconnected from user it.admin 10.20.1.21 port 51852
+Dec 13 03:11:42 RS-APP01 sshd[4839]: Accepted password for it.admin from 10.20.1.21 port 58259 ssh2
+Dec 13 03:15:04 RS-APP01 su: Successful su for deploy by root
+Dec 13 03:18:28 RS-APP01 sshd[3512]: Accepted password for j.okafor from 10.20.1.21 port 43193 ssh2
+Dec 13 03:21:33 RS-APP01 sshd[5911]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 03:23:20 RS-APP01 sshd[6436]: Accepted password for j.okafor from 10.20.1.21 port 50413 ssh2
+Dec 13 03:25:48 RS-APP01 sshd[8202]: Accepted password for j.okafor from 10.20.1.21 port 41377 ssh2
+Dec 13 03:28:57 RS-APP01 sshd[7051]: Failed password for invalid user oracle from 10.20.7.51 port 50696 ssh2
+Dec 13 03:32:06 RS-APP01 sshd[7166]: Accepted password for deploy from 10.20.1.21 port 59537 ssh2
+Dec 13 03:33:57 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 03:37:41 RS-APP01 sshd[6498]: Accepted publickey for j.okafor from 10.20.1.21 port 57656 ssh2
+Dec 13 03:38:56 RS-APP01 sshd[8180]: Disconnected from user deploy 10.20.1.21 port 49193
+Dec 13 03:41:39 RS-APP01 sshd[5789]: Accepted publickey for j.okafor from 10.20.1.21 port 51965 ssh2
+Dec 13 03:45:16 RS-APP01 sshd[4270]: Accepted password for j.okafor from 10.20.1.21 port 49390 ssh2
+Dec 13 03:47:56 RS-APP01 sshd[2020]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 03:49:12 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 03:52:29 RS-APP01 sshd[3799]: Accepted publickey for it.admin from 10.20.1.21 port 47940 ssh2
+Dec 13 03:54:50 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 03:59:03 RS-APP01 sshd[2359]: Accepted password for it.admin from 10.20.1.21 port 43221 ssh2
+Dec 13 04:01:17 RS-APP01 sshd[8634]: Accepted password for deploy from 10.20.1.21 port 44525 ssh2
+Dec 13 04:02:50 RS-APP01 sshd[4371]: Accepted password for it.admin from 10.20.1.21 port 55758 ssh2
+Dec 13 04:06:55 RS-APP01 sshd[4540]: Accepted password for j.okafor from 10.20.1.21 port 59741 ssh2
+Dec 13 04:09:29 RS-APP01 sshd[8932]: Accepted password for it.admin from 10.20.1.21 port 43397 ssh2
+Dec 13 04:12:00 RS-APP01 sshd[8308]: Accepted publickey for j.okafor from 10.20.1.21 port 44596 ssh2
+Dec 13 04:13:35 RS-APP01 sshd[7965]: Accepted password for j.okafor from 10.20.1.21 port 45898 ssh2
+Dec 13 04:18:36 RS-APP01 sshd[4952]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 04:19:29 RS-APP01 sshd[6879]: Accepted publickey for it.admin from 10.20.1.21 port 44272 ssh2
+Dec 13 04:23:32 RS-APP01 su: Successful su for deploy by root
+Dec 13 04:26:38 RS-APP01 sshd[4875]: Accepted publickey for deploy from 10.20.1.21 port 56220 ssh2
+Dec 13 04:27:43 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 04:30:06 RS-APP01 sshd[7631]: Accepted password for j.okafor from 10.20.1.21 port 40061 ssh2
+Dec 13 04:34:00 RS-APP01 sshd[6948]: Connection closed by authenticating user it.admin 10.20.1.21 port 53190
+Dec 13 04:35:26 RS-APP01 sshd[7640]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 04:39:57 RS-APP01 sshd[7133]: Accepted publickey for deploy from 10.20.1.21 port 43547 ssh2
+Dec 13 04:41:52 RS-APP01 sshd[4482]: Connection closed by authenticating user j.okafor 10.20.1.21 port 54407
+Dec 13 04:44:09 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 04:47:27 RS-APP01 sshd[7596]: Accepted password for j.okafor from 10.20.1.21 port 52266 ssh2
+Dec 13 04:49:11 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 04:53:56 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 04:56:33 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 04:56:59 RS-APP01 sshd[4797]: Accepted password for j.okafor from 10.20.1.21 port 48978 ssh2
+Dec 13 05:01:04 RS-APP01 sshd[3037]: Disconnected from user j.okafor 10.20.1.21 port 43252
+Dec 13 05:04:29 RS-APP01 sshd[5582]: Accepted password for it.admin from 10.20.1.21 port 41600 ssh2
+Dec 13 05:05:08 RS-APP01 sshd[3541]: Accepted password for it.admin from 10.20.1.21 port 45839 ssh2
+Dec 13 05:07:48 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 05:12:41 RS-APP01 sshd[7241]: Connection closed by authenticating user deploy 10.20.1.21 port 42721
+Dec 13 05:13:50 RS-APP01 sshd[2558]: Accepted password for it.admin from 10.20.1.21 port 52467 ssh2
+Dec 13 05:16:55 RS-APP01 sshd[8042]: Accepted password for j.okafor from 10.20.1.21 port 42970 ssh2
+Dec 13 05:20:30 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 05:22:35 RS-APP01 sshd[5476]: Accepted publickey for it.admin from 10.20.1.21 port 49015 ssh2
+Dec 13 05:25:08 RS-APP01 sshd[4236]: Accepted publickey for it.admin from 10.20.1.21 port 58001 ssh2
+Dec 13 05:28:43 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 05:31:47 RS-APP01 sshd[4324]: Disconnected from user deploy 10.20.1.21 port 53279
+Dec 13 05:33:47 RS-APP01 sshd[7637]: Accepted publickey for j.okafor from 10.20.1.21 port 41140 ssh2
+Dec 13 05:35:19 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 05:38:48 RS-APP01 sshd[2643]: Accepted publickey for it.admin from 10.20.1.21 port 55169 ssh2
+Dec 13 05:41:49 RS-APP01 sshd[2566]: Accepted password for deploy from 10.20.1.21 port 58185 ssh2
+Dec 13 05:43:51 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 05:46:47 RS-APP01 sshd[5593]: Accepted password for deploy from 10.20.1.21 port 40606 ssh2
+Dec 13 05:50:22 RS-APP01 sshd[4757]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 05:51:10 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 05:55:19 RS-APP01 sshd[3336]: Accepted password for it.admin from 10.20.1.21 port 48053 ssh2
+Dec 13 05:56:33 RS-APP01 sshd[8338]: Accepted password for it.admin from 10.20.1.21 port 52405 ssh2
+Dec 13 06:00:02 RS-APP01 sshd[8556]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 06:04:02 RS-APP01 sshd[7528]: Accepted password for j.okafor from 10.20.1.21 port 46930 ssh2
+Dec 13 06:04:32 RS-APP01 sshd[3380]: Accepted publickey for deploy from 10.20.1.21 port 44726 ssh2
+Dec 13 06:08:57 RS-APP01 sshd[6406]: Disconnected from user deploy 10.20.1.21 port 59648
+Dec 13 06:11:17 RS-APP01 sshd[6656]: Accepted password for it.admin from 10.20.1.21 port 51069 ssh2
+Dec 13 06:14:12 RS-APP01 su: Successful su for it.admin by root
+Dec 13 06:17:48 RS-APP01 sshd[8111]: Accepted password for deploy from 10.20.1.21 port 56740 ssh2
+Dec 13 06:20:05 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 06:22:05 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 06:24:11 RS-APP01 sshd[2527]: Accepted password for deploy from 10.20.1.21 port 41093 ssh2
+Dec 13 06:26:05 RS-APP01 sshd[3608]: Accepted password for j.okafor from 10.20.1.21 port 40297 ssh2
+Dec 13 06:29:06 RS-APP01 sshd[5732]: Accepted publickey for j.okafor from 10.20.1.21 port 58319 ssh2
+Dec 13 06:32:16 RS-APP01 sshd[3918]: Connection closed by authenticating user deploy 10.20.1.21 port 46156
+Dec 13 06:36:04 RS-APP01 sshd[8367]: Disconnected from user j.okafor 10.20.1.21 port 46841
+Dec 13 06:38:11 RS-APP01 sshd[8408]: Accepted publickey for it.admin from 10.20.1.21 port 55341 ssh2
+Dec 13 06:41:56 RS-APP01 sshd[2785]: Accepted publickey for it.admin from 10.20.1.21 port 43695 ssh2
+Dec 13 06:42:36 RS-APP01 sshd[6685]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 06:47:26 RS-APP01 su: Successful su for it.admin by root
+Dec 13 06:49:47 RS-APP01 sshd[6112]: Accepted password for j.okafor from 10.20.1.21 port 52036 ssh2
+Dec 13 06:51:15 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 06:53:38 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 06:56:09 RS-APP01 sshd[3902]: Disconnected from user it.admin 10.20.1.21 port 56083
+Dec 13 07:00:08 RS-APP01 sshd[4122]: Accepted password for deploy from 10.20.1.21 port 45226 ssh2
+Dec 13 07:01:33 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:06:04 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:06:57 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:11:05 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:14:06 RS-APP01 sshd[6907]: Accepted password for j.okafor from 10.20.1.21 port 41140 ssh2
+Dec 13 07:15:17 RS-APP01 sshd[6634]: Accepted password for it.admin from 10.20.1.21 port 56714 ssh2
+Dec 13 07:18:36 RS-APP01 su: Successful su for deploy by root
+Dec 13 07:22:28 RS-APP01 sshd[6168]: Accepted publickey for it.admin from 10.20.1.21 port 40149 ssh2
+Dec 13 07:23:20 RS-APP01 sshd[8497]: Accepted publickey for j.okafor from 10.20.1.21 port 49714 ssh2
+Dec 13 07:25:47 RS-APP01 sshd[3548]: Disconnected from user deploy 10.20.1.21 port 52637
+Dec 13 07:29:30 RS-APP01 sshd[6864]: Accepted password for it.admin from 10.20.1.21 port 48478 ssh2
+Dec 13 07:33:10 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:34:28 RS-APP01 sshd[7376]: Accepted password for j.okafor from 10.20.1.21 port 47395 ssh2
+Dec 13 07:37:57 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:40:49 RS-APP01 sshd[4185]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 07:43:09 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 07:46:52 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:47:55 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 07:50:52 RS-APP01 sshd[2945]: Disconnected from user j.okafor 10.20.1.21 port 40376
+Dec 13 07:54:43 RS-APP01 sshd[3837]: Accepted password for deploy from 10.20.1.21 port 50733 ssh2
+Dec 13 07:56:42 RS-APP01 sshd[5042]: Accepted password for j.okafor from 10.20.1.21 port 48334 ssh2
+Dec 13 07:59:51 RS-APP01 sshd[5741]: Accepted password for it.admin from 10.20.1.21 port 59503 ssh2
+Dec 13 08:02:18 RS-APP01 sshd[5231]: Disconnected from user j.okafor 10.20.1.21 port 43423
+Dec 13 08:05:37 RS-APP01 sshd[2148]: Accepted password for deploy from 10.20.1.21 port 50939 ssh2
+Dec 13 08:07:59 RS-APP01 sshd[2105]: Accepted publickey for j.okafor from 10.20.1.21 port 57291 ssh2
+Dec 13 08:09:53 RS-APP01 sshd[4434]: Accepted password for j.okafor from 10.20.1.21 port 44454 ssh2
+Dec 13 08:14:17 RS-APP01 sshd[4311]: Accepted publickey for j.okafor from 10.20.1.21 port 46376 ssh2
+Dec 13 08:16:09 RS-APP01 sshd[4213]: Accepted publickey for deploy from 10.20.1.21 port 47539 ssh2
+Dec 13 08:17:22 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 08:21:34 RS-APP01 sshd[8551]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 08:24:47 RS-APP01 sshd[6480]: Accepted password for j.okafor from 10.20.1.21 port 54617 ssh2
+Dec 13 08:27:03 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 08:30:25 RS-APP01 sshd[7568]: Accepted publickey for j.okafor from 10.20.1.21 port 49968 ssh2
+Dec 13 08:32:28 RS-APP01 sshd[5332]: Disconnected from user j.okafor 10.20.1.21 port 53057
+Dec 13 08:35:33 RS-APP01 sshd[3330]: Connection closed by authenticating user j.okafor 10.20.1.21 port 55129
+Dec 13 08:36:32 RS-APP01 sshd[3032]: Accepted password for j.okafor from 10.20.1.21 port 42811 ssh2
+Dec 13 08:41:02 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 08:43:54 RS-APP01 sshd[8761]: Connection closed by authenticating user j.okafor 10.20.1.21 port 55023
+Dec 13 08:44:42 RS-APP01 sshd[7273]: Accepted publickey for j.okafor from 10.20.1.21 port 43828 ssh2
+Dec 13 08:47:14 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 08:50:51 RS-APP01 sshd[4077]: Connection closed by authenticating user j.okafor 10.20.1.21 port 47709
+Dec 13 08:52:53 RS-APP01 sshd[4240]: Accepted publickey for j.okafor from 10.20.1.21 port 52655 ssh2
+Dec 13 08:57:08 RS-APP01 sshd[3005]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 08:59:49 RS-APP01 sshd[4982]: Accepted publickey for it.admin from 10.20.1.21 port 57904 ssh2
+Dec 13 09:02:00 RS-APP01 sshd[8782]: Accepted password for deploy from 10.20.1.21 port 47297 ssh2
+Dec 13 09:05:45 RS-APP01 sshd[8872]: Accepted password for deploy from 10.20.1.21 port 51196 ssh2
+Dec 13 09:06:23 RS-APP01 sshd[3971]: Accepted password for it.admin from 10.20.1.21 port 50872 ssh2
+Dec 13 09:09:53 RS-APP01 sshd[2974]: Accepted publickey for it.admin from 10.20.1.21 port 43041 ssh2
+Dec 13 09:13:30 RS-APP01 sshd[8552]: Accepted password for it.admin from 10.20.1.21 port 42755 ssh2
+Dec 13 09:16:31 RS-APP01 sshd[5356]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 09:18:00 RS-APP01 sshd[5405]: Disconnected from user it.admin 10.20.1.21 port 41792
+Dec 13 09:20:36 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 09:24:17 RS-APP01 sshd[6758]: Accepted password for deploy from 10.20.1.21 port 44693 ssh2
+Dec 13 09:26:58 RS-APP01 sshd[2797]: Connection closed by authenticating user deploy 10.20.1.21 port 52861
+Dec 13 09:27:32 RS-APP01 sshd[2103]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 09:31:43 RS-APP01 sshd[5667]: Accepted password for j.okafor from 10.20.1.21 port 56899 ssh2
+Dec 13 09:35:09 RS-APP01 sshd[8778]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 09:36:08 RS-APP01 su: Successful su for it.admin by root
+Dec 13 09:38:47 RS-APP01 sshd[8324]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 09:41:33 RS-APP01 sshd[7807]: Accepted publickey for it.admin from 10.20.1.21 port 40619 ssh2
+Dec 13 09:45:08 RS-APP01 sshd[6944]: Accepted password for it.admin from 10.20.1.21 port 48829 ssh2
+Dec 13 09:48:33 RS-APP01 sshd[4001]: Accepted password for it.admin from 10.20.1.21 port 52180 ssh2
+Dec 13 09:49:14 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 09:52:30 RS-APP01 sshd[2213]: Accepted password for j.okafor from 10.20.1.21 port 44204 ssh2
+Dec 13 09:55:06 RS-APP01 sshd[7365]: Accepted password for it.admin from 10.20.1.21 port 58546 ssh2
+Dec 13 09:57:13 RS-APP01 sshd[7076]: Accepted password for j.okafor from 10.20.1.21 port 42883 ssh2
+Dec 13 10:02:19 RS-APP01 sshd[5583]: Accepted password for it.admin from 10.20.1.21 port 59009 ssh2
+Dec 13 10:04:09 RS-APP01 sshd[4319]: Disconnected from user deploy 10.20.1.21 port 46469
+Dec 13 10:05:58 RS-APP01 sshd[6882]: Disconnected from user deploy 10.20.1.21 port 40623
+Dec 13 10:09:22 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 10:11:13 RS-APP01 sshd[6646]: Disconnected from user j.okafor 10.20.1.21 port 59065
+Dec 13 10:15:25 RS-APP01 sshd[3883]: Disconnected from user j.okafor 10.20.1.21 port 50246
+Dec 13 10:16:55 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 10:19:11 RS-APP01 sshd[3191]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 10:23:31 RS-APP01 sshd[7498]: Accepted publickey for it.admin from 10.20.1.21 port 57939 ssh2
+Dec 13 10:24:52 RS-APP01 sshd[8590]: Accepted publickey for deploy from 10.20.1.21 port 42968 ssh2
+Dec 13 10:29:16 RS-APP01 sshd[8369]: Accepted password for j.okafor from 10.20.1.21 port 41985 ssh2
+Dec 13 10:31:31 RS-APP01 sshd[8647]: Accepted password for deploy from 10.20.1.21 port 52418 ssh2
+Dec 13 10:34:00 RS-APP01 sshd[6123]: Failed password for invalid user ubuntu from 10.20.7.51 port 43146 ssh2
+Dec 13 10:37:24 RS-APP01 sshd[4087]: Accepted password for j.okafor from 10.20.1.21 port 45721 ssh2
+Dec 13 10:39:06 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 10:40:57 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 10:43:30 RS-APP01 sshd[5518]: Accepted password for j.okafor from 10.20.1.21 port 59491 ssh2
+Dec 13 10:46:05 RS-APP01 sshd[7570]: Accepted publickey for j.okafor from 10.20.1.21 port 58782 ssh2
+Dec 13 10:49:09 RS-APP01 sshd[7772]: Accepted password for it.admin from 10.20.1.21 port 53783 ssh2
+Dec 13 10:51:52 RS-APP01 sshd[4659]: Accepted password for j.okafor from 10.20.1.21 port 41974 ssh2
+Dec 13 10:55:49 RS-APP01 sshd[3862]: Accepted publickey for j.okafor from 10.20.1.21 port 54356 ssh2
+Dec 13 10:56:52 RS-APP01 su: Successful su for deploy by root
+Dec 13 11:01:41 RS-APP01 sshd[8672]: Accepted password for it.admin from 10.20.1.21 port 44556 ssh2
+Dec 13 11:04:08 RS-APP01 sshd[6653]: pam_unix(sshd:session): session opened for user deploy by (uid=0)
+Dec 13 11:07:02 RS-APP01 sshd[2062]: Accepted password for j.okafor from 10.20.1.21 port 46475 ssh2
+Dec 13 11:08:05 RS-APP01 sshd[7625]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 11:12:40 RS-APP01 sshd[2742]: Disconnected from user j.okafor 10.20.1.21 port 57724
+Dec 13 11:15:34 RS-APP01 sshd[4382]: Accepted publickey for j.okafor from 10.20.1.21 port 52925 ssh2
+Dec 13 11:18:04 RS-APP01 sshd[8605]: Accepted password for it.admin from 10.20.1.21 port 46702 ssh2
+Dec 13 11:18:54 RS-APP01 sshd[5583]: Accepted password for deploy from 10.20.1.21 port 43519 ssh2
+Dec 13 11:22:39 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 11:25:05 RS-APP01 sshd[8453]: Accepted password for deploy from 10.20.1.21 port 49866 ssh2
+Dec 13 11:28:31 RS-APP01 sshd[6892]: Accepted publickey for it.admin from 10.20.1.21 port 47699 ssh2
+Dec 13 11:30:26 RS-APP01 sshd[5227]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 11:33:01 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 11:36:17 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 11:38:39 RS-APP01 sshd[4488]: Accepted password for deploy from 10.20.1.21 port 45917 ssh2
+Dec 13 11:40:28 RS-APP01 sshd[3178]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 11:43:18 RS-APP01 sshd[8723]: Disconnected from user j.okafor 10.20.1.21 port 42341
+Dec 13 11:47:04 RS-APP01 sshd[3971]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 11:50:01 RS-APP01 sshd[3813]: Accepted publickey for j.okafor from 10.20.1.21 port 54422 ssh2
+Dec 13 11:52:28 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 11:56:01 RS-APP01 sshd[7136]: Connection closed by authenticating user it.admin 10.20.1.21 port 40983
+Dec 13 11:58:36 RS-APP01 sshd[4980]: Connection closed by authenticating user j.okafor 10.20.1.21 port 47209
+Dec 13 12:01:19 RS-APP01 sshd[2748]: Accepted publickey for it.admin from 10.20.1.21 port 54183 ssh2
+Dec 13 12:03:17 RS-APP01 sshd[2489]: Accepted publickey for j.okafor from 10.20.1.21 port 55559 ssh2
+Dec 13 12:04:52 RS-APP01 su: Successful su for it.admin by root
+Dec 13 12:09:10 RS-APP01 su: Successful su for it.admin by root
+Dec 13 12:12:04 RS-APP01 sshd[5495]: Connection closed by authenticating user j.okafor 10.20.1.21 port 56942
+Dec 13 12:12:50 RS-APP01 sshd[8615]: Accepted password for deploy from 10.20.1.21 port 53878 ssh2
+Dec 13 12:16:10 RS-APP01 sshd[7473]: Accepted password for deploy from 10.20.1.21 port 50935 ssh2
+Dec 13 12:19:16 RS-APP01 sshd[6302]: Accepted password for deploy from 10.20.1.21 port 40535 ssh2
+Dec 13 12:21:45 RS-APP01 sshd[2982]: Connection closed by authenticating user deploy 10.20.1.21 port 51041
+Dec 13 12:23:41 RS-APP01 sshd[2679]: Accepted password for it.admin from 10.20.1.21 port 40880 ssh2
+Dec 13 12:27:28 RS-APP01 sshd[3065]: Accepted password for j.okafor from 10.20.1.21 port 46241 ssh2
+Dec 13 12:29:23 RS-APP01 sshd[2457]: Accepted password for deploy from 10.20.1.21 port 51174 ssh2
+Dec 13 12:34:05 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 12:34:59 RS-APP01 sshd[4214]: Accepted password for deploy from 10.20.1.21 port 47462 ssh2
+Dec 13 12:37:15 RS-APP01 sshd[4942]: Accepted password for deploy from 10.20.1.21 port 53300 ssh2
+Dec 13 12:39:39 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 12:43:21 RS-APP01 sshd[6935]: Accepted publickey for it.admin from 10.20.1.21 port 47609 ssh2
+Dec 13 12:47:05 RS-APP01 sshd[2016]: Accepted password for it.admin from 10.20.1.21 port 57270 ssh2
+Dec 13 12:49:03 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 12:51:34 RS-APP01 sshd[3936]: Accepted password for j.okafor from 10.20.1.21 port 46763 ssh2
+Dec 13 12:54:50 RS-APP01 sshd[4379]: Disconnected from user it.admin 10.20.1.21 port 53722
+Dec 13 12:58:00 RS-APP01 sshd[6407]: Accepted password for it.admin from 10.20.1.21 port 50651 ssh2
+Dec 13 12:58:40 RS-APP01 su: Successful su for deploy by root
+Dec 13 13:02:58 RS-APP01 sshd[8907]: Accepted publickey for j.okafor from 10.20.1.21 port 59818 ssh2
+Dec 13 13:06:06 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 13:09:02 RS-APP01 sshd[6325]: Accepted publickey for j.okafor from 10.20.1.21 port 55793 ssh2
+Dec 13 13:10:58 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 13:13:15 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 13:16:10 RS-APP01 sshd[7059]: Accepted password for it.admin from 10.20.1.21 port 51349 ssh2
+Dec 13 13:18:40 RS-APP01 su: Successful su for deploy by root
+Dec 13 13:21:24 RS-APP01 sshd[3903]: Disconnected from user it.admin 10.20.1.21 port 42887
+Dec 13 13:24:02 RS-APP01 sshd[8429]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 13:28:16 RS-APP01 sshd[7456]: Accepted password for it.admin from 10.20.1.21 port 58450 ssh2
+Dec 13 13:30:39 RS-APP01 sshd[8168]: Accepted password for it.admin from 10.20.1.21 port 55235 ssh2
+Dec 13 13:31:40 RS-APP01 sshd[5533]: Accepted password for j.okafor from 10.20.1.21 port 44596 ssh2
+Dec 13 13:34:26 RS-APP01 sshd[4761]: Accepted publickey for j.okafor from 10.20.1.21 port 53189 ssh2
+Dec 13 13:37:41 RS-APP01 sshd[2051]: Accepted password for deploy from 10.20.1.21 port 51844 ssh2
+Dec 13 13:40:59 RS-APP01 sshd[7196]: Accepted publickey for j.okafor from 10.20.1.21 port 59940 ssh2
+Dec 13 13:42:09 RS-APP01 sshd[3990]: Accepted password for it.admin from 10.20.1.21 port 58030 ssh2
+Dec 13 13:46:33 RS-APP01 sshd[5723]: Accepted password for j.okafor from 10.20.1.21 port 58659 ssh2
+Dec 13 13:49:12 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 13:50:47 RS-APP01 sshd[3231]: Accepted publickey for deploy from 10.20.1.21 port 56009 ssh2
+Dec 13 13:53:33 RS-APP01 sshd[5613]: Accepted password for it.admin from 10.20.1.21 port 52664 ssh2
+Dec 13 13:56:53 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 14:00:04 RS-APP01 sshd[3053]: Accepted password for j.okafor from 10.20.1.21 port 46769 ssh2
+Dec 13 14:01:02 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 14:05:07 RS-APP01 sshd[8220]: Accepted password for j.okafor from 10.20.1.21 port 57427 ssh2
+Dec 13 14:06:31 RS-APP01 sshd[3964]: Connection closed by authenticating user it.admin 10.20.1.21 port 50983
+Dec 13 14:10:57 RS-APP01 sshd[3796]: Accepted password for j.okafor from 10.20.1.21 port 49324 ssh2
+Dec 13 14:13:55 RS-APP01 sshd[7530]: Accepted password for j.okafor from 10.20.1.21 port 54908 ssh2
+Dec 13 14:14:51 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 14:18:34 RS-APP01 sshd[5512]: Connection closed by authenticating user deploy 10.20.1.21 port 47266
+Dec 13 14:21:53 RS-APP01 sshd[8957]: Accepted publickey for deploy from 10.20.1.21 port 41603 ssh2
+Dec 13 14:22:28 RS-APP01 sshd[3775]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 14:25:44 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 14:30:05 RS-APP01 sshd[7236]: Disconnected from user deploy 10.20.1.21 port 43315
+Dec 13 14:32:00 RS-APP01 sshd[8879]: Accepted password for j.okafor from 10.20.1.21 port 54874 ssh2
+Dec 13 14:33:46 RS-APP01 sshd[4964]: Accepted password for j.okafor from 10.20.1.21 port 52703 ssh2
+Dec 13 14:38:02 RS-APP01 sshd[7388]: Accepted password for deploy from 10.20.1.21 port 53612 ssh2
+Dec 13 14:39:27 RS-APP01 sshd[7203]: Accepted publickey for it.admin from 10.20.1.21 port 44331 ssh2
+Dec 13 14:43:35 RS-APP01 sshd[4324]: Failed password for invalid user test from 10.20.7.51 port 43746 ssh2
+Dec 13 14:44:47 RS-APP01 sshd[7905]: Accepted password for it.admin from 10.20.1.21 port 51850 ssh2
+Dec 13 14:48:31 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 14:49:53 RS-APP01 sshd[8336]: Accepted publickey for deploy from 10.20.1.21 port 45744 ssh2
+Dec 13 14:53:05 RS-APP01 sshd[7978]: Accepted publickey for j.okafor from 10.20.1.21 port 43754 ssh2
+Dec 13 14:56:27 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 14:58:23 RS-APP01 sshd[4934]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 15:01:08 RS-APP01 sshd[2304]: Accepted password for deploy from 10.20.1.21 port 47355 ssh2
+Dec 13 15:05:43 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 15:07:40 RS-APP01 sshd[6710]: Accepted password for j.okafor from 10.20.1.21 port 42191 ssh2
+Dec 13 15:10:45 RS-APP01 sshd[5571]: Accepted password for it.admin from 10.20.1.21 port 45269 ssh2
+Dec 13 15:12:21 RS-APP01 sshd[7758]: Accepted publickey for it.admin from 10.20.1.21 port 55362 ssh2
+Dec 13 15:15:41 RS-APP01 sshd[3695]: Accepted password for deploy from 10.20.1.21 port 41888 ssh2
+Dec 13 15:17:06 RS-APP01 sshd[4027]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 15:20:48 RS-APP01 su: Successful su for deploy by root
+Dec 13 15:23:51 RS-APP01 sshd[6191]: Accepted password for j.okafor from 10.20.1.21 port 42374 ssh2
+Dec 13 15:27:14 RS-APP01 su: Successful su for j.okafor by root
+Dec 13 15:29:01 RS-APP01 sshd[2680]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 15:31:51 RS-APP01 sshd[4117]: Accepted password for it.admin from 10.20.1.21 port 40984 ssh2
+Dec 13 15:33:38 RS-APP01 sshd[8897]: Accepted password for deploy from 10.20.1.21 port 45383 ssh2
+Dec 13 15:37:03 RS-APP01 sshd[8594]: Accepted publickey for deploy from 10.20.1.21 port 42796 ssh2
+Dec 13 15:38:21 RS-APP01 sshd[6292]: Accepted publickey for it.admin from 10.20.1.21 port 59351 ssh2
+Dec 13 15:43:39 RS-APP01 sshd[6887]: Disconnected from user j.okafor 10.20.1.21 port 44319
+Dec 13 15:44:56 RS-APP01 sshd[4878]: Accepted password for j.okafor from 10.20.1.21 port 44956 ssh2
+Dec 13 15:48:16 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 15:50:44 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 15:53:43 RS-APP01 sshd[7869]: Disconnected from user deploy 10.20.1.21 port 49669
+Dec 13 15:55:11 RS-APP01 sshd[8065]: Accepted password for it.admin from 10.20.1.21 port 50576 ssh2
+Dec 13 15:58:39 RS-APP01 sshd[5615]: Accepted publickey for deploy from 10.20.1.21 port 52909 ssh2
+Dec 13 16:01:42 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 16:03:32 RS-APP01 sshd[6577]: Accepted password for j.okafor from 10.20.1.21 port 56748 ssh2
+Dec 13 16:07:27 RS-APP01 sshd[2258]: Accepted password for it.admin from 10.20.1.21 port 49060 ssh2
+Dec 13 16:09:32 RS-APP01 sshd[2961]: Accepted password for j.okafor from 10.20.1.21 port 49403 ssh2
+Dec 13 16:10:55 RS-APP01 su: Successful su for deploy by root
+Dec 13 16:15:32 RS-APP01 sshd[8005]: Accepted password for j.okafor from 10.20.1.21 port 58738 ssh2
+Dec 13 16:18:35 RS-APP01 sshd[4058]: Disconnected from user deploy 10.20.1.21 port 47031
+Dec 13 16:20:12 RS-APP01 sshd[7265]: Disconnected from user j.okafor 10.20.1.21 port 54125
+Dec 13 16:22:54 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 16:25:39 RS-APP01 sshd[4706]: Accepted publickey for it.admin from 10.20.1.21 port 46164 ssh2
+Dec 13 16:28:57 RS-APP01 sshd[7346]: Accepted password for it.admin from 10.20.1.21 port 52389 ssh2
+Dec 13 16:31:30 RS-APP01 sshd[5561]: Accepted password for it.admin from 10.20.1.21 port 51206 ssh2
+Dec 13 16:34:27 RS-APP01 sshd[8818]: Connection closed by authenticating user j.okafor 10.20.1.21 port 56667
+Dec 13 16:37:18 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 16:40:06 RS-APP01 sshd[7491]: Accepted publickey for deploy from 10.20.1.21 port 54326 ssh2
+Dec 13 16:40:35 RS-APP01 sshd[2237]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 16:43:52 RS-APP01 sshd[7081]: Accepted password for j.okafor from 10.20.1.21 port 47760 ssh2
+Dec 13 16:47:19 RS-APP01 sshd[3539]: Accepted password for it.admin from 10.20.1.21 port 46335 ssh2
+Dec 13 16:49:53 RS-APP01 sshd[3717]: Accepted password for deploy from 10.20.1.21 port 57532 ssh2
+Dec 13 16:53:18 RS-APP01 sshd[4457]: Accepted password for it.admin from 10.20.1.21 port 46454 ssh2
+Dec 13 16:55:41 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 16:58:43 RS-APP01 sshd[7676]: Disconnected from user it.admin 10.20.1.21 port 55882
+Dec 13 17:01:49 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:03:30 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:07:08 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:08:04 RS-APP01 sshd[8089]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 17:11:26 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:13:21 RS-APP01 sshd[5569]: Disconnected from user j.okafor 10.20.1.21 port 47432
+Dec 13 17:15:46 RS-APP01 sshd[6481]: Connection closed by authenticating user it.admin 10.20.1.21 port 57969
+Dec 13 17:18:39 RS-APP01 sshd[5581]: Accepted password for it.admin from 10.20.1.21 port 40932 ssh2
+Dec 13 17:21:08 RS-APP01 sshd[5150]: Accepted publickey for deploy from 10.20.1.21 port 40146 ssh2
+Dec 13 17:24:24 RS-APP01 sshd[4311]: Accepted publickey for it.admin from 10.20.1.21 port 49898 ssh2
+Dec 13 17:28:36 RS-APP01 sshd[3220]: Accepted password for it.admin from 10.20.1.21 port 48141 ssh2
+Dec 13 17:31:21 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:33:15 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:35:21 RS-APP01 sshd[6520]: Accepted publickey for it.admin from 10.20.1.21 port 59015 ssh2
+Dec 13 17:39:03 RS-APP01 sshd[4070]: Failed password for invalid user admin from 10.20.7.51 port 59682 ssh2
+Dec 13 17:40:39 RS-APP01 sshd[2047]: Disconnected from user j.okafor 10.20.1.21 port 44086
+Dec 13 17:43:39 RS-APP01 sshd[4157]: pam_unix(sshd:session): session opened for user j.okafor by (uid=0)
+Dec 13 17:47:33 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:49:21 RS-APP01 sudo: deploy : TTY=pts/0 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:51:38 RS-APP01 sudo: it.admin : TTY=pts/0 ; PWD=/home/it.admin ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 17:55:14 RS-APP01 sshd[3660]: Accepted password for deploy from 10.20.1.21 port 50063 ssh2
+Dec 13 17:58:45 RS-APP01 sshd[8699]: pam_unix(sshd:session): session opened for user it.admin by (uid=0)
+Dec 13 18:00:58 RS-APP01 sshd[8992]: Disconnected from user deploy 10.20.1.21 port 58109
+Dec 13 18:03:19 RS-APP01 sshd[6632]: Accepted password for deploy from 10.20.1.21 port 59688 ssh2
+Dec 13 18:07:06 RS-APP01 sshd[2430]: Disconnected from user j.okafor 10.20.1.21 port 55489
+Dec 13 18:08:15 RS-APP01 sshd[2612]: Accepted password for it.admin from 10.20.1.21 port 48513 ssh2
+Dec 13 18:12:25 RS-APP01 sshd[7917]: Accepted publickey for it.admin from 10.20.1.21 port 55182 ssh2
+Dec 13 18:13:51 RS-APP01 sshd[5420]: Accepted password for deploy from 10.20.1.21 port 48454 ssh2
+Dec 13 18:15:21 RS-APP01 sshd[5754]: Accepted password for j.okafor from 10.20.1.21 port 50739 ssh2
+Dec 13 18:18:15 RS-APP01 sshd[4608]: Accepted publickey for it.admin from 10.20.1.21 port 42778 ssh2
+Dec 13 18:21:35 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 13 18:23:30 RS-APP01 sshd[7955]: Disconnected from user it.admin 10.20.1.21 port 41594
+Dec 13 18:26:07 RS-APP01 sshd[2340]: Accepted publickey for j.okafor from 10.20.1.21 port 57666 ssh2
+Dec 13 18:29:43 RS-APP01 sshd[8306]: Accepted password for deploy from 10.20.1.21 port 58186 ssh2
+Dec 13 18:33:35 RS-APP01 sshd[7004]: Disconnected from user it.admin 10.20.1.21 port 49798
+Dec 13 18:35:31 RS-APP01 sshd[3536]: Accepted password for deploy from 10.20.1.21 port 50593 ssh2
+Dec 13 18:39:01 RS-APP01 sshd[4182]: Accepted password for deploy from 10.20.1.21 port 51117 ssh2
+Dec 13 18:40:42 RS-APP01 sshd[8566]: Disconnected from user j.okafor 10.20.1.21 port 45566
+Dec 13 18:44:47 RS-APP01 sshd[8440]: Accepted password for it.admin from 10.20.1.21 port 44734 ssh2
+Dec 13 18:45:18 RS-APP01 sudo: j.okafor : TTY=pts/0 ; PWD=/home/j.okafor ; USER=root ; COMMAND=/usr/bin/systemctl status nginx

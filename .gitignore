@@ -1,0 +1,19 @@
+# Local state and secrets
+config.yaml
+.env
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/test-*.db*
+logs/
+reports/generated/
+reports/*.json
+
+# Build output
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.venv/

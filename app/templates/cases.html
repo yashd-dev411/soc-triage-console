@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% set active = 'cases' %}
+{% block title %}Cases · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Queue · severity first</div>
+    <h1>Case queue</h1>
+    <div class="sub">{{ pagination.total }} case{{ '' if pagination.total == 1 else 's' }} matching the current filters</div>
+  </div>
+  <div class="actions">
+    <a class="button" href="/alerts">Detection queue</a>
+    <a class="button" href="/reports">Daily reports</a>
+  </div>
+</div>
+
+<div class="panel">
+  <form class="filters" method="get" action="/cases" role="search">
+    <div class="field grow">
+      <label for="f-q">Search</label>
+      <input id="f-q" type="search" name="q" value="{{ filters.q }}" placeholder="Case ref, title or summary">
+    </div>
+    <div class="field">
+      <label for="f-status">Status</label>
+      <select id="f-status" name="status" data-autosubmit>
+        <option value="open" {% if filters.status == 'open' %}selected{% endif %}>Open</option>
+        <option value="closed" {% if filters.status == 'closed' %}selected{% endif %}>Closed</option>
+        <option value="all" {% if filters.status == 'all' %}selected{% endif %}>All</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-state">Triage state</label>
+      <select id="f-state" name="state" data-autosubmit>
+        <option value="">Any</option>
+        {% for state in states %}
+        <option value="{{ state }}" {% if filters.state == state %}selected{% endif %}>{{ state|state_label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-verdict">Verdict</label>
+      <select id="f-verdict" name="verdict" data-autosubmit>
+        <option value="">Any</option>
+        {% for verdict in verdicts %}
+        <option value="{{ verdict }}" {% if filters.verdict == verdict %}selected{% endif %}>{{ verdict|verdict_label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-severity">Severity</label>
+      <select id="f-severity" name="severity" data-autosubmit>
+        <option value="">Any</option>
+        {% for severity in ['critical', 'high', 'medium', 'low'] %}
+        <option value="{{ severity }}" {% if filters.severity == severity %}selected{% endif %}>{{ severity|capitalize }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-client">Client</label>
+      <select id="f-client" name="client" data-autosubmit>
+        <option value="">All clients</option>
+        {% for client in clients %}
+        <option value="{{ client.id }}" {% if filters.client == client.id %}selected{% endif %}>{{ client.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-assignee">Assignee</label>
+      <select id="f-assignee" name="assignee" data-autosubmit>
+        <option value="any" {% if filters.assignee == 'any' %}selected{% endif %}>Anyone</option>
+        <option value="me" {% if filters.assignee == 'me' %}selected{% endif %}>Assigned to me</option>
+        <option value="unassigned" {% if filters.assignee == 'unassigned' %}selected{% endif %}>Unassigned</option>
+      </select>
+    </div>
+    <button class="button" type="submit">Apply</button>
+  </form>
+
+  <div class="panel-body tight">
+    {% if rows %}
+    <div class="table-wrap ledger">
+      <table>
+        <caption class="visually-hidden">Cases matching the current filters, newest first</caption>
+        <thead>
+          <tr>
+            <th scope="col">Case</th>
+            <th scope="col">Client</th>
+            <th scope="col">Severity</th>
+            <th scope="col">Triage</th>
+            <th scope="col">Verdict</th>
+            <th scope="col" class="num">Conf.</th>
+            <th scope="col">Assignee</th>
+            <th scope="col">Updated</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for case, client_name, assignee_name in rows %}
+          <tr>
+            <td class="cell-case">
+              <div class="case-ref">
+                <a href="/cases/{{ case.id }}">{{ case.ref }}</a>
+                {% if case.status == 'closed' %}<span class="badge closed">closed</span>{% endif %}
+              </div>
+              <div class="case-name">{{ case.title }}</div>
+            </td>
+            <td class="small" data-label="Client">{{ client_name }}</td>
+            <td data-label="Severity"><span class="badge sev-{{ case.severity }}">{{ case.severity }}</span></td>
+            <td class="small" data-label="Triage"><span class="badge state-{{ case.triage_state }}">{{ case.triage_state|state_label }}</span></td>
+            <td data-label="Verdict"><span class="badge verdict-{{ case.verdict or 'none' }}">{{ case.verdict|verdict_label }}</span></td>
+            <td class="small nowrap num" data-label="Confidence">{{ case.suggested_confidence|pct }}</td>
+            <td class="small" data-label="Assignee">{{ assignee_name or '—' }}</td>
+            <td class="small muted nowrap" data-label="Updated">{{ case.updated_at|ago }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty">
+      <strong>No cases match</strong>
+      {% if filters.status == 'open' %}Open cases appear when a detection rule fires. Try the sample bundle on the Ingest page.{% else %}Loosen the filters to see more.{% endif %}
+    </div>
+    {% endif %}
+  </div>
+
+  {% if pagination.pages > 1 %}
+  <div class="pager">
+    <span>Page {{ pagination.page }} of {{ pagination.pages }} · {{ pagination.per_page }} per page</span>
+    <div class="links">
+      {% if pagination.has_prev %}
+      <a class="button small" href="/cases{{ page_query }}page={{ pagination.page - 1 }}">Previous</a>
+      {% endif %}
+      {% if pagination.has_next %}
+      <a class="button small" href="/cases{{ page_query }}page={{ pagination.page + 1 }}">Next</a>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

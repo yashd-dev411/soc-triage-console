@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build report — Day 4 — Analyst console and reports</title>
+<style>
+  :root { --ink:#101828; --muted:#667085; --line:#e4e7ec; --soft:#f8fafc; --ok:#067647; --warn:#b54708; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef1f5; color: var(--ink); font: 13.5px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .page { max-width: 820px; margin: 24px auto; background: #fff; padding: 44px 52px 40px; box-shadow: 0 2px 14px rgba(16,24,40,.08); }
+  header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 22px; }
+  .kicker { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 24px; margin: 4px 0 2px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); font-size: 12.5px; }
+  .meta { text-align: right; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 10px; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 6px 0 12px; }
+  th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .status { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 10.5px; border: 1px solid var(--line); }
+  .status.done { color: var(--ok); background: #ecfdf3; border-color: #abefc6; }
+  .status.open { color: var(--warn); background: #fffaeb; border-color: #fedf89; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  .box strong { display: block; margin-bottom: 3px; }
+  code, pre { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  pre { background: var(--soft); border: 1px solid var(--line); border-radius: 7px; padding: 10px 12px; overflow-x: auto; }
+  footer { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 10.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; }
+  @page { size: A4; margin: 16mm; }
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; padding: 0; max-width: none; } h2 { margin-top: 18px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <div class="kicker">CehPoint SOC Triage · daily build report</div>
+      <h1>Day 4 — Analyst console and daily reports</h1>
+      <div class="sub">Queues, case workflow, trace viewer, ingest screens, per-client HTML reports</div>
+    </div>
+    <div class="meta">
+      Thursday 12 December 2026<br>
+      Build 0.9 · internal<br>
+      Author: engineering
+    </div>
+  </header>
+
+  <h2>Goal for the day</h2>
+  <p>Give an analyst a console they can work a shift in — and give the client a report they can read without a walkthrough.</p>
+
+  <h2>Delivered</h2>
+  <ul>
+    <li><strong>Sign-in and first run</strong> — login with CSRF, server-side sessions, and a setup page that only exists while the workspace has no users. Admin settings page covers adding users, disabling them and resetting passwords.</li>
+    <li><strong>Dashboard</strong> — open cases, cases awaiting triage, detections in 24 hours, closed in 24 hours, a "needs attention" table sorted by severity, latest detections, per-client counts and recent ingest runs.</li>
+    <li><strong>Detection queue and alert detail</strong> — filters by severity, client and text; alert page shows the rule, its group key, why it fired and every stored evidence event, with a one-click path to the case.</li>
+    <li><strong>Case queue and case detail</strong> — filters for status, triage state, verdict, severity, client and assignee; detail page shows the agent suggestion with confidence and threshold warning, next steps, evidence with cited events highlighted, the run trace link, comments and audit history. Actions: run triage, fallback triage, accept, override with reason, assign, comment, close with reason, reopen. Closed cases refuse verdict changes until reopened.</li>
+    <li><strong>Trace viewer</strong> — every model turn, tool call, tool result and verdict in order, with tokens, duration and raw JSON; the submitted conclusion is rendered separately from the raw payload.</li>
+    <li><strong>Ingest screens</strong> — upload with client selection or creation, format choice, parse-error reporting, run history, and the sample-bundle button.</li>
+    <li><strong>Daily reports</strong> — one self-contained HTML file per client per local day: events, severity breakdown, detections with case and verdict, cases touched, verdict counts, average confidence, triage coverage, agent runs and analyst notes. Print styles for A4 output to PDF.</li>
+    <li><strong>Design system</strong> — one stylesheet (light dense console, dark sidebar, teal accent, severity colours, monospace evidence), responsive to 390 px, keyboard focus states, no external fonts, no inline scripts or styles under the CSP.</li>
+  </ul>
+
+  <h2>Verification</h2>
+  <ul>
+    <li>Every page returns 200 when signed in; anonymous requests are redirected to login; wrong password returns the error without creating a session.</li>
+    <li>Every POST is CSRF-protected: posting without a token is refused.</li>
+    <li>Accept records the agent verdict with source <code>agent</code>; override without a reason changes nothing (server-side validation).</li>
+    <li>Report generation writes <code>reports/generated/web-client-2026-12-10.html</code>, lists it in the console, and the file contains the client name, severity table, case references and print styles.</li>
+    <li>All 16 templates compile under the shared Jinja environment.</li>
+  </ul>
+
+  <div class="box">
+    <strong>Issue found and fixed</strong>
+    The settings page's password-reset form posted to an empty action. Replaced with a single endpoint that takes the selected user id, so the form works without JavaScript and the route stays explicit.
+  </div>
+
+  <div class="box">
+    <strong>Issue found and fixed</strong>
+    The trace view styled only step kinds <code>tool</code> and <code>error</code>, while the loop records <code>model</code>, <code>tool_call</code> and <code>tool_result</code>. The mapping now matches the real kinds and tool calls are marked on the timeline.
+  </div>
+
+  <h2>Status</h2>
+  <table>
+    <tr><th>Item</th><th>State</th></tr>
+    <tr><td>Auth, dashboard, queues, case workflow</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Trace viewer, ingest, health, settings</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Daily reports and print layout</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Automated tests</td><td><span class="status open">next</span></td></tr>
+  </table>
+
+  <h2>Next day</h2>
+  <p>Lock behaviour down with tests, measure accuracy against the planted sample, finish packaging (Docker, installers) and run the release build end to end.</p>
+
+  <footer>
+    <span>CehPoint SOC Triage v1.0.0 · build report 4 of 5</span>
+    <span>Day 4 · 12 December 2026</span>
+  </footer>
+</div>
+</body>
+</html>

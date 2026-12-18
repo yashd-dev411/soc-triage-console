@@ -1,0 +1,158 @@
+version: 1
+# Rules are deliberately narrow and readable. See README.md for the selector
+# syntax. Every alert keeps the event ids that made it fire.
+rules:
+  - id: lnx-ssh-bruteforce-success
+    title: SSH brute force followed by a successful login
+    description: Five or more failed SSH passwords from one address, then a success within 20 minutes. Treat the account as compromised until reviewed.
+    severity: high
+    type: sequence
+    logsource:
+      product: linux
+      service: auth
+    group_by: source_ip
+    window_minutes: 20
+    min_count: 5
+    first:
+      event_code: [sshd.failed_password]
+    then:
+      event_code: [sshd.accepted_password]
+    tags: [T1110, T1078]
+    recommendation: Reset the account's credentials, review the session that followed, and block the source address after confirmation.
+
+  - id: lnx-ssh-failure-threshold
+    title: Repeated SSH authentication failures
+    description: Fifteen or more failed SSH passwords from one address in ten minutes, with no success. May be a password spray or a broken client.
+    severity: medium
+    type: threshold
+    logsource:
+      product: linux
+      service: auth
+    group_by: source_ip
+    window_minutes: 10
+    min_count: 15
+    match:
+      event_code: [sshd.failed_password]
+    tags: [T1110]
+    recommendation: Confirm whether the source is authorised, then block it at the firewall if it is not.
+
+  - id: win-bruteforce-success
+    title: Windows brute force followed by a successful logon
+    description: Five or more failed Windows logons from one address, then a successful logon within 20 minutes.
+    severity: high
+    type: sequence
+    logsource:
+      product: windows
+      service: security
+    group_by: source_ip
+    window_minutes: 20
+    min_count: 5
+    first:
+      event_code: ["4625"]
+    then:
+      event_code: ["4624"]
+    tags: [T1110, T1078]
+    recommendation: Verify the account owner, reset credentials, and review activity performed after the successful logon.
+
+  - id: win-failed-logon-threshold
+    title: Repeated Windows logon failures
+    description: Ten or more failed Windows logons from one address in ten minutes. Often a misconfigured service or an authorised scanner, but check.
+    severity: medium
+    type: threshold
+    logsource:
+      product: windows
+      service: security
+    group_by: source_ip
+    window_minutes: 10
+    min_count: 10
+    match:
+      event_code: ["4625"]
+    tags: [T1110]
+    recommendation: Check the source address against the asset inventory before blocking; service accounts often cause this.
+
+  - id: win-admin-group-add
+    title: Account added to the local administrators group
+    description: A member was added to the local Administrators group. Privilege escalation is the usual next step after stolen credentials.
+    severity: high
+    type: match
+    logsource:
+      product: windows
+      service: security
+    group_by: user_name
+    match:
+      event_code: ["4732"]
+      group_name: [administrators]
+    tags: [T1098, T1078]
+    recommendation: Confirm the change was approved, identify the actor, and remove the membership if it was not.
+
+  - id: win-suspicious-powershell
+    title: Obfuscated or download-capable PowerShell command
+    description: A PowerShell process was created with encoded, hidden, download or policy-bypass arguments. Common in phishing payloads and hands-on-keyboard activity.
+    severity: high
+    type: match
+    logsource:
+      product: windows
+      service: security
+    group_by: host
+    match:
+      event_code: ["4688"]
+      process_name__endswith: [powershell.exe, pwsh.exe]
+      command_line__contains:
+        - "-enc"
+        - "-encodedcommand"
+        - "downloadstring"
+        - "invoke-webrequest"
+        - "-w hidden"
+        - "frombase64string"
+        - "iex("
+        - "executionpolicy bypass"
+    tags: [T1059.001, T1027]
+    recommendation: Capture the command line and parent process, isolate the host if the parent is a document reader or email client, and check for outbound connections.
+
+  - id: lnx-new-sudo-user
+    title: Account added to a privileged Linux group
+    description: A user was added to sudo, wheel or admin. New privileged accounts are a common persistence mechanism.
+    severity: high
+    type: match
+    logsource:
+      product: linux
+      service: auth
+    group_by: user_name
+    match:
+      event_code: [usermod.add_to_group]
+      group_name: [sudo, wheel, admin]
+    tags: [T1098, T1136]
+    recommendation: Verify the change ticket and the actor, then remove the membership if it was not approved.
+
+  - id: win-audit-log-cleared
+    title: Windows security audit log cleared
+    description: The Security event log was cleared. This destroys evidence and is rarely legitimate outside an approved maintenance window.
+    severity: critical
+    type: match
+    logsource:
+      product: windows
+      service: security
+    group_by: host
+    match:
+      event_code: ["1102", "104"]
+    tags: [T1070.001]
+    recommendation: Preserve copies of exported logs, identify the account and host, and treat the host as potentially compromised.
+
+  - id: win-suspicious-service-install
+    title: Service installed from a user-writable path
+    description: A Windows service was installed from Temp, AppData or ProgramData, or via PowerShell. Legitimate installers normally use Program Files.
+    severity: high
+    type: match
+    logsource:
+      product: windows
+      service: security
+    group_by: host
+    match:
+      event_code: ["7045", "4697"]
+      command_line__contains:
+        - "\\temp\\"
+        - "\\appdata\\"
+        - "\\programdata\\"
+        - "powershell"
+    tags: [T1543.003]
+    recommendation: Check the service binary signature and the installing account; remove the service if it was not approved.

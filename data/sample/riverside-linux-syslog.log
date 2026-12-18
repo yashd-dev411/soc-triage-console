@@ -1,0 +1,798 @@
+Dec 10 18:49:17 RS-APP01 CRON[1509]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 18:57:39 RS-APP01 CRON[1724]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:01:40 RS-APP01 CRON[3415]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:07:25 RS-APP01 kernel: [854040.062027] eth0: link up, 1000 Mbps, full duplex
+Dec 10 19:09:27 RS-APP01 CRON[3693]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:19:42 RS-APP01 CRON[3900]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:24:29 RS-APP01 CRON[4532]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:25:54 RS-APP01 CRON[1170]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:36:08 RS-APP01 systemd[1]: Started Session 1917 of user deploy.
+Dec 10 19:36:50 RS-APP01 postfix/smtpd[3723]: connect from mail.riverside.example[10.20.2.134]
+Dec 10 19:44:29 RS-APP01 CRON[3759]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:50:29 RS-APP01 CRON[1336]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 19:55:20 RS-APP01 kernel: [236046.173969] eth0: link up, 1000 Mbps, full duplex
+Dec 10 20:01:41 RS-APP01 CRON[1839]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:03:36 RS-APP01 systemd[1]: Started Session 1457 of user deploy.
+Dec 10 20:09:23 RS-APP01 kernel: [203049.094529] eth0: link up, 1000 Mbps, full duplex
+Dec 10 20:19:05 RS-APP01 postfix/smtpd[1310]: connect from mail.riverside.example[10.20.2.198]
+Dec 10 20:20:47 RS-APP01 CRON[2645]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:26:43 RS-APP01 systemd[1]: Started Session 6230 of user deploy.
+Dec 10 20:31:55 RS-APP01 systemd[1]: Started Session 6464 of user deploy.
+Dec 10 20:39:22 RS-APP01 systemd[1]: Started Session 2513 of user m.patel.
+Dec 10 20:46:36 RS-APP01 CRON[1365]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:51:15 RS-APP01 CRON[3521]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:54:54 RS-APP01 CRON[5064]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 20:59:23 RS-APP01 systemd[1]: Started Session 8652 of user m.patel.
+Dec 10 21:07:10 RS-APP01 systemd[1]: Started Session 4020 of user deploy.
+Dec 10 21:09:15 RS-APP01 kernel: [392126.204459] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:16:48 RS-APP01 postfix/smtpd[1161]: connect from mail.riverside.example[10.20.2.85]
+Dec 10 21:21:44 RS-APP01 systemd[1]: Started Session 3840 of user deploy.
+Dec 10 21:29:33 RS-APP01 CRON[2941]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:34:31 RS-APP01 systemd[1]: Started Session 8183 of user deploy.
+Dec 10 21:38:34 RS-APP01 CRON[3855]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:44:42 RS-APP01 kernel: [719543.273341] eth0: link up, 1000 Mbps, full duplex
+Dec 10 21:46:23 RS-APP01 CRON[2441]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 21:52:02 RS-APP01 kernel: [438862.547327] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:01:23 RS-APP01 kernel: [182051.560158] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:06:15 RS-APP01 postfix/smtpd[4487]: connect from mail.riverside.example[10.20.2.51]
+Dec 10 22:11:35 RS-APP01 CRON[501]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:18:36 RS-APP01 kernel: [364528.710209] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:23:19 RS-APP01 systemd[1]: Started Session 675 of user m.patel.
+Dec 10 22:27:00 RS-APP01 systemd[1]: Started Session 634 of user m.patel.
+Dec 10 22:31:07 RS-APP01 CRON[754]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:37:37 RS-APP01 kernel: [363399.071635] eth0: link up, 1000 Mbps, full duplex
+Dec 10 22:41:57 RS-APP01 systemd[1]: Started Session 2623 of user m.patel.
+Dec 10 22:50:08 RS-APP01 CRON[1135]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 22:54:46 RS-APP01 postfix/smtpd[4125]: connect from mail.riverside.example[10.20.2.38]
+Dec 10 22:58:27 RS-APP01 systemd[1]: Started Session 7746 of user m.patel.
+Dec 10 23:07:30 RS-APP01 systemd[1]: Started Session 6301 of user m.patel.
+Dec 10 23:12:53 RS-APP01 CRON[1896]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:16:16 RS-APP01 CRON[2534]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:22:02 RS-APP01 kernel: [219560.315260] eth0: link up, 1000 Mbps, full duplex
+Dec 10 23:26:17 RS-APP01 CRON[4505]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:34:36 RS-APP01 CRON[5086]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:37:12 RS-APP01 systemd[1]: Started Session 6218 of user m.patel.
+Dec 10 23:45:20 RS-APP01 CRON[720]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 10 23:50:46 RS-APP01 kernel: [330456.484603] eth0: link up, 1000 Mbps, full duplex
+Dec 10 23:56:00 RS-APP01 systemd[1]: Started Session 4138 of user m.patel.
+Dec 10 23:58:13 RS-APP01 CRON[2470]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:06:04 RS-APP01 systemd[1]: Started Session 1897 of user deploy.
+Dec 11 00:08:20 RS-APP01 CRON[3338]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:17:20 RS-APP01 CRON[1712]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:19:11 RS-APP01 CRON[5414]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:26:24 RS-APP01 kernel: [607656.760112] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:33:03 RS-APP01 systemd[1]: Started Session 1251 of user m.patel.
+Dec 11 00:36:35 RS-APP01 kernel: [704712.709689] eth0: link up, 1000 Mbps, full duplex
+Dec 11 00:44:23 RS-APP01 systemd[1]: Started Session 6684 of user m.patel.
+Dec 11 00:46:45 RS-APP01 systemd[1]: Started Session 1689 of user deploy.
+Dec 11 00:52:45 RS-APP01 CRON[1931]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 00:57:43 RS-APP01 CRON[5129]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:04:18 RS-APP01 CRON[4976]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:06:54 RS-APP01 postfix/smtpd[3667]: connect from mail.riverside.example[10.20.2.4]
+Dec 11 01:15:00 RS-APP01 kernel: [805693.253424] eth0: link up, 1000 Mbps, full duplex
+Dec 11 01:20:07 RS-APP01 systemd[1]: Started Session 6135 of user deploy.
+Dec 11 01:24:16 RS-APP01 CRON[3995]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:33:04 RS-APP01 CRON[3272]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:34:45 RS-APP01 CRON[618]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:43:25 RS-APP01 CRON[2083]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 01:48:40 RS-APP01 kernel: [646443.263575] eth0: link up, 1000 Mbps, full duplex
+Dec 11 01:53:07 RS-APP01 systemd[1]: Started Session 5064 of user m.patel.
+Dec 11 01:56:15 RS-APP01 CRON[3227]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:03:36 RS-APP01 systemd[1]: Started Session 4673 of user deploy.
+Dec 11 02:07:04 RS-APP01 CRON[1103]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:14:32 RS-APP01 CRON[2239]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:20:30 RS-APP01 postfix/smtpd[1217]: connect from mail.riverside.example[10.20.2.150]
+Dec 11 02:22:50 RS-APP01 kernel: [385047.616367] eth0: link up, 1000 Mbps, full duplex
+Dec 11 02:28:58 RS-APP01 kernel: [415803.915900] eth0: link up, 1000 Mbps, full duplex
+Dec 11 02:38:25 RS-APP01 CRON[2129]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:41:15 RS-APP01 systemd[1]: Started Session 5164 of user m.patel.
+Dec 11 02:47:29 RS-APP01 systemd[1]: Started Session 6428 of user deploy.
+Dec 11 02:54:18 RS-APP01 CRON[2137]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 02:59:55 RS-APP01 kernel: [579204.063039] eth0: link up, 1000 Mbps, full duplex
+Dec 11 03:03:00 RS-APP01 postfix/smtpd[1826]: connect from mail.riverside.example[10.20.2.20]
+Dec 11 03:07:32 RS-APP01 CRON[1369]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:15:24 RS-APP01 CRON[1165]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:17:26 RS-APP01 postfix/smtpd[2218]: connect from mail.riverside.example[10.20.2.82]
+Dec 11 03:25:07 RS-APP01 CRON[2969]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 03:31:01 RS-APP01 postfix/smtpd[948]: connect from mail.riverside.example[10.20.2.110]
+Dec 11 03:35:00 RS-APP01 postfix/smtpd[4573]: connect from mail.riverside.example[10.20.2.28]
+Dec 11 03:43:31 RS-APP01 kernel: [366929.735047] eth0: link up, 1000 Mbps, full duplex
+Dec 11 03:46:18 RS-APP01 kernel: [488879.596869] eth0: link up, 1000 Mbps, full duplex
+Dec 11 03:50:33 RS-APP01 systemd[1]: Started Session 5120 of user m.patel.
+Dec 11 03:58:10 RS-APP01 systemd[1]: Started Session 7803 of user m.patel.
+Dec 11 04:00:01 RS-APP01 CRON[4918]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:09:07 RS-APP01 postfix/smtpd[4604]: connect from mail.riverside.example[10.20.2.106]
+Dec 11 04:11:26 RS-APP01 CRON[3291]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:18:57 RS-APP01 systemd[1]: Started Session 4771 of user m.patel.
+Dec 11 04:23:28 RS-APP01 CRON[5401]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:27:21 RS-APP01 CRON[3960]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:33:19 RS-APP01 systemd[1]: Started Session 8741 of user deploy.
+Dec 11 04:41:17 RS-APP01 CRON[1252]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:44:35 RS-APP01 kernel: [525636.710170] eth0: link up, 1000 Mbps, full duplex
+Dec 11 04:52:32 RS-APP01 CRON[3471]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 04:56:16 RS-APP01 systemd[1]: Started Session 3540 of user deploy.
+Dec 11 05:03:28 RS-APP01 systemd[1]: Started Session 9578 of user m.patel.
+Dec 11 05:09:27 RS-APP01 kernel: [410193.208763] eth0: link up, 1000 Mbps, full duplex
+Dec 11 05:13:34 RS-APP01 CRON[2335]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:17:28 RS-APP01 systemd[1]: Started Session 9646 of user m.patel.
+Dec 11 05:23:16 RS-APP01 systemd[1]: Started Session 7968 of user deploy.
+Dec 11 05:29:48 RS-APP01 systemd[1]: Started Session 324 of user m.patel.
+Dec 11 05:32:34 RS-APP01 systemd[1]: Started Session 9308 of user m.patel.
+Dec 11 05:38:30 RS-APP01 postfix/smtpd[3095]: connect from mail.riverside.example[10.20.2.47]
+Dec 11 05:47:02 RS-APP01 CRON[1238]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 05:53:08 RS-APP01 systemd[1]: Started Session 6187 of user m.patel.
+Dec 11 05:56:25 RS-APP01 CRON[5057]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:00:01 RS-APP01 CRON[3519]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:08:36 RS-APP01 CRON[4942]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:10:59 RS-APP01 systemd[1]: Started Session 8077 of user m.patel.
+Dec 11 06:17:02 RS-APP01 systemd[1]: Started Session 8759 of user deploy.
+Dec 11 06:25:27 RS-APP01 kernel: [720460.475756] eth0: link up, 1000 Mbps, full duplex
+Dec 11 06:27:15 RS-APP01 CRON[5400]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:33:10 RS-APP01 systemd[1]: Started Session 3260 of user m.patel.
+Dec 11 06:41:44 RS-APP01 postfix/smtpd[1616]: connect from mail.riverside.example[10.20.2.125]
+Dec 11 06:43:06 RS-APP01 CRON[4041]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:49:06 RS-APP01 CRON[3549]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 06:53:20 RS-APP01 kernel: [604672.551180] eth0: link up, 1000 Mbps, full duplex
+Dec 11 07:02:33 RS-APP01 CRON[2707]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:04:11 RS-APP01 systemd[1]: Started Session 3439 of user m.patel.
+Dec 11 07:14:46 RS-APP01 CRON[3375]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:19:11 RS-APP01 CRON[2823]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:20:25 RS-APP01 systemd[1]: Started Session 7016 of user m.patel.
+Dec 11 07:28:57 RS-APP01 CRON[1354]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:34:00 RS-APP01 CRON[4117]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:38:32 RS-APP01 CRON[1828]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:46:47 RS-APP01 CRON[1441]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 07:49:59 RS-APP01 systemd[1]: Started Session 6601 of user m.patel.
+Dec 11 07:56:28 RS-APP01 postfix/smtpd[811]: connect from mail.riverside.example[10.20.2.76]
+Dec 11 07:59:51 RS-APP01 postfix/smtpd[5125]: connect from mail.riverside.example[10.20.2.141]
+Dec 11 08:05:57 RS-APP01 postfix/smtpd[2418]: connect from mail.riverside.example[10.20.2.51]
+Dec 11 08:11:18 RS-APP01 systemd[1]: Started Session 3022 of user deploy.
+Dec 11 08:16:12 RS-APP01 systemd[1]: Started Session 5957 of user deploy.
+Dec 11 08:23:36 RS-APP01 systemd[1]: Started Session 5895 of user m.patel.
+Dec 11 08:27:20 RS-APP01 kernel: [129974.194622] eth0: link up, 1000 Mbps, full duplex
+Dec 11 08:32:34 RS-APP01 postfix/smtpd[4656]: connect from mail.riverside.example[10.20.2.114]
+Dec 11 08:38:07 RS-APP01 systemd[1]: Started Session 1807 of user m.patel.
+Dec 11 08:46:08 RS-APP01 CRON[5036]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:47:35 RS-APP01 postfix/smtpd[3432]: connect from mail.riverside.example[10.20.2.143]
+Dec 11 08:54:32 RS-APP01 CRON[3027]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 08:57:52 RS-APP01 systemd[1]: Started Session 3187 of user m.patel.
+Dec 11 09:05:55 RS-APP01 CRON[4732]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:12:47 RS-APP01 CRON[2018]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:15:07 RS-APP01 postfix/smtpd[5291]: connect from mail.riverside.example[10.20.2.16]
+Dec 11 09:24:29 RS-APP01 CRON[1149]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:28:59 RS-APP01 CRON[1017]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 09:30:50 RS-APP01 kernel: [635105.847806] eth0: link up, 1000 Mbps, full duplex
+Dec 11 09:37:37 RS-APP01 systemd[1]: Started Session 4590 of user deploy.
+Dec 11 09:41:34 RS-APP01 postfix/smtpd[3983]: connect from mail.riverside.example[10.20.2.159]
+Dec 11 09:47:12 RS-APP01 systemd[1]: Started Session 7647 of user m.patel.
+Dec 11 09:55:24 RS-APP01 postfix/smtpd[4175]: connect from mail.riverside.example[10.20.2.197]
+Dec 11 10:00:23 RS-APP01 systemd[1]: Started Session 967 of user deploy.
+Dec 11 10:03:11 RS-APP01 CRON[3716]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:10:04 RS-APP01 kernel: [119789.664794] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:15:35 RS-APP01 CRON[1775]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:19:51 RS-APP01 CRON[2887]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:28:15 RS-APP01 kernel: [53582.407457] eth0: link up, 1000 Mbps, full duplex
+Dec 11 10:32:43 RS-APP01 CRON[1943]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:37:46 RS-APP01 CRON[4201]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:45:41 RS-APP01 systemd[1]: Started Session 5408 of user deploy.
+Dec 11 10:46:22 RS-APP01 CRON[5160]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 10:54:56 RS-APP01 CRON[4541]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:00:54 RS-APP01 CRON[616]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:04:49 RS-APP01 CRON[4173]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:12:27 RS-APP01 CRON[1050]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:18:09 RS-APP01 systemd[1]: Started Session 9961 of user deploy.
+Dec 11 11:19:05 RS-APP01 CRON[4585]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:28:31 RS-APP01 CRON[3913]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:33:56 RS-APP01 postfix/smtpd[1830]: connect from mail.riverside.example[10.20.2.34]
+Dec 11 11:37:05 RS-APP01 CRON[4556]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:43:23 RS-APP01 systemd[1]: Started Session 7302 of user m.patel.
+Dec 11 11:46:28 RS-APP01 systemd[1]: Started Session 8231 of user m.patel.
+Dec 11 11:51:41 RS-APP01 CRON[2646]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 11:59:42 RS-APP01 systemd[1]: Started Session 2754 of user deploy.
+Dec 11 12:02:23 RS-APP01 systemd[1]: Started Session 7401 of user deploy.
+Dec 11 12:10:21 RS-APP01 systemd[1]: Started Session 5953 of user deploy.
+Dec 11 12:13:08 RS-APP01 systemd[1]: Started Session 5436 of user deploy.
+Dec 11 12:18:54 RS-APP01 systemd[1]: Started Session 2640 of user m.patel.
+Dec 11 12:25:05 RS-APP01 systemd[1]: Started Session 1823 of user deploy.
+Dec 11 12:30:04 RS-APP01 systemd[1]: Started Session 8823 of user deploy.
+Dec 11 12:35:20 RS-APP01 systemd[1]: Started Session 5205 of user deploy.
+Dec 11 12:42:50 RS-APP01 postfix/smtpd[2720]: connect from mail.riverside.example[10.20.2.173]
+Dec 11 12:47:49 RS-APP01 kernel: [316396.270144] eth0: link up, 1000 Mbps, full duplex
+Dec 11 12:51:26 RS-APP01 CRON[2248]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 12:59:59 RS-APP01 kernel: [461112.642195] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:03:28 RS-APP01 systemd[1]: Started Session 5356 of user deploy.
+Dec 11 13:09:26 RS-APP01 postfix/smtpd[4170]: connect from mail.riverside.example[10.20.2.25]
+Dec 11 13:15:07 RS-APP01 systemd[1]: Started Session 6964 of user m.patel.
+Dec 11 13:18:28 RS-APP01 systemd[1]: Started Session 5044 of user deploy.
+Dec 11 13:23:28 RS-APP01 kernel: [103376.505898] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:28:53 RS-APP01 CRON[4370]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:33:47 RS-APP01 kernel: [800757.613614] eth0: link up, 1000 Mbps, full duplex
+Dec 11 13:39:51 RS-APP01 systemd[1]: Started Session 9440 of user m.patel.
+Dec 11 13:49:01 RS-APP01 systemd[1]: Started Session 7209 of user deploy.
+Dec 11 13:55:17 RS-APP01 CRON[1276]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 13:55:47 RS-APP01 CRON[3420]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:03:07 RS-APP01 CRON[5498]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:09:26 RS-APP01 CRON[687]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:12:33 RS-APP01 CRON[1057]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:19:40 RS-APP01 systemd[1]: Started Session 5202 of user m.patel.
+Dec 11 14:24:31 RS-APP01 CRON[3980]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:32:41 RS-APP01 CRON[1956]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:34:04 RS-APP01 CRON[516]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 14:43:36 RS-APP01 kernel: [49599.637486] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:47:43 RS-APP01 kernel: [640989.503829] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:53:42 RS-APP01 kernel: [534076.903380] eth0: link up, 1000 Mbps, full duplex
+Dec 11 14:58:37 RS-APP01 kernel: [105980.381878] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:05:02 RS-APP01 systemd[1]: Started Session 7693 of user deploy.
+Dec 11 15:08:26 RS-APP01 CRON[4148]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:14:36 RS-APP01 kernel: [878852.373585] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:20:24 RS-APP01 CRON[775]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:25:01 RS-APP01 CRON[504]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:30:41 RS-APP01 CRON[2807]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:37:58 RS-APP01 CRON[1886]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:41:33 RS-APP01 kernel: [487737.142877] eth0: link up, 1000 Mbps, full duplex
+Dec 11 15:44:01 RS-APP01 CRON[720]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 15:50:50 RS-APP01 postfix/smtpd[2084]: connect from mail.riverside.example[10.20.2.107]
+Dec 11 15:57:01 RS-APP01 systemd[1]: Started Session 4360 of user m.patel.
+Dec 11 16:03:11 RS-APP01 CRON[2785]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:09:07 RS-APP01 postfix/smtpd[1055]: connect from mail.riverside.example[10.20.2.109]
+Dec 11 16:13:29 RS-APP01 CRON[3629]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:16:26 RS-APP01 CRON[1678]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:25:54 RS-APP01 postfix/smtpd[2734]: connect from mail.riverside.example[10.20.2.188]
+Dec 11 16:30:24 RS-APP01 CRON[4313]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:34:54 RS-APP01 systemd[1]: Started Session 5148 of user m.patel.
+Dec 11 16:43:00 RS-APP01 kernel: [763050.822723] eth0: link up, 1000 Mbps, full duplex
+Dec 11 16:45:44 RS-APP01 CRON[3315]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:52:21 RS-APP01 CRON[2600]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 16:55:20 RS-APP01 systemd[1]: Started Session 3266 of user m.patel.
+Dec 11 17:02:00 RS-APP01 systemd[1]: Started Session 2726 of user m.patel.
+Dec 11 17:09:47 RS-APP01 postfix/smtpd[3728]: connect from mail.riverside.example[10.20.2.46]
+Dec 11 17:11:49 RS-APP01 CRON[994]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:19:05 RS-APP01 CRON[4371]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:23:10 RS-APP01 systemd[1]: Started Session 373 of user m.patel.
+Dec 11 17:26:37 RS-APP01 CRON[510]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:35:43 RS-APP01 postfix/smtpd[3182]: connect from mail.riverside.example[10.20.2.182]
+Dec 11 17:41:43 RS-APP01 systemd[1]: Started Session 8756 of user deploy.
+Dec 11 17:47:11 RS-APP01 postfix/smtpd[3523]: connect from mail.riverside.example[10.20.2.3]
+Dec 11 17:52:29 RS-APP01 CRON[4505]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 17:57:18 RS-APP01 systemd[1]: Started Session 2699 of user deploy.
+Dec 11 18:04:14 RS-APP01 CRON[3023]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:05:44 RS-APP01 CRON[4501]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:12:25 RS-APP01 systemd[1]: Started Session 4879 of user deploy.
+Dec 11 18:19:25 RS-APP01 CRON[2379]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:24:26 RS-APP01 systemd[1]: Started Session 6669 of user m.patel.
+Dec 11 18:26:27 RS-APP01 postfix/smtpd[3202]: connect from mail.riverside.example[10.20.2.35]
+Dec 11 18:36:01 RS-APP01 systemd[1]: Started Session 5995 of user deploy.
+Dec 11 18:38:25 RS-APP01 CRON[3130]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:47:01 RS-APP01 CRON[1869]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 18:48:19 RS-APP01 systemd[1]: Started Session 5108 of user deploy.
+Dec 11 18:57:55 RS-APP01 CRON[3255]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:00:44 RS-APP01 CRON[4843]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:05:38 RS-APP01 kernel: [292140.940276] eth0: link up, 1000 Mbps, full duplex
+Dec 11 19:14:16 RS-APP01 CRON[5242]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:20:08 RS-APP01 systemd[1]: Started Session 5221 of user deploy.
+Dec 11 19:21:27 RS-APP01 kernel: [21454.421974] eth0: link up, 1000 Mbps, full duplex
+Dec 11 19:26:01 RS-APP01 systemd[1]: Started Session 4157 of user deploy.
+Dec 11 19:34:13 RS-APP01 CRON[3272]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:40:48 RS-APP01 systemd[1]: Started Session 7509 of user m.patel.
+Dec 11 19:46:47 RS-APP01 systemd[1]: Started Session 8677 of user m.patel.
+Dec 11 19:51:32 RS-APP01 CRON[5381]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 19:55:11 RS-APP01 postfix/smtpd[765]: connect from mail.riverside.example[10.20.2.13]
+Dec 11 20:02:12 RS-APP01 systemd[1]: Started Session 3430 of user m.patel.
+Dec 11 20:05:45 RS-APP01 CRON[4690]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:14:07 RS-APP01 CRON[2060]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:14:57 RS-APP01 CRON[5230]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:22:21 RS-APP01 systemd[1]: Started Session 8969 of user m.patel.
+Dec 11 20:29:08 RS-APP01 systemd[1]: Started Session 9552 of user deploy.
+Dec 11 20:31:34 RS-APP01 CRON[1768]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:41:14 RS-APP01 systemd[1]: Started Session 9482 of user m.patel.
+Dec 11 20:44:36 RS-APP01 systemd[1]: Started Session 5603 of user m.patel.
+Dec 11 20:49:39 RS-APP01 CRON[3175]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:53:56 RS-APP01 CRON[747]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 20:59:02 RS-APP01 CRON[3467]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:05:14 RS-APP01 CRON[2795]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:08:47 RS-APP01 CRON[1703]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:18:56 RS-APP01 systemd[1]: Started Session 5659 of user deploy.
+Dec 11 21:19:37 RS-APP01 systemd[1]: Started Session 5768 of user m.patel.
+Dec 11 21:28:50 RS-APP01 kernel: [140371.945264] eth0: link up, 1000 Mbps, full duplex
+Dec 11 21:35:20 RS-APP01 systemd[1]: Started Session 6193 of user m.patel.
+Dec 11 21:37:51 RS-APP01 systemd[1]: Started Session 5521 of user m.patel.
+Dec 11 21:43:35 RS-APP01 CRON[1918]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 21:48:52 RS-APP01 systemd[1]: Started Session 7745 of user m.patel.
+Dec 11 21:52:32 RS-APP01 systemd[1]: Started Session 1736 of user deploy.
+Dec 11 21:58:22 RS-APP01 kernel: [174114.513462] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:03:31 RS-APP01 postfix/smtpd[3338]: connect from mail.riverside.example[10.20.2.52]
+Dec 11 22:12:19 RS-APP01 CRON[5416]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:16:06 RS-APP01 kernel: [814085.637473] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:23:09 RS-APP01 CRON[2066]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:26:14 RS-APP01 systemd[1]: Started Session 5693 of user m.patel.
+Dec 11 22:31:38 RS-APP01 CRON[3882]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 22:38:58 RS-APP01 postfix/smtpd[2896]: connect from mail.riverside.example[10.20.2.3]
+Dec 11 22:41:48 RS-APP01 systemd[1]: Started Session 8272 of user deploy.
+Dec 11 22:48:28 RS-APP01 kernel: [207066.093730] eth0: link up, 1000 Mbps, full duplex
+Dec 11 22:54:38 RS-APP01 CRON[2867]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:00:03 RS-APP01 CRON[2755]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:06:46 RS-APP01 CRON[4858]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:10:46 RS-APP01 kernel: [620975.981355] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:13:20 RS-APP01 CRON[5223]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:23:38 RS-APP01 CRON[1898]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:24:04 RS-APP01 CRON[3384]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:31:07 RS-APP01 CRON[4806]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:39:08 RS-APP01 kernel: [268452.878922] eth0: link up, 1000 Mbps, full duplex
+Dec 11 23:44:39 RS-APP01 systemd[1]: Started Session 1517 of user deploy.
+Dec 11 23:47:03 RS-APP01 CRON[3920]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:52:03 RS-APP01 CRON[1619]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 11 23:58:58 RS-APP01 systemd[1]: Started Session 1485 of user deploy.
+Dec 12 00:03:17 RS-APP01 CRON[3197]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:07:19 RS-APP01 CRON[2633]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 00:13:51 RS-APP01 systemd[1]: Started Session 1977 of user m.patel.
+Dec 12 00:20:39 RS-APP01 postfix/smtpd[1481]: connect from mail.riverside.example[10.20.2.164]
+Dec 12 00:24:51 RS-APP01 systemd[1]: Started Session 8080 of user deploy.
+Dec 12 00:30:20 RS-APP01 kernel: [472304.835020] eth0: link up, 1000 Mbps, full duplex
+Dec 12 00:39:08 RS-APP01 postfix/smtpd[1633]: connect from mail.riverside.example[10.20.2.40]
+Dec 12 00:42:21 RS-APP01 kernel: [795960.879459] eth0: link up, 1000 Mbps, full duplex
+Dec 12 00:46:05 RS-APP01 systemd[1]: Started Session 1624 of user deploy.
+Dec 12 00:54:35 RS-APP01 CRON[5206]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:00:27 RS-APP01 CRON[3818]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:02:04 RS-APP01 systemd[1]: Started Session 5510 of user m.patel.
+Dec 12 01:08:18 RS-APP01 kernel: [392958.396434] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:16:51 RS-APP01 systemd[1]: Started Session 162 of user m.patel.
+Dec 12 01:20:46 RS-APP01 systemd[1]: Started Session 2074 of user deploy.
+Dec 12 01:23:03 RS-APP01 CRON[1288]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:32:12 RS-APP01 CRON[2214]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:34:24 RS-APP01 CRON[2100]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 01:40:27 RS-APP01 kernel: [236266.971043] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:47:46 RS-APP01 kernel: [765455.790594] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:50:02 RS-APP01 kernel: [115998.780995] eth0: link up, 1000 Mbps, full duplex
+Dec 12 01:59:16 RS-APP01 CRON[2517]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:04:37 RS-APP01 postfix/smtpd[3462]: connect from mail.riverside.example[10.20.2.26]
+Dec 12 02:08:03 RS-APP01 kernel: [899313.946772] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:12:37 RS-APP01 CRON[3701]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:18:08 RS-APP01 systemd[1]: Started Session 1636 of user deploy.
+Dec 12 02:25:21 RS-APP01 postfix/smtpd[5259]: connect from mail.riverside.example[10.20.2.160]
+Dec 12 02:28:30 RS-APP01 kernel: [537938.721038] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:33:33 RS-APP01 kernel: [803931.578624] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:42:18 RS-APP01 CRON[5216]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 02:45:54 RS-APP01 kernel: [156849.032371] eth0: link up, 1000 Mbps, full duplex
+Dec 12 02:51:03 RS-APP01 systemd[1]: Started Session 999 of user deploy.
+Dec 12 02:57:03 RS-APP01 kernel: [99617.200464] eth0: link up, 1000 Mbps, full duplex
+Dec 12 03:04:24 RS-APP01 CRON[2292]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:06:09 RS-APP01 CRON[500]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:16:05 RS-APP01 CRON[4465]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:21:16 RS-APP01 systemd[1]: Started Session 8521 of user m.patel.
+Dec 12 03:26:04 RS-APP01 kernel: [481687.488044] eth0: link up, 1000 Mbps, full duplex
+Dec 12 03:30:19 RS-APP01 kernel: [429494.266766] eth0: link up, 1000 Mbps, full duplex
+Dec 12 03:37:06 RS-APP01 CRON[513]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:40:44 RS-APP01 systemd[1]: Started Session 1879 of user m.patel.
+Dec 12 03:43:49 RS-APP01 CRON[3876]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:52:28 RS-APP01 CRON[4322]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 03:58:35 RS-APP01 systemd[1]: Started Session 2070 of user m.patel.
+Dec 12 04:00:21 RS-APP01 systemd[1]: Started Session 9315 of user deploy.
+Dec 12 04:08:06 RS-APP01 kernel: [336763.532853] eth0: link up, 1000 Mbps, full duplex
+Dec 12 04:15:56 RS-APP01 systemd[1]: Started Session 3399 of user deploy.
+Dec 12 04:16:13 RS-APP01 systemd[1]: Started Session 6375 of user deploy.
+Dec 12 04:22:52 RS-APP01 systemd[1]: Started Session 4208 of user deploy.
+Dec 12 04:29:37 RS-APP01 systemd[1]: Started Session 8839 of user deploy.
+Dec 12 04:34:12 RS-APP01 kernel: [716143.275438] eth0: link up, 1000 Mbps, full duplex
+Dec 12 04:39:58 RS-APP01 CRON[612]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:44:33 RS-APP01 CRON[5362]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:49:58 RS-APP01 CRON[3176]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 04:54:09 RS-APP01 kernel: [480517.785608] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:00:28 RS-APP01 kernel: [513026.708527] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:07:14 RS-APP01 systemd[1]: Started Session 1056 of user m.patel.
+Dec 12 05:13:20 RS-APP01 systemd[1]: Started Session 3397 of user deploy.
+Dec 12 05:20:05 RS-APP01 CRON[5484]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:21:41 RS-APP01 CRON[1200]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:28:03 RS-APP01 postfix/smtpd[3575]: connect from mail.riverside.example[10.20.2.37]
+Dec 12 05:36:15 RS-APP01 CRON[2532]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 05:39:01 RS-APP01 systemd[1]: Started Session 4592 of user deploy.
+Dec 12 05:44:37 RS-APP01 systemd[1]: Started Session 2469 of user deploy.
+Dec 12 05:51:16 RS-APP01 kernel: [503014.245377] eth0: link up, 1000 Mbps, full duplex
+Dec 12 05:54:52 RS-APP01 systemd[1]: Started Session 7546 of user m.patel.
+Dec 12 06:01:35 RS-APP01 kernel: [414814.239760] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:09:48 RS-APP01 CRON[3436]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:13:20 RS-APP01 systemd[1]: Started Session 3306 of user deploy.
+Dec 12 06:16:39 RS-APP01 kernel: [634906.542839] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:25:42 RS-APP01 CRON[822]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:28:06 RS-APP01 systemd[1]: Started Session 6271 of user deploy.
+Dec 12 06:32:11 RS-APP01 CRON[5251]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:38:58 RS-APP01 kernel: [726694.092928] eth0: link up, 1000 Mbps, full duplex
+Dec 12 06:42:46 RS-APP01 CRON[1746]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:50:07 RS-APP01 CRON[3474]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 06:56:57 RS-APP01 systemd[1]: Started Session 9116 of user m.patel.
+Dec 12 06:59:55 RS-APP01 systemd[1]: Started Session 4741 of user m.patel.
+Dec 12 07:07:13 RS-APP01 postfix/smtpd[5405]: connect from mail.riverside.example[10.20.2.127]
+Dec 12 07:09:47 RS-APP01 systemd[1]: Started Session 2995 of user deploy.
+Dec 12 07:19:47 RS-APP01 CRON[4572]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 07:23:30 RS-APP01 systemd[1]: Started Session 3853 of user deploy.
+Dec 12 07:26:43 RS-APP01 kernel: [542374.281884] eth0: link up, 1000 Mbps, full duplex
+Dec 12 07:31:35 RS-APP01 systemd[1]: Started Session 9722 of user deploy.
+Dec 12 07:38:01 RS-APP01 systemd[1]: Started Session 3678 of user deploy.
+Dec 12 07:45:51 RS-APP01 systemd[1]: Started Session 5899 of user deploy.
+Dec 12 07:51:14 RS-APP01 systemd[1]: Started Session 7883 of user m.patel.
+Dec 12 07:55:36 RS-APP01 CRON[714]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:03:02 RS-APP01 kernel: [447839.100395] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:04:22 RS-APP01 postfix/smtpd[2935]: connect from mail.riverside.example[10.20.2.83]
+Dec 12 08:11:04 RS-APP01 systemd[1]: Started Session 9504 of user m.patel.
+Dec 12 08:15:03 RS-APP01 kernel: [686106.797628] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:24:55 RS-APP01 kernel: [514236.826351] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:30:09 RS-APP01 CRON[1461]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:30:54 RS-APP01 CRON[5053]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:39:51 RS-APP01 CRON[2404]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 08:45:23 RS-APP01 kernel: [747250.162163] eth0: link up, 1000 Mbps, full duplex
+Dec 12 08:47:04 RS-APP01 systemd[1]: Started Session 7542 of user deploy.
+Dec 12 08:55:51 RS-APP01 systemd[1]: Started Session 7302 of user deploy.
+Dec 12 09:01:58 RS-APP01 CRON[771]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:03:58 RS-APP01 CRON[2239]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:08:30 RS-APP01 CRON[3072]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:15:18 RS-APP01 kernel: [340803.606426] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:22:31 RS-APP01 systemd[1]: Started Session 9958 of user deploy.
+Dec 12 09:26:05 RS-APP01 kernel: [632319.888335] eth0: link up, 1000 Mbps, full duplex
+Dec 12 09:34:48 RS-APP01 CRON[1498]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:39:19 RS-APP01 systemd[1]: Started Session 6983 of user deploy.
+Dec 12 09:41:15 RS-APP01 systemd[1]: Started Session 2594 of user m.patel.
+Dec 12 09:49:39 RS-APP01 systemd[1]: Started Session 7864 of user deploy.
+Dec 12 09:54:06 RS-APP01 CRON[4428]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 09:58:42 RS-APP01 systemd[1]: Started Session 8881 of user m.patel.
+Dec 12 10:06:26 RS-APP01 CRON[5244]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:11:51 RS-APP01 systemd[1]: Started Session 3747 of user m.patel.
+Dec 12 10:14:03 RS-APP01 kernel: [387536.484377] eth0: link up, 1000 Mbps, full duplex
+Dec 12 10:18:55 RS-APP01 CRON[3722]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:25:12 RS-APP01 CRON[1981]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:29:53 RS-APP01 CRON[1790]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:36:08 RS-APP01 CRON[1026]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:40:34 RS-APP01 postfix/smtpd[3969]: connect from mail.riverside.example[10.20.2.132]
+Dec 12 10:51:06 RS-APP01 CRON[4736]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:55:01 RS-APP01 CRON[2304]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 10:58:26 RS-APP01 CRON[5031]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:06:10 RS-APP01 systemd[1]: Started Session 7119 of user m.patel.
+Dec 12 11:10:14 RS-APP01 CRON[597]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:15:44 RS-APP01 CRON[2469]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:18:59 RS-APP01 CRON[3681]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:27:39 RS-APP01 CRON[3489]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:30:23 RS-APP01 kernel: [416018.609130] eth0: link up, 1000 Mbps, full duplex
+Dec 12 11:35:58 RS-APP01 CRON[4933]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:45:08 RS-APP01 postfix/smtpd[3708]: connect from mail.riverside.example[10.20.2.142]
+Dec 12 11:50:50 RS-APP01 CRON[2238]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:53:22 RS-APP01 CRON[5052]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 11:57:27 RS-APP01 systemd[1]: Started Session 7905 of user deploy.
+Dec 12 12:04:15 RS-APP01 systemd[1]: Started Session 8013 of user deploy.
+Dec 12 12:10:59 RS-APP01 postfix/smtpd[1229]: connect from mail.riverside.example[10.20.2.24]
+Dec 12 12:14:52 RS-APP01 CRON[1764]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:18:02 RS-APP01 CRON[2771]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:23:58 RS-APP01 CRON[1415]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:30:00 RS-APP01 CRON[3154]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:38:42 RS-APP01 systemd[1]: Started Session 5488 of user deploy.
+Dec 12 12:41:48 RS-APP01 CRON[4825]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:45:29 RS-APP01 systemd[1]: Started Session 4575 of user deploy.
+Dec 12 12:55:24 RS-APP01 CRON[2057]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 12:59:56 RS-APP01 CRON[1791]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:05:23 RS-APP01 CRON[1758]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:11:43 RS-APP01 CRON[2110]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:16:45 RS-APP01 systemd[1]: Started Session 3344 of user m.patel.
+Dec 12 13:20:56 RS-APP01 CRON[719]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:27:08 RS-APP01 systemd[1]: Started Session 8221 of user deploy.
+Dec 12 13:32:31 RS-APP01 systemd[1]: Started Session 8402 of user deploy.
+Dec 12 13:38:40 RS-APP01 CRON[2563]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 13:41:00 RS-APP01 systemd[1]: Started Session 7350 of user m.patel.
+Dec 12 13:47:34 RS-APP01 kernel: [99201.629066] eth0: link up, 1000 Mbps, full duplex
+Dec 12 13:53:51 RS-APP01 CRON[1394]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:00:32 RS-APP01 CRON[5415]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:02:06 RS-APP01 CRON[1906]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:07:05 RS-APP01 postfix/smtpd[2010]: connect from mail.riverside.example[10.20.2.81]
+Dec 12 14:14:48 RS-APP01 CRON[5187]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:22:01 RS-APP01 postfix/smtpd[1638]: connect from mail.riverside.example[10.20.2.188]
+Dec 12 14:26:44 RS-APP01 systemd[1]: Started Session 4205 of user deploy.
+Dec 12 14:29:57 RS-APP01 systemd[1]: Started Session 1038 of user m.patel.
+Dec 12 14:33:31 RS-APP01 CRON[2295]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:41:33 RS-APP01 systemd[1]: Started Session 2099 of user deploy.
+Dec 12 14:46:51 RS-APP01 kernel: [213678.478641] eth0: link up, 1000 Mbps, full duplex
+Dec 12 14:53:24 RS-APP01 CRON[1195]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 14:55:00 RS-APP01 CRON[1107]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:00:41 RS-APP01 CRON[2208]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:09:10 RS-APP01 systemd[1]: Started Session 5962 of user m.patel.
+Dec 12 15:13:11 RS-APP01 CRON[4692]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:21:18 RS-APP01 systemd[1]: Started Session 5463 of user m.patel.
+Dec 12 15:23:57 RS-APP01 kernel: [574394.286013] eth0: link up, 1000 Mbps, full duplex
+Dec 12 15:29:45 RS-APP01 CRON[1358]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:38:08 RS-APP01 systemd[1]: Started Session 2858 of user m.patel.
+Dec 12 15:38:19 RS-APP01 kernel: [519196.866469] eth0: link up, 1000 Mbps, full duplex
+Dec 12 15:46:39 RS-APP01 CRON[1722]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:49:37 RS-APP01 CRON[4424]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 15:56:45 RS-APP01 systemd[1]: Started Session 5393 of user deploy.
+Dec 12 16:03:11 RS-APP01 CRON[3046]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:08:49 RS-APP01 systemd[1]: Started Session 3546 of user m.patel.
+Dec 12 16:11:45 RS-APP01 CRON[1871]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:20:28 RS-APP01 CRON[5431]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:26:07 RS-APP01 kernel: [613013.493471] eth0: link up, 1000 Mbps, full duplex
+Dec 12 16:27:53 RS-APP01 postfix/smtpd[974]: connect from mail.riverside.example[10.20.2.148]
+Dec 12 16:34:12 RS-APP01 CRON[5060]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:42:29 RS-APP01 systemd[1]: Started Session 1711 of user m.patel.
+Dec 12 16:47:44 RS-APP01 systemd[1]: Started Session 7737 of user deploy.
+Dec 12 16:52:45 RS-APP01 CRON[3604]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 16:57:52 RS-APP01 postfix/smtpd[3259]: connect from mail.riverside.example[10.20.2.18]
+Dec 12 17:03:36 RS-APP01 CRON[4836]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:06:21 RS-APP01 systemd[1]: Started Session 1475 of user m.patel.
+Dec 12 17:13:31 RS-APP01 systemd[1]: Started Session 4350 of user deploy.
+Dec 12 17:17:35 RS-APP01 CRON[2928]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:23:01 RS-APP01 CRON[3037]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:27:38 RS-APP01 kernel: [522743.138549] eth0: link up, 1000 Mbps, full duplex
+Dec 12 17:35:24 RS-APP01 CRON[4082]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:41:57 RS-APP01 CRON[4241]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:43:12 RS-APP01 CRON[4510]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 17:51:28 RS-APP01 kernel: [541350.643793] eth0: link up, 1000 Mbps, full duplex
+Dec 12 17:58:44 RS-APP01 CRON[1736]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:03:28 RS-APP01 kernel: [629490.987551] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:06:24 RS-APP01 systemd[1]: Started Session 8416 of user m.patel.
+Dec 12 18:12:34 RS-APP01 systemd[1]: Started Session 5891 of user m.patel.
+Dec 12 18:15:39 RS-APP01 CRON[1825]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:23:05 RS-APP01 CRON[4590]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:26:12 RS-APP01 kernel: [676898.735262] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:36:43 RS-APP01 systemd[1]: Started Session 191 of user m.patel.
+Dec 12 18:38:26 RS-APP01 kernel: [367402.234345] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:46:55 RS-APP01 kernel: [723558.608408] eth0: link up, 1000 Mbps, full duplex
+Dec 12 18:49:40 RS-APP01 CRON[1801]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 18:53:28 RS-APP01 CRON[1970]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:00:50 RS-APP01 kernel: [351055.944128] eth0: link up, 1000 Mbps, full duplex
+Dec 12 19:07:57 RS-APP01 CRON[2598]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:11:24 RS-APP01 CRON[873]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:19:27 RS-APP01 systemd[1]: Started Session 3687 of user m.patel.
+Dec 12 19:23:35 RS-APP01 CRON[3032]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:29:08 RS-APP01 CRON[2568]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:34:01 RS-APP01 systemd[1]: Started Session 1715 of user m.patel.
+Dec 12 19:39:30 RS-APP01 systemd[1]: Started Session 4977 of user deploy.
+Dec 12 19:46:25 RS-APP01 CRON[4115]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:47:34 RS-APP01 CRON[806]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 19:56:08 RS-APP01 CRON[1999]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 20:01:45 RS-APP01 systemd[1]: Started Session 9669 of user deploy.
+Dec 12 20:08:42 RS-APP01 kernel: [471986.999720] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:11:22 RS-APP01 systemd[1]: Started Session 5740 of user deploy.
+Dec 12 20:15:40 RS-APP01 kernel: [477492.358957] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:21:19 RS-APP01 systemd[1]: Started Session 8194 of user deploy.
+Dec 12 20:26:45 RS-APP01 postfix/smtpd[4498]: connect from mail.riverside.example[10.20.2.150]
+Dec 12 20:34:50 RS-APP01 systemd[1]: Started Session 2926 of user deploy.
+Dec 12 20:41:12 RS-APP01 postfix/smtpd[792]: connect from mail.riverside.example[10.20.2.55]
+Dec 12 20:42:15 RS-APP01 kernel: [693306.491398] eth0: link up, 1000 Mbps, full duplex
+Dec 12 20:48:41 RS-APP01 systemd[1]: Started Session 8561 of user deploy.
+Dec 12 20:56:11 RS-APP01 systemd[1]: Started Session 3076 of user m.patel.
+Dec 12 21:01:55 RS-APP01 CRON[2094]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:07:20 RS-APP01 kernel: [108067.911931] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:09:51 RS-APP01 kernel: [251615.926813] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:17:47 RS-APP01 systemd[1]: Started Session 8502 of user m.patel.
+Dec 12 21:22:42 RS-APP01 systemd[1]: Started Session 7859 of user m.patel.
+Dec 12 21:25:41 RS-APP01 CRON[4813]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:33:40 RS-APP01 postfix/smtpd[3106]: connect from mail.riverside.example[10.20.2.35]
+Dec 12 21:39:21 RS-APP01 postfix/smtpd[4327]: connect from mail.riverside.example[10.20.2.20]
+Dec 12 21:43:23 RS-APP01 postfix/smtpd[789]: connect from mail.riverside.example[10.20.2.71]
+Dec 12 21:48:40 RS-APP01 kernel: [34308.461428] eth0: link up, 1000 Mbps, full duplex
+Dec 12 21:52:22 RS-APP01 CRON[3755]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 21:59:03 RS-APP01 CRON[4268]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:07:05 RS-APP01 CRON[2354]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:11:15 RS-APP01 systemd[1]: Started Session 5413 of user m.patel.
+Dec 12 22:17:02 RS-APP01 CRON[3354]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:21:11 RS-APP01 systemd[1]: Started Session 359 of user m.patel.
+Dec 12 22:26:02 RS-APP01 postfix/smtpd[995]: connect from mail.riverside.example[10.20.2.129]
+Dec 12 22:29:42 RS-APP01 CRON[1059]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 22:35:10 RS-APP01 systemd[1]: Started Session 6660 of user m.patel.
+Dec 12 22:40:49 RS-APP01 systemd[1]: Started Session 7861 of user m.patel.
+Dec 12 22:50:07 RS-APP01 postfix/smtpd[2898]: connect from mail.riverside.example[10.20.2.91]
+Dec 12 22:52:00 RS-APP01 kernel: [536930.530108] eth0: link up, 1000 Mbps, full duplex
+Dec 12 22:58:31 RS-APP01 postfix/smtpd[1296]: connect from mail.riverside.example[10.20.2.193]
+Dec 12 23:02:59 RS-APP01 CRON[1856]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:11:51 RS-APP01 CRON[3566]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:18:14 RS-APP01 CRON[3882]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:22:11 RS-APP01 systemd[1]: Started Session 816 of user deploy.
+Dec 12 23:27:17 RS-APP01 CRON[3548]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:34:12 RS-APP01 systemd[1]: Started Session 2244 of user deploy.
+Dec 12 23:34:50 RS-APP01 CRON[1821]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:44:10 RS-APP01 kernel: [868903.311625] eth0: link up, 1000 Mbps, full duplex
+Dec 12 23:47:06 RS-APP01 CRON[3169]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 12 23:53:16 RS-APP01 systemd[1]: Started Session 4484 of user deploy.
+Dec 12 23:56:56 RS-APP01 CRON[2575]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:03:43 RS-APP01 kernel: [688545.518590] eth0: link up, 1000 Mbps, full duplex
+Dec 13 00:09:44 RS-APP01 CRON[2927]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:15:51 RS-APP01 CRON[3870]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:19:43 RS-APP01 systemd[1]: Started Session 4314 of user deploy.
+Dec 13 00:26:15 RS-APP01 systemd[1]: Started Session 7767 of user deploy.
+Dec 13 00:30:44 RS-APP01 systemd[1]: Started Session 769 of user m.patel.
+Dec 13 00:37:24 RS-APP01 postfix/smtpd[772]: connect from mail.riverside.example[10.20.2.155]
+Dec 13 00:41:25 RS-APP01 CRON[1624]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:46:48 RS-APP01 kernel: [234895.870797] eth0: link up, 1000 Mbps, full duplex
+Dec 13 00:51:40 RS-APP01 CRON[4699]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 00:58:38 RS-APP01 CRON[2844]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:03:54 RS-APP01 CRON[2599]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:10:42 RS-APP01 systemd[1]: Started Session 3101 of user deploy.
+Dec 13 01:12:09 RS-APP01 systemd[1]: Started Session 3754 of user m.patel.
+Dec 13 01:20:05 RS-APP01 systemd[1]: Started Session 4200 of user m.patel.
+Dec 13 01:25:08 RS-APP01 CRON[4652]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 01:33:19 RS-APP01 postfix/smtpd[988]: connect from mail.riverside.example[10.20.2.174]
+Dec 13 01:35:07 RS-APP01 kernel: [183124.375200] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:40:27 RS-APP01 kernel: [507106.731688] eth0: link up, 1000 Mbps, full duplex
+Dec 13 01:49:50 RS-APP01 systemd[1]: Started Session 6266 of user m.patel.
+Dec 13 01:52:48 RS-APP01 postfix/smtpd[3452]: connect from mail.riverside.example[10.20.2.173]
+Dec 13 01:59:55 RS-APP01 kernel: [663245.388379] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:03:37 RS-APP01 CRON[1982]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:10:57 RS-APP01 CRON[3976]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:15:47 RS-APP01 systemd[1]: Started Session 1898 of user m.patel.
+Dec 13 02:19:15 RS-APP01 CRON[2377]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:27:40 RS-APP01 postfix/smtpd[4798]: connect from mail.riverside.example[10.20.2.35]
+Dec 13 02:29:54 RS-APP01 systemd[1]: Started Session 2712 of user m.patel.
+Dec 13 02:37:56 RS-APP01 postfix/smtpd[2235]: connect from mail.riverside.example[10.20.2.165]
+Dec 13 02:43:38 RS-APP01 CRON[4966]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:47:46 RS-APP01 CRON[3468]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 02:51:33 RS-APP01 kernel: [345645.630407] eth0: link up, 1000 Mbps, full duplex
+Dec 13 02:55:47 RS-APP01 CRON[3849]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:04:57 RS-APP01 kernel: [79282.520062] eth0: link up, 1000 Mbps, full duplex
+Dec 13 03:10:18 RS-APP01 CRON[1491]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:16:28 RS-APP01 systemd[1]: Started Session 3089 of user deploy.
+Dec 13 03:20:05 RS-APP01 postfix/smtpd[2271]: connect from mail.riverside.example[10.20.2.49]
+Dec 13 03:26:27 RS-APP01 postfix/smtpd[1943]: connect from mail.riverside.example[10.20.2.130]
+Dec 13 03:32:13 RS-APP01 CRON[718]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:37:56 RS-APP01 systemd[1]: Started Session 1472 of user m.patel.
+Dec 13 03:43:23 RS-APP01 CRON[4291]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:48:45 RS-APP01 CRON[1098]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 03:54:08 RS-APP01 systemd[1]: Started Session 9793 of user deploy.
+Dec 13 03:59:14 RS-APP01 postfix/smtpd[1268]: connect from mail.riverside.example[10.20.2.144]
+Dec 13 04:01:17 RS-APP01 CRON[2087]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:10:14 RS-APP01 CRON[3742]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:12:46 RS-APP01 CRON[2539]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:18:23 RS-APP01 CRON[3341]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:23:17 RS-APP01 kernel: [750058.658515] eth0: link up, 1000 Mbps, full duplex
+Dec 13 04:28:52 RS-APP01 kernel: [306110.940817] eth0: link up, 1000 Mbps, full duplex
+Dec 13 04:34:44 RS-APP01 systemd[1]: Started Session 7401 of user m.patel.
+Dec 13 04:38:24 RS-APP01 CRON[3208]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:45:29 RS-APP01 CRON[3073]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:52:10 RS-APP01 CRON[1530]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 04:54:10 RS-APP01 CRON[961]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:03:33 RS-APP01 CRON[3165]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:07:31 RS-APP01 postfix/smtpd[4547]: connect from mail.riverside.example[10.20.2.44]
+Dec 13 05:14:40 RS-APP01 kernel: [227594.991311] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:17:55 RS-APP01 CRON[2266]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:23:50 RS-APP01 CRON[2105]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:28:06 RS-APP01 systemd[1]: Started Session 2380 of user m.patel.
+Dec 13 05:33:21 RS-APP01 CRON[3223]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 05:40:09 RS-APP01 systemd[1]: Started Session 6604 of user deploy.
+Dec 13 05:46:20 RS-APP01 kernel: [784625.227989] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:52:13 RS-APP01 kernel: [730346.767744] eth0: link up, 1000 Mbps, full duplex
+Dec 13 05:53:38 RS-APP01 CRON[2781]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:01:15 RS-APP01 CRON[4549]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:07:56 RS-APP01 kernel: [96229.097642] eth0: link up, 1000 Mbps, full duplex
+Dec 13 06:10:24 RS-APP01 CRON[1516]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 06:16:03 RS-APP01 systemd[1]: Started Session 8391 of user m.patel.
+Dec 13 06:22:31 RS-APP01 kernel: [468876.663950] eth0: link up, 1000 Mbps, full duplex
+Dec 13 06:28:43 RS-APP01 systemd[1]: Started Session 1746 of user deploy.
+Dec 13 06:33:17 RS-APP01 systemd[1]: Started Session 1793 of user deploy.
+Dec 13 06:41:33 RS-APP01 systemd[1]: Started Session 7343 of user m.patel.
+Dec 13 06:42:25 RS-APP01 systemd[1]: Started Session 9805 of user m.patel.
+Dec 13 06:49:29 RS-APP01 postfix/smtpd[1265]: connect from mail.riverside.example[10.20.2.101]
+Dec 13 06:58:03 RS-APP01 CRON[5486]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:03:09 RS-APP01 CRON[2188]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:09:17 RS-APP01 systemd[1]: Started Session 5908 of user m.patel.
+Dec 13 07:13:42 RS-APP01 CRON[4756]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:18:07 RS-APP01 kernel: [127206.288617] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:24:28 RS-APP01 CRON[5389]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 07:28:16 RS-APP01 postfix/smtpd[4938]: connect from mail.riverside.example[10.20.2.119]
+Dec 13 07:31:51 RS-APP01 kernel: [274644.328000] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:37:09 RS-APP01 systemd[1]: Started Session 5339 of user deploy.
+Dec 13 07:42:29 RS-APP01 kernel: [589400.908317] eth0: link up, 1000 Mbps, full duplex
+Dec 13 07:51:40 RS-APP01 systemd[1]: Started Session 3605 of user deploy.
+Dec 13 07:52:48 RS-APP01 systemd[1]: Started Session 6489 of user m.patel.
+Dec 13 07:59:45 RS-APP01 systemd[1]: Started Session 421 of user deploy.
+Dec 13 08:05:31 RS-APP01 CRON[3010]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:09:27 RS-APP01 CRON[968]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:19:16 RS-APP01 systemd[1]: Started Session 1901 of user deploy.
+Dec 13 08:23:42 RS-APP01 CRON[1449]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:25:55 RS-APP01 CRON[3021]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:31:36 RS-APP01 kernel: [834830.881296] eth0: link up, 1000 Mbps, full duplex
+Dec 13 08:39:04 RS-APP01 kernel: [416523.043688] eth0: link up, 1000 Mbps, full duplex
+Dec 13 08:43:23 RS-APP01 CRON[3269]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:52:05 RS-APP01 CRON[4504]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 08:53:10 RS-APP01 systemd[1]: Started Session 6426 of user deploy.
+Dec 13 09:03:04 RS-APP01 CRON[1062]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:06:24 RS-APP01 systemd[1]: Started Session 8881 of user m.patel.
+Dec 13 09:13:21 RS-APP01 kernel: [821304.808672] eth0: link up, 1000 Mbps, full duplex
+Dec 13 09:17:57 RS-APP01 CRON[1224]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:22:52 RS-APP01 systemd[1]: Started Session 6273 of user m.patel.
+Dec 13 09:25:07 RS-APP01 systemd[1]: Started Session 5856 of user m.patel.
+Dec 13 09:33:17 RS-APP01 CRON[4122]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:36:49 RS-APP01 CRON[1092]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 09:43:01 RS-APP01 postfix/smtpd[3335]: connect from mail.riverside.example[10.20.2.91]
+Dec 13 09:47:44 RS-APP01 postfix/smtpd[3113]: connect from mail.riverside.example[10.20.2.99]
+Dec 13 09:56:00 RS-APP01 CRON[4031]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:00:47 RS-APP01 kernel: [262329.441831] eth0: link up, 1000 Mbps, full duplex
+Dec 13 10:04:34 RS-APP01 systemd[1]: Started Session 6544 of user deploy.
+Dec 13 10:08:37 RS-APP01 CRON[1356]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:14:23 RS-APP01 kernel: [367240.038878] eth0: link up, 1000 Mbps, full duplex
+Dec 13 10:23:01 RS-APP01 kernel: [352788.056387] eth0: link up, 1000 Mbps, full duplex
+Dec 13 10:26:03 RS-APP01 CRON[4400]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:30:20 RS-APP01 postfix/smtpd[3700]: connect from mail.riverside.example[10.20.2.55]
+Dec 13 10:35:18 RS-APP01 systemd[1]: Started Session 2555 of user m.patel.
+Dec 13 10:40:32 RS-APP01 systemd[1]: Started Session 5282 of user deploy.
+Dec 13 10:49:55 RS-APP01 CRON[3543]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 10:53:31 RS-APP01 postfix/smtpd[2671]: connect from mail.riverside.example[10.20.2.138]
+Dec 13 10:58:49 RS-APP01 kernel: [422080.945940] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:06:40 RS-APP01 kernel: [731972.002440] eth0: link up, 1000 Mbps, full duplex
+Dec 13 11:11:58 RS-APP01 CRON[2761]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:17:28 RS-APP01 systemd[1]: Started Session 1400 of user m.patel.
+Dec 13 11:20:27 RS-APP01 CRON[2305]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:24:50 RS-APP01 systemd[1]: Started Session 2261 of user m.patel.
+Dec 13 11:29:55 RS-APP01 CRON[4576]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:38:29 RS-APP01 systemd[1]: Started Session 7246 of user m.patel.
+Dec 13 11:40:34 RS-APP01 CRON[972]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 11:46:50 RS-APP01 systemd[1]: Started Session 8614 of user m.patel.
+Dec 13 11:53:15 RS-APP01 CRON[1878]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:01:38 RS-APP01 systemd[1]: Started Session 4357 of user m.patel.
+Dec 13 12:02:21 RS-APP01 systemd[1]: Started Session 2783 of user m.patel.
+Dec 13 12:08:08 RS-APP01 CRON[1213]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:16:42 RS-APP01 systemd[1]: Started Session 4773 of user deploy.
+Dec 13 12:19:43 RS-APP01 systemd[1]: Started Session 4635 of user m.patel.
+Dec 13 12:26:15 RS-APP01 systemd[1]: Started Session 6159 of user m.patel.
+Dec 13 12:29:44 RS-APP01 kernel: [624156.529024] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:37:30 RS-APP01 systemd[1]: Started Session 7664 of user deploy.
+Dec 13 12:43:23 RS-APP01 systemd[1]: Started Session 340 of user deploy.
+Dec 13 12:49:50 RS-APP01 CRON[2918]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 12:52:17 RS-APP01 kernel: [809832.898365] eth0: link up, 1000 Mbps, full duplex
+Dec 13 12:57:05 RS-APP01 systemd[1]: Started Session 2574 of user m.patel.
+Dec 13 13:03:13 RS-APP01 kernel: [247248.380314] eth0: link up, 1000 Mbps, full duplex
+Dec 13 13:06:50 RS-APP01 CRON[2604]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:12:56 RS-APP01 CRON[5161]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:19:18 RS-APP01 systemd[1]: Started Session 5483 of user m.patel.
+Dec 13 13:26:34 RS-APP01 systemd[1]: Started Session 4365 of user deploy.
+Dec 13 13:30:02 RS-APP01 kernel: [273017.081156] eth0: link up, 1000 Mbps, full duplex
+Dec 13 13:37:31 RS-APP01 systemd[1]: Started Session 5578 of user m.patel.
+Dec 13 13:39:45 RS-APP01 CRON[4057]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:45:04 RS-APP01 CRON[2044]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 13:54:28 RS-APP01 systemd[1]: Started Session 978 of user m.patel.
+Dec 13 13:59:13 RS-APP01 systemd[1]: Started Session 1802 of user m.patel.
+Dec 13 14:04:08 RS-APP01 postfix/smtpd[1259]: connect from mail.riverside.example[10.20.2.9]
+Dec 13 14:06:53 RS-APP01 kernel: [487127.499034] eth0: link up, 1000 Mbps, full duplex
+Dec 13 14:15:26 RS-APP01 CRON[3063]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:20:22 RS-APP01 CRON[4135]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:26:23 RS-APP01 postfix/smtpd[532]: connect from mail.riverside.example[10.20.2.17]
+Dec 13 14:30:32 RS-APP01 systemd[1]: Started Session 274 of user m.patel.
+Dec 13 14:36:49 RS-APP01 CRON[3976]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:43:01 RS-APP01 CRON[809]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:48:07 RS-APP01 systemd[1]: Started Session 6845 of user deploy.
+Dec 13 14:51:08 RS-APP01 CRON[3315]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 14:55:25 RS-APP01 CRON[4731]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:03:11 RS-APP01 CRON[4935]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:09:28 RS-APP01 CRON[679]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:15:24 RS-APP01 systemd[1]: Started Session 3494 of user m.patel.
+Dec 13 15:19:54 RS-APP01 postfix/smtpd[3129]: connect from mail.riverside.example[10.20.2.114]
+Dec 13 15:26:22 RS-APP01 kernel: [290114.876562] eth0: link up, 1000 Mbps, full duplex
+Dec 13 15:29:32 RS-APP01 CRON[3964]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:35:41 RS-APP01 systemd[1]: Started Session 5364 of user deploy.
+Dec 13 15:41:41 RS-APP01 systemd[1]: Started Session 4454 of user m.patel.
+Dec 13 15:46:33 RS-APP01 CRON[2469]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:51:08 RS-APP01 CRON[3846]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 15:55:10 RS-APP01 CRON[3155]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:03:20 RS-APP01 CRON[1958]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:09:38 RS-APP01 systemd[1]: Started Session 1685 of user deploy.
+Dec 13 16:12:08 RS-APP01 systemd[1]: Started Session 6603 of user deploy.
+Dec 13 16:17:48 RS-APP01 CRON[2367]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:23:07 RS-APP01 postfix/smtpd[2560]: connect from mail.riverside.example[10.20.2.133]
+Dec 13 16:27:54 RS-APP01 CRON[607]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:33:38 RS-APP01 CRON[1799]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:41:02 RS-APP01 CRON[5476]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:48:13 RS-APP01 CRON[2465]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:48:57 RS-APP01 postfix/smtpd[1690]: connect from mail.riverside.example[10.20.2.194]
+Dec 13 16:57:39 RS-APP01 CRON[1670]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 16:59:40 RS-APP01 systemd[1]: Started Session 1265 of user deploy.
+Dec 13 17:07:19 RS-APP01 kernel: [422126.381697] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:10:21 RS-APP01 postfix/smtpd[2630]: connect from mail.riverside.example[10.20.2.66]
+Dec 13 17:15:44 RS-APP01 systemd[1]: Started Session 6077 of user m.patel.
+Dec 13 17:21:48 RS-APP01 systemd[1]: Started Session 723 of user deploy.
+Dec 13 17:28:42 RS-APP01 postfix/smtpd[5235]: connect from mail.riverside.example[10.20.2.69]
+Dec 13 17:36:28 RS-APP01 CRON[2929]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:39:09 RS-APP01 kernel: [505438.048599] eth0: link up, 1000 Mbps, full duplex
+Dec 13 17:43:53 RS-APP01 CRON[1672]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:51:11 RS-APP01 CRON[3014]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 17:58:24 RS-APP01 CRON[1054]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:03:35 RS-APP01 CRON[3954]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:04:58 RS-APP01 CRON[5075]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:10:31 RS-APP01 CRON[1933]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:15:36 RS-APP01 kernel: [30008.350251] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:22:52 RS-APP01 CRON[4978]: (root) CMD (/usr/local/bin/backup.sh --quiet)
+Dec 13 18:27:30 RS-APP01 systemd[1]: Started Session 5049 of user deploy.
+Dec 13 18:36:15 RS-APP01 kernel: [465377.936230] eth0: link up, 1000 Mbps, full duplex
+Dec 13 18:42:04 RS-APP01 systemd[1]: Started Session 4346 of user deploy.
+Dec 13 18:47:30 RS-APP01 CRON[1712]: (root) CMD (/usr/local/bin/backup.sh --quiet)

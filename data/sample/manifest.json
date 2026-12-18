@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-13T13:17:44+00:00",
+  "seed": 7,
+  "days": 3,
+  "total_events": 20000,
+  "clients": [
+    {
+      "slug": "northwind",
+      "name": "Northwind Dental",
+      "note": "Three-office dental group; Linux web and database hosts plus two Windows endpoints.",
+      "files": [
+        {
+          "path": "northwind-linux-auth.log",
+          "kind": "linux_auth",
+          "events": 3605,
+          "sha256": "ce96e8991284897bda02393e1fa9384c54aa31369907beb89898d6a43c8d1688"
+        },
+        {
+          "path": "northwind-linux-syslog.log",
+          "kind": "linux_syslog",
+          "events": 1795,
+          "sha256": "c798ca7ecf9e10dc3e353e8284dc2319f377e134a853051fb3c09b35584ad750"
+        },
+        {
+          "path": "northwind-windows-security.jsonl",
+          "kind": "windows_security_json",
+          "events": 8606,
+          "sha256": "5ce9583771e27f975572e3b7106443ccefee7eada1096c6dda1ddf97e8002007"
+        }
+      ]
+    },
+    {
+      "slug": "riverside",
+      "name": "Riverside Clinic",
+      "note": "Small clinic; one Linux application host and one Windows file server.",
+      "files": [
+        {
+          "path": "riverside-linux-auth.log",
+          "kind": "linux_auth",
+          "events": 1599,
+          "sha256": "46e1d6749683450f8cab93742beb643e3961f5951c8239a05fefdf39e7e6d9b7"
+        },
+        {
+          "path": "riverside-linux-syslog.log",
+          "kind": "linux_syslog",
+          "events": 798,
+          "sha256": "528687ade7e18382c1ee9f4c46230fa901f928d573f5d444dc28f7b77a5acf59"
+        },
+        {
+          "path": "riverside-windows-security.jsonl",
+          "kind": "windows_security_json",
+          "events": 3597,
+          "sha256": "1be8bd2a064d7412b19fe6bf9aae13c3813cf1a1da294a3f8006c98bb74fabc7"
+        }
+      ]
+    }
+  ]
+}

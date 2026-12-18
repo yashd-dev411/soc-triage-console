@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily report · {{ client.name }} · {{ day_label }}</title>
+  <link rel="stylesheet" href="/static/report.css?v={{ asset_v() }}">
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div>
+      <div class="brand">{{ app_name }} · daily security report</div>
+      <h1>{{ client.name }}</h1>
+      <div class="sub">{{ day_label }} · {{ start_local }} – {{ end_local }} ({{ timezone_name }})</div>
+    </div>
+    <div class="stamp">
+      Generated {{ generated_at }}<br>
+      Console v{{ version }}<br>
+      Client ID <span class="mono">{{ client.slug }}</span>
+    </div>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><div class="l">Events</div><div class="v">{{ "{:,}".format(events) }}</div></div>
+    <div class="kpi"><div class="l">Detections</div><div class="v">{{ "{:,}".format(alert_count) }}</div></div>
+    <div class="kpi"><div class="l">Cases touched</div><div class="v">{{ case_rows|length }}</div></div>
+    <div class="kpi"><div class="l">Triage coverage</div><div class="v">{{ (coverage * 100)|round|int if coverage is not none else 0 }}%</div></div>
+  </div>
+
+  <h2>Detections by severity</h2>
+  <table>
+    <thead><tr><th>Severity</th><th class="num">Count</th></tr></thead>
+    <tbody>
+      {% for severity in ['critical', 'high', 'medium', 'low'] %}
+      <tr><td><span class="badge sev-{{ severity }}">{{ severity }}</span></td><td class="num">{{ severity_counts[severity] }}</td></tr>
+      {% endfor %}
+      <tr><td><strong>Total</strong></td><td class="num"><strong>{{ alert_count }}</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Detections</h2>
+  {% if alert_rows %}
+  <table>
+    <thead><tr><th>Detection</th><th>Severity</th><th>First seen</th><th>Case</th><th>Verdict</th><th class="num">Conf.</th></tr></thead>
+    <tbody>
+      {% for row in alert_rows %}
+      <tr>
+        <td>{{ row.title }}<div class="muted mono">{{ row.rule_id }}</div></td>
+        <td><span class="badge sev-{{ row.severity }}">{{ row.severity }}</span></td>
+        <td class="muted">{{ row.first_seen }}</td>
+        <td class="mono">{{ row.case_ref }}</td>
+        <td>{{ row.verdict_label }}</td>
+        <td class="num">{{ (row.confidence * 100)|round|int ~ '%' if row.confidence is not none else '—' }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="empty">No new detections on this day.</div>
+  {% endif %}
+
+  <h2>Cases opened or closed</h2>
+  {% if case_rows %}
+  <table>
+    <thead><tr><th>Case</th><th>Severity</th><th>Status</th><th>Verdict</th><th class="num">Conf.</th><th>Assessment</th></tr></thead>
+    <tbody>
+      {% for row in case_rows %}
+      <tr>
+        <td class="mono">{{ row.ref }}<div class="muted">{{ row.title }}</div></td>
+        <td><span class="badge sev-{{ row.severity }}">{{ row.severity }}</span></td>
+        <td>{{ row.status }}{% if row.close_reason %}<div class="muted">{{ row.close_reason }}</div>{% endif %}</td>
+        <td>{{ row.verdict_label }}</td>
+        <td class="num">{{ (row.confidence * 100)|round|int ~ '%' if row.confidence is not none else '—' }}</td>
+        <td class="muted">{{ row.summary or '—' }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <div class="empty">No cases were opened or closed on this day.</div>
+  {% endif %}
+
+  <h2>Verdicts and triage</h2>
+  <table>
+    <tbody>
+      <tr><td>True positive</td><td class="num">{{ verdict_counts['true_positive'] }}</td><td>False positive</td><td class="num">{{ verdict_counts['false_positive'] }}</td></tr>
+      <tr><td>Needs investigation</td><td class="num">{{ verdict_counts['needs_investigation'] }}</td><td>Average confidence</td><td class="num">{{ (avg_confidence * 100)|round|int ~ '%' if avg_confidence is not none else '—' }}</td></tr>
+      <tr><td>Open cases at end of day</td><td class="num">{{ open_cases }}</td><td>Detections triaged</td><td class="num">{{ triaged }} / {{ alert_count }}</td></tr>
+    </tbody>
+  </table>
+
+  {% if runs %}
+  <h2>Agent runs</h2>
+  <table>
+    <thead><tr><th>Case</th><th>Mode</th><th>Status</th><th>Model</th><th class="num">Tools</th><th class="num">Duration</th></tr></thead>
+    <tbody>
+      {% for run in runs %}
+      <tr>
+        <td class="mono">{{ run.case_ref }}</td>
+        <td>{{ run.mode }}</td>
+        <td>{{ run.status }}</td>
+        <td class="mono">{{ run.model or '—' }}</td>
+        <td class="num">{{ run.tool_calls }}</td>
+        <td class="num">{{ ((run.duration_ms or 0) / 1000)|round(1) }}s</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% endif %}
+
+  {% if comments %}
+  <h2>Analyst notes</h2>
+  {% for note in comments %}
+  <div class="summary">
+    <p><strong>{{ note.author }}</strong> on <span class="mono">{{ note.case_ref }}</span> · <span class="muted">{{ note.at }}</span></p>
+    <p>{{ note.body }}</p>
+  </div>
+  {% endfor %}
+  {% endif %}
+
+  <div class="foot">
+    <span>{{ app_name }} v{{ version }} · generated by {{ generated_by if generated_by is defined else 'system' }}</span>
+    <span>Events, cases and agent traces are held in the console for audit.</span>
+  </div>
+</div>
+</body>
+</html>

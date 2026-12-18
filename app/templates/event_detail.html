@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% set active = 'alerts' %}
+{% block title %}Event #{{ event.id }} · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="row small muted"><a href="/alerts">Detections</a><span>/</span><span>event</span></div>
+    <h1>Event <span class="mono">#{{ event.id }}</span></h1>
+    <div class="sub">{{ client.name }} · {{ source.name if source else 'source' }} · {{ event.ts|localtime }} ({{ timezone_name }})</div>
+  </div>
+  <div class="actions"><a class="button" href="/alerts">Detection queue</a></div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <div class="panel-head"><h2>Raw line</h2><span class="meta">line {{ event.line_no }} of {{ source.name if source else 'file' }}</span></div>
+    <div class="panel-body">
+      <pre class="log">{{ event.raw }}</pre>
+      {% if event.message %}<div class="divider"></div><p class="small"><strong>Parsed message:</strong> {{ event.message }}</p>{% endif %}
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><h2>Parsed fields</h2></div>
+    <div class="panel-body">
+      <dl class="kv">
+        <dt>Event UID</dt><dd class="mono small">{{ event.event_uid }}</dd>
+        <dt>Timestamp</dt><dd class="small">{{ event.ts|localtime }}</dd>
+        <dt>Host</dt><dd>{{ event.host or '—' }}</dd>
+        <dt>User</dt><dd>{{ event.user_name or '—' }}</dd>
+        <dt>Source IP</dt><dd class="mono small">{{ event.source_ip or '—' }}</dd>
+        <dt>Event code</dt><dd>{{ event.event_code or '—' }}</dd>
+        <dt>Category</dt><dd>{{ event.category or '—' }}</dd>
+        <dt>Process</dt><dd class="mono small">{{ event.process_name or '—' }}</dd>
+        <dt>Parent</dt><dd class="mono small">{{ event.parent_process or '—' }}</dd>
+        <dt>Command</dt><dd class="mono small">{{ event.command_line or '—' }}</dd>
+      </dl>
+      {% if event.data %}
+      <div class="divider"></div>
+      <details>
+        <summary>All parsed attributes</summary>
+        <pre>{{ event.data|jsonpretty }}</pre>
+      </details>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<div class="panel">
+  <div class="panel-head"><h2>Nearby events</h2><span class="meta">same host, ±10 minutes</span></div>
+  <div class="panel-body">
+    <div class="stack">
+      {% for other in nearby %}
+      <div class="event {{ 'cited' if other.id == event.id else '' }}">
+        <div class="event-head">
+          <div>
+            <a class="mono" href="/events/{{ other.id }}">#{{ other.id }}</a>
+            <span class="muted small">{{ other.ts|localtime }} · {{ other.user_name or '—' }} · {{ other.source_ip or '—' }}</span>
+          </div>
+          <span class="muted small">line {{ other.line_no }}</span>
+        </div>
+        <pre>{{ other.raw }}</pre>
+      </div>
+      {% else %}
+      <div class="empty"><strong>Nothing nearby</strong>No other events on this host within ten minutes.</div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

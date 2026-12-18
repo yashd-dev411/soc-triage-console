@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% set active = 'alerts' %}
+{% block title %}{{ alert.title }} · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/alerts">Detections</a>
+      <span aria-hidden="true">/</span>
+      <span class="mono">{{ alert.rule_id }}</span>
+    </nav>
+    <h1>{{ alert.title }}</h1>
+    <div class="case-head">
+      <span class="badge sev-{{ alert.severity }}">{{ alert.severity }}</span>
+      <span class="muted small">{{ client.name }} · first seen {{ alert.first_seen|localtime }} · last seen {{ alert.last_seen|localtime }}</span>
+    </div>
+  </div>
+  <div class="actions">
+    {% if case %}
+    <a class="button" href="/cases/{{ case.id }}">Open case {{ case.ref }}</a>
+    {% else %}
+    <form method="post" action="/alerts/{{ alert.id }}/open">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <button class="button primary" type="submit">Open a case</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <div class="panel-head">
+      <h2>Matched events</h2>
+      <span class="meta">{{ evidence|length }} kept · rule {{ alert.rule_id }}</span>
+    </div>
+    <div class="panel-body">
+      {% if alert.description %}<p class="summary-text">{{ alert.description }}</p><div class="divider"></div>{% endif %}
+      <div class="stack">
+        {% for event in evidence %}
+        <div class="event">
+          <div class="event-head">
+            <div>
+              <a class="mono" href="/events/{{ event.id }}">#{{ event.id }}</a>
+              <span class="muted small">{{ event.host or '—' }} · {{ event.user_name or '—' }} · {{ event.source_ip or '—' }}</span>
+            </div>
+            <span class="time">{{ event.ts|localtime }}</span>
+          </div>
+          <pre>{{ event.raw }}</pre>
+        </div>
+        {% else %}
+        <div class="empty"><strong>No stored evidence</strong>This rule matched on counts only.</div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="panel">
+      <div class="panel-head"><h2>Rule details</h2></div>
+      <div class="panel-body">
+        <dl class="kv">
+          <dt>Rule</dt><dd class="mono small">{{ alert.rule_id }}</dd>
+          <dt>Severity</dt><dd><span class="badge sev-{{ alert.severity }}">{{ alert.severity }}</span></dd>
+          <dt>Status</dt><dd class="small">{{ alert.status }}</dd>
+          <dt>Group key</dt><dd class="mono small">{{ alert.group_key }}</dd>
+          <dt>Fingerprint</dt><dd class="mono small">{{ alert.fingerprint }}</dd>
+          <dt>First seen</dt><dd class="small">{{ alert.first_seen|localtime }}</dd>
+          <dt>Last seen</dt><dd class="small">{{ alert.last_seen|localtime }}</dd>
+        </dl>
+        {% if alert.details %}
+        <div class="divider"></div>
+        <p class="section-title">Why it fired</p>
+        <dl class="kv">
+          {% for key, value in alert.details.items() %}
+          <dt>{{ key|replace('_', ' ') }}</dt><dd class="small">{{ value }}</dd>
+          {% endfor %}
+        </dl>
+        {% endif %}
+      </div>
+    </div>
+    {% if case %}
+    <div class="panel">
+      <div class="panel-head"><h2>Case</h2></div>
+      <div class="panel-body">
+        <dl class="kv">
+          <dt>Reference</dt><dd><a class="mono" href="/cases/{{ case.id }}">{{ case.ref }}</a></dd>
+          <dt>Status</dt><dd><span class="badge {{ case.status }}">{{ case.status }}</span></dd>
+          <dt>Triage</dt><dd><span class="badge state-{{ case.triage_state }}">{{ case.triage_state|state_label }}</span></dd>
+        </dl>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

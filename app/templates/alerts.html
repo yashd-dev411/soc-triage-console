@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% set active = 'alerts' %}
+{% block title %}Detections · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Detections · rule pack</div>
+    <h1>Detection queue</h1>
+    <div class="sub">{{ pagination.total }} detection{{ '' if pagination.total == 1 else 's' }} from the rule pack</div>
+  </div>
+  <div class="actions"><a class="button" href="/cases">Case queue</a></div>
+</div>
+
+<div class="panel">
+  <form class="filters" method="get" action="/alerts">
+    <div class="field grow">
+      <label for="a-q">Search</label>
+      <input id="a-q" type="search" name="q" value="{{ filters.q }}" placeholder="Title, rule id or group key">
+    </div>
+    <div class="field">
+      <label for="a-sev">Severity</label>
+      <select id="a-sev" name="severity" data-autosubmit>
+        <option value="">Any</option>
+        {% for severity in ['critical', 'high', 'medium', 'low'] %}
+        <option value="{{ severity }}" {% if filters.severity == severity %}selected{% endif %}>{{ severity|capitalize }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="a-client">Client</label>
+      <select id="a-client" name="client" data-autosubmit>
+        <option value="">All clients</option>
+        {% for client in clients %}
+        <option value="{{ client.id }}" {% if filters.client == client.id %}selected{% endif %}>{{ client.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <button class="button" type="submit">Apply</button>
+  </form>
+
+  <div class="panel-body tight">
+    {% if rows %}
+    <div class="table-wrap ledger">
+      <table>
+        <caption class="visually-hidden">Detections matching the current filters</caption>
+        <thead><tr><th scope="col">Detection</th><th scope="col">Client</th><th scope="col">Severity</th><th scope="col" class="num">Events</th><th scope="col">First seen</th><th scope="col">Last seen</th></tr></thead>
+        <tbody>
+          {% for alert, client_name in rows %}
+          <tr>
+            <td class="cell-case">
+              <a href="/alerts/{{ alert.id }}">{{ alert.title }}</a>
+              <div class="muted small mono">{{ alert.rule_id }}</div>
+            </td>
+            <td class="small" data-label="Client">{{ client_name }}</td>
+            <td data-label="Severity"><span class="badge sev-{{ alert.severity }}">{{ alert.severity }}</span></td>
+            <td class="num small" data-label="Events">{{ alert.evidence_event_ids|length }}</td>
+            <td class="small muted nowrap" data-label="First seen">{{ alert.first_seen|localtime }}</td>
+            <td class="small muted nowrap" data-label="Last seen">{{ alert.last_seen|ago }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty"><strong>No detections match</strong>Clear the filters, or ingest logs to run the rules.</div>
+    {% endif %}
+  </div>
+
+  {% if pagination.pages > 1 %}
+  <div class="pager">
+    <span>Page {{ pagination.page }} of {{ pagination.pages }}</span>
+    <div class="links">
+      {% if pagination.has_prev %}<a class="button small" href="/alerts{{ page_query }}page={{ pagination.page - 1 }}">Previous</a>{% endif %}
+      {% if pagination.has_next %}<a class="button small" href="/alerts{{ page_query }}page={{ pagination.page + 1 }}">Next</a>{% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

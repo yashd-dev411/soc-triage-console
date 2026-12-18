@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Sign in · {{ app_name }}</title>
+  <link rel="stylesheet" href="/static/app.css?v={{ asset_v() }}">
+  <script src="/static/theme.js"></script>
+  <script src="/static/app.js" defer></script>
+  <script src="/static/stage.js" defer></script>
+</head>
+<body class="gate">
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></symbol>
+</svg>
+
+<div class="gate-stage" aria-hidden="true">
+  <canvas class="stage-canvas" data-stage></canvas>
+  <div class="gate-veil"></div>
+</div>
+
+<header class="gate-head">
+  <a class="brand" href="/">
+    <span>
+      <span class="brand-name">SOC Triage</span>
+      <span class="brand-sub">Triage console</span>
+    </span>
+  </a>
+  <div class="gate-head-meta">
+    <span>Windows + Linux</span>
+    <span aria-hidden="true">·</span>
+    <span>v{{ APP_VERSION }}</span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+      <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="gate-main">
+  <section class="gate-copy" aria-labelledby="gate-title">
+    <span class="gate-chip"><span class="live-dot" aria-hidden="true"></span>CehPoint · SOC triage</span>
+    <h1 id="gate-title">Every open case,<span class="thin">in one focal plane.</span></h1>
+    <p class="lede">Triage alerts from every client tenant in a single depth-lit console. Severity reads before the words do, the current case holds the light, and the queue quietly waits behind it.</p>
+    <div class="gate-facts">
+      <div class="gate-fact"><span class="k">Sources</span><span class="v">Windows + Linux</span></div>
+      <div class="gate-fact"><span class="k">Fallback</span><span class="v">Deterministic</span></div>
+      <div class="gate-fact"><span class="k">Handover</span><span class="v">Daily, print-ready</span></div>
+    </div>
+  </section>
+
+  <section class="gate-card" aria-labelledby="signin-title">
+    <div class="gate-card-head">
+      <h2 id="signin-title">Sign in</h2>
+      <span>Analyst workspace</span>
+    </div>
+    <p class="sub">Detections, agent triage and analyst decisions for every client, reviewed before they reach the report.</p>
+    {% if flash %}<div class="banner {{ flash[0] }}" role="status">{{ flash[1] }}</div>{% endif %}
+    {% if error %}<div class="banner err" role="alert">{{ error }}</div>{% endif %}
+    <form method="post" action="/login">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      {% if next %}<input type="hidden" name="next" value="{{ next }}">{% endif %}
+      <div class="field">
+        <label for="username">Username</label>
+        <input id="username" type="text" name="username" value="{{ form.username if form else '' }}" autocomplete="username" required autofocus>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input id="password" type="password" name="password" autocomplete="current-password" required>
+      </div>
+      <button class="button primary wide" type="submit">Enter the console
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </button>
+    </form>
+    <div class="gate-foot">
+      Sessions are server-side · sign-in attempts are rate limited<br>
+      {{ app_name }} v{{ APP_VERSION }}
+    </div>
+  </section>
+</main>
+
+<footer class="gate-bar">
+  <span>Detection to decision</span>
+  <span class="rule" aria-hidden="true"></span>
+  <span>Local instance</span>
+</footer>
+</body>
+</html>

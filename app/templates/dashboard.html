@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+{% set active = 'dashboard' %}
+{% block title %}Dashboard · {{ app_name }}{% endblock %}
+{% block content %}
+{% set high_ratio = (counts.high_open / counts.open_cases) if counts.open_cases else 0 %}
+<section class="stage stage-hero" aria-labelledby="hero-title">
+  <canvas class="stage-canvas" data-stage aria-hidden="true"></canvas>
+  <div class="stage-veil" aria-hidden="true"></div>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Security operations · live · {{ timezone_name }}</div>
+      <h1 id="hero-title">Every open case,<span class="thin">in one focal plane.</span></h1>
+      <p>Detections, agent triage and analyst decisions across every client, in one queue.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="/cases">Open case queue
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="button" href="/ingest">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-upload"/></svg>Ingest logs
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-figure">
+      <div class="label"><span>Open cases</span><span>{{ clients|length }} clients</span></div>
+      <div class="hero-num">{{ counts.open_cases }}<span class="unit">open</span></div>
+      <label class="meter-label" for="sev-meter">
+        <span>High or critical</span>
+        <span>{{ counts.high_open }} · {{ (high_ratio * 100)|round|int }}%</span>
+      </label>
+      <progress id="sev-meter" class="meter{% if high_ratio >= 0.5 %} hot{% endif %}" value="{{ counts.high_open }}" max="{{ counts.open_cases if counts.open_cases else 1 }}">{{ counts.high_open }} of {{ counts.open_cases }}</progress>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <span class="k">Awaiting triage</span>
+      <span class="v">{{ counts.untriaged }}<small>queued, running or failed</small></span>
+    </div>
+    <div class="hero-stat">
+      <span class="k">Detections · 24h</span>
+      <span class="v">{{ counts.alerts_24h }}<small>from detection rules</small></span>
+    </div>
+    <div class="hero-stat">
+      <span class="k">Closed · 24h</span>
+      <span class="v">{{ counts.closed_24h }}<small>analyst decisions</small></span>
+    </div>
+  </div>
+</section>
+
+{% if not model_enabled %}
+<div class="banner">
+  <strong>Deterministic triage is active.</strong> No model endpoint is configured, so investigations run
+  the rules-and-sequence fallback and still cite their evidence. Set <code>model.base_url</code> to use the
+  LLM agent.
+</div>
+{% endif %}
+
+<div class="dash-grid">
+  <div>
+    <section class="panel" aria-labelledby="attention-title">
+      <div class="panel-head">
+        <h2 id="attention-title">Needs attention</h2>
+        <a class="small" href="/cases?status=open">All open cases</a>
+      </div>
+      <div class="panel-body tight">
+        {% if attention %}
+        <ul class="queue">
+          {% for case, client_name, assignee in attention %}
+          <li class="queue-row {{ case.severity|severity_class }}">
+            <a class="queue-link" href="/cases/{{ case.id }}">
+              <span class="queue-sev-bar" aria-hidden="true"></span>
+              <span class="queue-body">
+                <span class="queue-title">{{ case.title }}</span>
+                <span class="queue-meta">
+                  <span class="queue-ref">{{ case.ref }}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{{ client_name }}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{{ assignee or 'Unassigned' }}</span>
+                </span>
+              </span>
+              <span class="queue-tags">
+                <span class="badge {{ case.severity|severity_class }}">{{ case.severity }}</span>
+                <span class="badge state-{{ case.triage_state }}">{{ case.triage_state|state_label }}</span>
+              </span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="empty">
+          <strong>Queue is clear</strong>
+          New detections become cases as logs arrive. Upload a log bundle to keep coverage current.
+        </div>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="detections-title">
+      <div class="panel-head">
+        <h2 id="detections-title">Latest detections</h2>
+        <a class="small" href="/alerts">Detection queue</a>
+      </div>
+      <div class="panel-body tight">
+        {% if recent_alerts %}
+        <ul class="queue">
+          {% for alert, client_name in recent_alerts %}
+          <li class="queue-row {{ alert.severity|severity_class }}">
+            <a class="queue-link" href="/alerts/{{ alert.id }}">
+              <span class="queue-sev-bar" aria-hidden="true"></span>
+              <span class="queue-body">
+                <span class="queue-title">{{ alert.title }}</span>
+                <span class="queue-meta">
+                  <span class="mono">{{ alert.rule_id }}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{{ client_name }}</span>
+                </span>
+              </span>
+              <span class="queue-tags">
+                <span class="badge {{ alert.severity|severity_class }}">{{ alert.severity }}</span>
+                <span class="queue-ref">{{ alert.last_seen|ago }}</span>
+              </span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="empty">
+          <strong>No detections yet</strong>
+          Upload Windows or Linux logs, or load the bundled sample from <a href="/ingest">Ingest</a>.
+        </div>
+        {% endif %}
+      </div>
+    </section>
+  </div>
+
+  <div>
+    <section class="panel" aria-labelledby="clients-title">
+      <div class="panel-head">
+        <h2 id="clients-title">Clients</h2>
+        <span class="meta">{{ clients|length }} active</span>
+      </div>
+      <div class="panel-body tight">
+        {% if clients %}
+        <ul class="list">
+          {% for client, open_count, untriaged_count in clients %}
+          <li class="list-row">
+            <div class="list-main">
+              <a class="list-title" href="/cases?client={{ client.id }}">{{ client.name }}</a>
+              <span class="list-sub">{{ untriaged_count }} awaiting triage</span>
+            </div>
+            <span class="list-value{{ ' zero' if not open_count else '' }}">{{ open_count }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="empty">
+          <strong>No clients yet</strong>
+          Loading the sample bundle creates two demo clients.
+        </div>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="ingest-title">
+      <div class="panel-head">
+        <h2 id="ingest-title">Ingest activity</h2>
+        <a class="small" href="/ingest">Open ingest</a>
+      </div>
+      <div class="panel-body tight">
+        {% if ingest_runs %}
+        <ul class="list">
+          {% for run, client_name in ingest_runs %}
+          <li class="list-row">
+            <div class="list-main">
+              <span class="list-title mono">{{ run.filename }}</span>
+              <span class="list-sub">{{ client_name }} · {{ run.kind }} · {{ run.started_at|ago }}</span>
+            </div>
+            <span class="list-value">+{{ run.events_new }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="empty">
+          <strong>No ingest runs yet</strong>
+          Start with the bundled sample on the <a href="/ingest">Ingest</a> page.
+        </div>
+        {% endif %}
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}

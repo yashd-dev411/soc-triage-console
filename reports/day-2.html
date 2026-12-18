@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build report — Day 2 — Ingest and detection</title>
+<style>
+  :root { --ink:#101828; --muted:#667085; --line:#e4e7ec; --accent:#0f766e; --bg:#fff; --soft:#f8fafc; --ok:#067647; --warn:#b54708; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #eef1f5; color: var(--ink); font: 13.5px/1.55 -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .page { max-width: 820px; margin: 24px auto; background: var(--bg); padding: 44px 52px 40px; box-shadow: 0 2px 14px rgba(16,24,40,.08); }
+  header { display: flex; justify-content: space-between; gap: 20px; border-bottom: 2px solid var(--ink); padding-bottom: 14px; margin-bottom: 22px; }
+  .kicker { font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  h1 { font-size: 24px; margin: 4px 0 2px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); font-size: 12.5px; }
+  .meta { text-align: right; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; }
+  p { margin: 0 0 8px; }
+  ul { margin: 0 0 10px; padding-left: 18px; }
+  li { margin-bottom: 4px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 6px 0 12px; }
+  th { text-align: left; font-size: 10.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  td { padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .status { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 10.5px; border: 1px solid var(--line); }
+  .status.done { color: var(--ok); background: #ecfdf3; border-color: #abefc6; }
+  .status.open { color: var(--warn); background: #fffaeb; border-color: #fedf89; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  .box strong { display: block; margin-bottom: 3px; }
+  code, pre { font-family: ui-monospace, Consolas, monospace; font-size: 12px; }
+  pre { background: var(--soft); border: 1px solid var(--line); border-radius: 7px; padding: 10px 12px; overflow-x: auto; }
+  footer { margin-top: 30px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 10.5px; color: var(--muted); display: flex; justify-content: space-between; gap: 16px; }
+  @page { size: A4; margin: 16mm; }
+  @media print { body { background: #fff; } .page { margin: 0; box-shadow: none; padding: 0; max-width: none; } h2 { margin-top: 18px; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <div class="kicker">CehPoint SOC Triage · daily build report</div>
+      <h1>Day 2 — Ingest and detection</h1>
+      <div class="sub">Parsers, rule engine, ingest service, 20,000-event sample bundle</div>
+    </div>
+    <div class="meta">
+      Tuesday 10 December 2026<br>
+      Build 0.4 · internal<br>
+      Author: engineering
+    </div>
+  </header>
+
+  <h2>Goal for the day</h2>
+  <p>Turn raw endpoint text into normalised, deduplicated events, and turn events into a small number of alerts an analyst can trust — each one keeping the exact events that caused it.</p>
+
+  <h2>Delivered</h2>
+  <ul>
+    <li><strong>Linux parser</strong> — OpenSSH accepted/failed/invalid-user lines, sudo commands, useradd/usermod, cron and syslog. Handles RFC 3164 timestamps with year inference across a new year, and tolerates variable spacing around the sudo user field.</li>
+    <li><strong>Windows parser</strong> — JSON-lines and XML exports. Maps event ids to categories, extracts target user, source IP, logon type, process, command line and parent process, and keeps the full parsed record alongside the raw line.</li>
+    <li><strong>Rule engine</strong> (<code>data/rules/core.yaml</code>, <code>app/ingest/rules.py</code>) — nine rules using field matching, thresholds with a window and group-by, and sequences (N failures then a success in the same group). Severity is set by the rule, not inferred.</li>
+    <li><strong>Ingest service</strong> — per-source event UID deduplication, client/source creation, alert fingerprints so a repeated ingest never duplicates an alert, parse-error sampling, and an ingest-run record with seen/new/skipped/errors/detections counts.</li>
+    <li><strong>Sample bundle</strong> — seeded generator (seed 7) produced 20,000 events across two clients, three days, six log files, with a manifest and ground truth for seven incidents including one benign internal scanner.</li>
+  </ul>
+
+  <h2>Sample bundle as built</h2>
+  <table>
+    <tr><th>Client</th><th>Events</th><th>Sources</th><th>Planted incidents</th></tr>
+    <tr><td>Northwind Logistics</td><td class="num">14,006</td><td>Linux auth, syslog, Windows Security</td><td class="num">5</td></tr>
+    <tr><td>Riverside Clinic</td><td class="num">5,994</td><td>Linux auth, syslog, Windows Security</td><td class="num">2</td></tr>
+    <tr><td><strong>Total</strong></td><td class="num"><strong>20,000</strong></td><td>6 files</td><td class="num">7 + benign</td></tr>
+  </table>
+
+  <h2>Verification</h2>
+  <ul>
+    <li>Full load into an empty database: <strong>20,000 events new, 0 parse errors, exactly 7 alerts, 7 cases</strong>.</li>
+    <li>Re-loading the same bundle: <strong>0 new events</strong>, still 7 alerts — deduplication and fingerprints hold.</li>
+    <li>Sequence rule evidence: the SSH alert cites 13 events (failures + success); the benign scanner alert cites the first 10 of 12 failures, which is the threshold rule's documented behaviour.</li>
+    <li>Narrowing checks: six failures without a success raise nothing; an admin group add fires but a Remote Desktop Users add does not; benign <code>powershell -File</code> does not fire the encoded-PowerShell rule.</li>
+  </ul>
+
+  <div class="box">
+    <strong>Issue found and fixed</strong>
+    The first threshold test fired 15 failures spread over 14 minutes and expected an alert for a 10-minute window. The rule was right and the test was wrong; the generator now packs threshold bursts inside the window, which also matches how real password guessing looks.
+  </div>
+
+  <div class="box">
+    <strong>Issue found and fixed</strong>
+    The sudo parser missed users when the log had two spaces after <code>sudo:</code>. The regex is now anchored on optional whitespace, so <code>sudo:  deploy :</code> and <code>sudo: deploy :</code> both parse.
+  </div>
+
+  <h2>Status</h2>
+  <table>
+    <tr><th>Item</th><th>State</th></tr>
+    <tr><td>Linux and Windows parsers</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Rule engine and core rule pack</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Ingest service with dedupe and run history</td><td><span class="status done">done</span></td></tr>
+    <tr><td>20,000-event sample with ground truth</td><td><span class="status done">done</span></td></tr>
+    <tr><td>Agent triage</td><td><span class="status open">next</span></td></tr>
+  </table>
+
+  <h2>Next day</h2>
+  <p>Build the investigation agent: read-only tools over the event store, a bounded tool loop against an OpenAI-compatible endpoint, strict evidence validation, and a deterministic fallback so a dead model never blocks triage.</p>
+
+  <footer>
+    <span>CehPoint SOC Triage v1.0.0 · build report 2 of 5</span>
+    <span>Day 2 · 10 December 2026</span>
+  </footer>
+</div>
+</body>
+</html>

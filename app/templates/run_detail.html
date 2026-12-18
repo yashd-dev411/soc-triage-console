@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% set active = 'cases' %}
+{% block title %}Run {{ run.id }} · {{ case.ref }}{% endblock %}
+{% block head %}{% if run.status == 'running' %}<meta http-equiv="refresh" content="5">{% endif %}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="row small muted">
+      <a href="/cases">Cases</a><span>/</span><a href="/cases/{{ case.id }}">{{ case.ref }}</a><span>/</span><span>run {{ run.id }}</span>
+    </div>
+    <h1>Agent trace</h1>
+    <div class="sub">{{ run.mode }} run · {{ run.status }} · started {{ run.started_at|localtime }}{% if run.status == 'running' %} · {{ steps|length }} steps so far{% else %} · {{ run.duration_ms|human_duration }}{% endif %}</div>
+  </div>
+  <div class="actions"><a class="button" href="/cases/{{ case.id }}">Back to case</a></div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <div class="panel-head"><h2>Steps</h2><span class="meta">{{ steps|length }} recorded</span></div>
+    <div class="panel-body">
+      <ol class="trace">
+        {% for step in steps %}
+        <li class="{{ 'verdict' if step.kind == 'verdict' else ('tool' if step.kind in ['tool_call', 'tool_result'] else ('error' if step.kind == 'error' else '')) }}">
+          <span class="dot" aria-hidden="true"></span>
+          <div class="step-body">
+            <div class="step-head">
+              <span class="kind">{{ step.kind }}</span>
+              {% if step.name %}<strong class="mono">{{ step.name }}</strong>{% endif %}
+              {% if step.duration_ms %}<span class="muted small">{{ step.duration_ms }} ms</span>{% endif %}
+              <span class="muted small">{{ step.created_at|localtime }}</span>
+            </div>
+            {% if step.content %}<div class="text">{{ step.content }}</div>{% endif %}
+            {% if step.payload %}
+            <details class="step-payload">
+              <summary>Step payload</summary>
+              <pre>{{ step.payload|jsonpretty }}</pre>
+            </details>
+            {% endif %}
+          </div>
+        </li>
+        {% else %}
+        <li{% if run.error %} class="error"{% endif %}>
+          <span class="dot" aria-hidden="true"></span>
+          <div class="step-body">
+            {% if run.status == 'running' %}
+            <div class="text">Running — waiting for the model's first turn. Each step appears as a turn returns, and this page refreshes every 5 seconds.</div>
+            {% else %}
+            <div class="text muted">No steps recorded for this run.</div>
+            {% endif %}
+            {% if run.error %}<div class="error-text small">{{ run.error }}</div>{% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+  </div>
+
+  <div>
+    <div class="panel">
+      <div class="panel-head"><h2>Run summary</h2></div>
+      <div class="panel-body">
+        <dl class="kv">
+          <dt>Case</dt><dd><a class="mono" href="/cases/{{ case.id }}">{{ case.ref }}</a></dd>
+          <dt>Client</dt><dd>{{ client.name }}</dd>
+          <dt>Mode</dt><dd>{{ run.mode }}</dd>
+          <dt>Status</dt><dd><span class="badge {{ run_status_class(run.status) }}">{{ run.status }}</span></dd>
+          <dt>Model</dt><dd class="mono small">{{ run.model or '—' }}</dd>
+          <dt>Endpoint</dt><dd class="mono small">{{ run.endpoint or '—' }}</dd>
+          <dt>Tool calls</dt><dd>{{ run.tool_calls }}</dd>
+          <dt>Tokens</dt><dd>{{ run.total_tokens or 0 }} <span class="muted small">({{ run.prompt_tokens or 0 }} in / {{ run.completion_tokens or 0 }} out)</span></dd>
+          <dt>Duration</dt><dd>{{ run.duration_ms|human_duration }}</dd>
+          <dt>Finished</dt><dd class="small">{{ run.finished_at|localtime if run.finished_at else '—' }}</dd>
+        </dl>
+        {% if run.error %}
+        <div class="divider"></div>
+        <p class="section-title">Error</p>
+        <p class="error-text small">{{ run.error }}</p>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if run.conclusion %}
+    <div class="panel">
+      <div class="panel-head"><h2>Submitted verdict</h2></div>
+      <div class="panel-body">
+        <div class="row">
+          <span class="badge verdict-{{ run.conclusion.get('verdict', 'none') }}">{{ run.conclusion.get('verdict')|verdict_label }}</span>
+          <span class="confidence">{{ run.conclusion.get('confidence')|pct }} confidence</span>
+        </div>
+        <p class="summary-text small">{{ run.conclusion.get('summary', '') }}</p>
+        {% if run.conclusion.get('evidence_event_ids') %}
+        <p class="section-title">Cited events</p>
+        <div class="chip-row">
+          {% for event_id in run.conclusion.get('evidence_event_ids') %}
+          <a class="badge state" href="/events/{{ event_id }}">#{{ event_id }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+        {% if run.conclusion.get('recommended_actions') %}
+        <p class="section-title">Next steps</p>
+        <ul class="next-steps">
+          {% for step in run.conclusion.get('recommended_actions') %}<li class="small">{{ step }}</li>{% endfor %}
+        </ul>
+        {% endif %}
+        <details>
+          <summary>Raw conclusion</summary>
+          <pre>{{ run.conclusion|jsonpretty }}</pre>
+        </details>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,121 @@
+{% extends "base.html" %}
+{% set active = 'settings' %}
+{% block title %}Settings · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Workspace · configuration</div>
+    <h1>Workspace settings</h1>
+    <div class="sub">Read-only view of the running configuration · edit {{ config_path }} and restart to change it</div>
+  </div>
+  <div class="actions"><a class="button" href="/health">Health</a></div>
+</div>
+
+<div class="split">
+  <div>
+    <div class="panel">
+      <div class="panel-head"><h2>Users</h2><span class="meta">{{ users|length }} account{{ '' if users|length == 1 else 's' }}</span></div>
+      <div class="panel-body tight">
+        <div class="table-wrap ledger">
+          <table>
+            <caption class="visually-hidden">Workspace users</caption>
+            <thead><tr><th scope="col">User</th><th scope="col">Role</th><th scope="col">Status</th><th scope="col">Created</th><th scope="col"></th></tr></thead>
+            <tbody>
+              {% for user_row in users %}
+              <tr>
+                <td>
+                  <strong>{{ user_row.username }}</strong>
+                  <div class="muted small">{{ user_row.display_name }}</div>
+                </td>
+                <td data-label="Role"><span class="badge role">{{ user_row.role }}</span></td>
+                <td data-label="Status">{% if user_row.is_active %}<span class="badge state-triaged">active</span>{% else %}<span class="badge state-error">disabled</span>{% endif %}</td>
+                <td class="small muted" data-label="Created">{{ user_row.created_at|localtime }}</td>
+                <td class="right" data-label="Access">
+                  {% if user_row.id != user.id %}
+                  <form class="inline" method="post" action="/settings/users/{{ user_row.id }}/toggle">
+                    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+                    <button class="button small" type="submit">{{ 'Disable' if user_row.is_active else 'Enable' }}</button>
+                  </form>
+                  {% else %}
+                  <span class="muted small">you</span>
+                  {% endif %}
+                </td>
+              </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Add an analyst</h2></div>
+      <div class="panel-body">
+        <form class="stack" method="post" action="/settings/users">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <div class="form-grid">
+            <div class="field">
+              <label for="n-user">Username</label>
+              <input id="n-user" type="text" name="username" maxlength="80" required autocomplete="off">
+            </div>
+            <div class="field">
+              <label for="n-name">Display name</label>
+              <input id="n-name" type="text" name="display_name" maxlength="120">
+            </div>
+            <div class="field">
+              <label for="n-role">Role</label>
+              <select id="n-role" name="role">
+                <option value="analyst">Analyst</option>
+                <option value="admin">Administrator</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="n-pass">Initial password</label>
+              <input id="n-pass" type="password" name="password" minlength="12" required autocomplete="new-password">
+            </div>
+          </div>
+          <div class="row"><button class="button primary" type="submit">Create user</button><span class="help">Minimum 12 characters; scrypt hash, never stored in plain text.</span></div>
+        </form>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Reset a password</h2></div>
+      <div class="panel-body">
+        <form class="stack" method="post" action="/settings/users/password">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <div class="form-grid">
+            <div class="field">
+              <label for="p-user">User</label>
+              <select id="p-user" name="user_id" required>
+                {% for user_row in users %}
+                <option value="{{ user_row.id }}">{{ user_row.username }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="field">
+              <label for="p-pass">New password</label>
+              <input id="p-pass" type="password" name="password" minlength="12" required autocomplete="new-password">
+            </div>
+          </div>
+          <div class="row"><button class="button" type="submit">Reset password</button></div>
+        </form>
+        <div class="divider"></div>
+        <p class="help">A reset replaces the scrypt hash immediately; the user's existing sessions stay valid.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><h2>Configuration</h2><span class="meta">secrets masked</span></div>
+    <div class="panel-body">
+      <details open>
+        <summary>Effective settings</summary>
+        <pre>{{ config|jsonpretty }}</pre>
+      </details>
+      <div class="divider"></div>
+      <p class="help">Every setting lives in one YAML file. Environment variables can be referenced as <code>${NAME}</code> inside string values, so keys need not be written to disk. Restart the service after editing.</p>
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+{% block head %}{% endblock %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>{% block title %}{{ app_name }}{% endblock %}</title>
+  <link rel="stylesheet" href="/static/app.css?v={{ asset_v() }}">
+  <script src="/static/theme.js?v={{ asset_v() }}"></script>
+  <script src="/static/app.js?v={{ asset_v() }}" defer></script>
+  <script src="/static/stage.js?v={{ asset_v() }}" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+  <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2.5 12h4l2.5-7 4 14 2.5-7h6"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.4 6.6a5 5 0 0 0-7.1 0L12 7.9l-1.3-1.3a5 5 0 1 0-7.1 7.1L12 21l8.4-7.3a5 5 0 0 0 0-7.1Z"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h9M19 7h1M4 17h5M15 17h5"/><circle cx="15.5" cy="7" r="2.2"/><circle cx="11.5" cy="17" r="2.2"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M15 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3"/><path d="m10 8-4 4 4 4"/><path d="M6 12h10"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12.5 5 5L20 6.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></symbol>
+</svg>
+
+<div class="ambient" aria-hidden="true"></div>
+
+<div class="shell">
+  <div class="mobile-bar">
+    <button class="icon-btn" type="button" data-nav-toggle aria-controls="rail" aria-expanded="false" aria-label="Open navigation">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+    <span class="brand-name">SOC Triage</span>
+    <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+      <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+    </button>
+  </div>
+
+  <button class="scrim" type="button" data-nav-close aria-label="Close navigation" tabindex="-1"></button>
+
+  <aside class="sidebar" id="rail" aria-label="Workspace navigation">
+    <a class="brand" href="/">
+      <span>
+        <span class="brand-name">SOC Triage</span>
+        <span class="brand-sub">Triage console</span>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="/" {% if active == 'dashboard' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Dashboard
+      </a>
+      <a href="/cases" {% if active == 'cases' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Cases
+        {% if nav_counts and nav_counts.open_cases %}<span class="count" aria-label="{{ nav_counts.open_cases }} open">{{ nav_counts.open_cases }}</span>{% endif %}
+      </a>
+      <a href="/alerts" {% if active == 'alerts' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-pulse"/></svg>Detections
+      </a>
+      <a href="/ingest" {% if active == 'ingest' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-upload"/></svg>Ingest
+      </a>
+      <a href="/reports" {% if active == 'reports' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Daily reports
+      </a>
+
+      <div class="nav-label">Workspace</div>
+      <a href="/health" {% if active == 'health' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>Health
+      </a>
+      {% if user and user.role == 'admin' %}
+      <a href="/settings" {% if active == 'settings' %}aria-current="page"{% endif %}>
+        <svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>Settings
+      </a>
+      {% endif %}
+    </nav>
+
+    <div class="sidebar-foot">
+      <div>
+        <div class="who">{{ user.display_name if user else '' }}</div>
+        <div class="who-meta">{{ user.role if user else '' }} · v{{ APP_VERSION }}</div>
+      </div>
+      <div class="side-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme" title="Switch theme">
+          <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <form method="post" action="/logout">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button class="link-button" type="submit">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-out"/></svg>Sign out
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    {% if flash %}
+    <div class="banner {{ flash[0] }}" role="status">{{ flash[1] }}</div>
+    {% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+</body>
+</html>

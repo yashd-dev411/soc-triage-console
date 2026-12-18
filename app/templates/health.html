@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% set active = 'health' %}
+{% block title %}Health · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>System · instrument check</div>
+    <h1>System health</h1>
+    <div class="sub">Database, rule pack, model endpoint and workspace paths</div>
+  </div>
+  <div class="actions">
+    <form method="post" action="/health/check-model">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <button class="button primary" type="submit">Test model endpoint</button>
+    </form>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="stat">
+    <div class="label">Application</div>
+    <div class="value small">v{{ version }}</div>
+    <div class="hint">{{ config_source }}</div>
+  </div>
+  <div class="stat">
+    <div class="label">Database</div>
+    <div class="value small"><span class="health-dot {{ 'ok' if db_ok else 'bad' }}"></span>{{ 'Connected' if db_ok else 'Error' }}</div>
+    <div class="hint">{{ counts.events }} events · {{ counts.cases }} cases</div>
+  </div>
+  <div class="stat">
+    <div class="label">Model endpoint</div>
+    <div class="value small">
+      {% if probe %}<span class="health-dot {{ 'ok' if probe.get('ok') else 'bad' }}"></span>{{ 'Reachable' if probe.get('ok') else 'Unreachable' }}
+      {% else %}<span class="health-dot {{ 'ok' if model.enabled else 'bad' }}"></span>{{ 'Configured' if model.enabled else 'Not configured' }}{% endif %}
+    </div>
+    <div class="hint">{% if probe %}checked {{ probe.checked_at }}{% else %}run a test to probe{% endif %}</div>
+  </div>
+  <div class="stat">
+    <div class="label">Binding</div>
+    <div class="value small mono">{{ host }}:{{ port }}</div>
+    <div class="hint">{{ 'Local only' if is_local_only else 'Reachable on the network' }}</div>
+  </div>
+</div>
+
+{% if not db_ok %}
+<div class="banner err">{{ db_error }}</div>
+{% endif %}
+{% if probe and not probe.get('ok') %}
+<div class="banner err">Model probe failed: {{ probe.get('error') }}</div>
+{% endif %}
+{% if probe and probe.get('ok') %}
+<div class="banner ok">
+  Model answered in {{ probe.get('latency_ms') }} ms{% if probe.get('models') %} with models {{ probe.get('models')|join(', ') }}{% endif %}.
+</div>
+{% endif %}
+
+<div class="grid-2">
+  <div class="panel">
+    <div class="panel-head"><h2>Model</h2></div>
+    <div class="panel-body">
+      <dl class="kv">
+        <dt>Enabled</dt><dd>{{ 'yes' if model.enabled else 'no' }}</dd>
+        <dt>Endpoint</dt><dd class="mono small">{{ model.base_url or '—' }}</dd>
+        <dt>Model name</dt><dd class="mono small">{{ model.name or '(server default)' }}</dd>
+        <dt>API key</dt><dd>{{ 'set' if model.api_key else 'not set' }}</dd>
+        <dt>Request timeout</dt><dd>{{ model.timeout_seconds }}s</dd>
+        <dt>Run budget</dt><dd>{{ model.max_run_seconds }}s</dd>
+        <dt>Temperature</dt><dd>{{ model.temperature }}</dd>
+      </dl>
+      <div class="divider"></div>
+      <p class="help">When the endpoint is unreachable or the run fails, triage falls back to the deterministic investigator, which still cites events. Nothing about a case is guessed: failures are recorded on the run and visible on the case.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><h2>Workspace</h2></div>
+    <div class="panel-body">
+      <dl class="kv">
+        <dt>Config file</dt><dd class="mono small">{{ config_path }}</dd>
+        <dt>Database</dt><dd class="mono small">{{ database_url }}</dd>
+        <dt>Reports</dt><dd class="mono small">{{ reports_dir }}</dd>
+        <dt>Rules</dt><dd class="mono small">{{ rules_dir }}</dd>
+        <dt>Timezone</dt><dd>{{ timezone_name }}</dd>
+        <dt>Upload limit</dt><dd>{{ max_upload_mb }} MB</dd>
+        <dt>Server time</dt><dd class="small">{{ now|localtime }}</dd>
+        <dt>Started</dt><dd class="small">{% if started_at %}{{ started_at|ago }}{% else %}—{% endif %}</dd>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="panel">
+  <div class="panel-head"><h2>Record counts</h2></div>
+  <div class="panel-body">
+    <div class="form-grid">
+      {% for label, value in counts.items() %}
+      <div class="kpi-line"><span>{{ label|replace('_', ' ') }}</span><span class="v">{{ value }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,6 @@
+ip,verdict,category,note
+198.51.100.23,malicious,ssh-bruteforce,Sample list entry: repeated SSH password guessing seen in this dataset.
+203.0.113.77,malicious,windows-bruteforce,Sample list entry: repeated Windows logon failures followed by a success.
+198.51.100.61,suspicious,impersonation,Sample list entry: source of a helpdesk impersonation attempt.
+198.51.100.9,malicious,payload-hosting,Sample list entry: hosted an encoded PowerShell payload.
+10.20.9.15,benign,internal_scanner,Authorised internal vulnerability scanner for Northwind Dental. Logon failures are expected.

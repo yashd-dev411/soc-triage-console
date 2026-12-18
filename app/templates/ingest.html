@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% set active = 'ingest' %}
+{% block title %}Ingest · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Ingest · parse, dedupe, detect</div>
+    <h1>Ingest logs</h1>
+    <div class="sub">Linux auth, Windows event exports and generic JSON lines. Files are parsed, deduplicated by event UID, then rules run.</div>
+  </div>
+  <div class="actions"><a class="button" href="/alerts">Detection queue</a></div>
+</div>
+
+<div class="split">
+  <div>
+    <div class="panel">
+      <div class="panel-head"><h2>Upload a log file</h2><span class="meta">Max {{ max_upload_mb }} MB · UTF-8 text</span></div>
+      <div class="panel-body">
+        <form class="stack" method="post" action="/ingest" enctype="multipart/form-data">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <div class="form-grid">
+            <div class="field">
+              <label for="u-file">Log file</label>
+              <input id="u-file" type="file" name="file" required accept=".log,.txt,.jsonl,.csv,.evtx.txt">
+            </div>
+            <div class="field">
+              <label for="u-kind">Format</label>
+              <select id="u-kind" name="kind" required>
+                {% for kind in kinds %}
+                <option value="{{ kind }}">{{ kind|replace('_', ' ') }}</option>
+                {% endfor %}
+              </select>
+            </div>
+            <div class="field">
+              <label for="u-client">Client</label>
+              <select id="u-client" name="client_id" required>
+                {% for client in clients %}
+                <option value="{{ client.id }}">{{ client.name }}</option>
+                {% endfor %}
+                <option value="new">New client…</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="u-new-name">New client name</label>
+              <input id="u-new-name" type="text" name="new_client_name" maxlength="120" placeholder="Only when creating one">
+            </div>
+            <div class="field">
+              <label for="u-new-slug">New client slug</label>
+              <input id="u-new-slug" type="text" name="new_client_slug" maxlength="40" placeholder="lowercase-slug">
+            </div>
+          </div>
+          <div class="row">
+            <button class="button primary" type="submit">Upload and run rules</button>
+            <span class="help">{% if auto_triage %}New cases are triaged automatically.{% else %}Auto triage is off; run it from each case.{% endif %}</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Recent ingest runs</h2></div>
+      <div class="panel-body tight">
+        {% if runs %}
+        <ol class="run-list">
+          {% for run, client_name, source_name in runs %}
+          <li class="run">
+            <div class="run-head">
+              <span class="run-file">{{ run.filename }}</span>
+              <span class="badge {{ run_status_class(run.status) }}">{{ run.status }}</span>
+            </div>
+            <div class="run-where">{{ client_name }} · {{ run.kind|replace('_', ' ') }} · {{ run.started_at|ago }}</div>
+            <dl class="run-counts">
+              <div><dt>Seen</dt><dd>{{ run.events_seen }}</dd></div>
+              <div><dt>New</dt><dd>{{ run.events_new }}</dd></div>
+              <div><dt>Parse issues</dt><dd>{{ run.parse_errors }}</dd></div>
+              <div><dt>Detections</dt><dd>{{ run.alerts_created }}</dd></div>
+            </dl>
+          </li>
+          {% endfor %}
+        </ol>
+        {% else %}
+        <div class="empty"><strong>No ingest runs yet</strong>Load the sample bundle or upload a file.</div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <div class="panel">
+      <div class="panel-head"><h2>Sample bundle</h2></div>
+      <div class="panel-body stack">
+        <p class="small">20,000 events for two fictional clients: Northwind Logistics (Linux auth, sudo and web logs) and Riverside Clinic (Windows security logs). Seven planted incidents, including one benign authorised scanner.</p>
+        {% if sample_available %}
+        <form method="post" action="/ingest/sample" data-confirm="Load 20,000 sample events into the workspace? Existing events are kept and deduplicated.">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button class="button primary" type="submit">Load sample events</button>
+        </form>
+        <span class="help">Safe to run once; re-running skips duplicate event UIDs.</span>
+        {% else %}
+        <p class="error-text">Sample files are not present in this installation.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Supported formats</h2></div>
+      <div class="panel-body">
+        <dl class="kv">
+          {% for kind in kinds %}
+          <dt>{{ kind|replace('_', ' ') }}</dt>
+          <dd class="small muted">
+            {% if kind == 'linux_auth' %}auth.log / secure: sshd, sudo and useradd lines
+            {% elif kind == 'windows_security' %}exported Security log as JSON lines
+            {% elif kind == 'jsonl' %}one JSON object per line with ts, host, user, message
+            {% else %}same shape as {{ kind }}{% endif %}
+          </dd>
+          {% endfor %}
+        </dl>
+        <div class="divider"></div>
+        <p class="help">Every event keeps its raw line, so analysts read exactly what the endpoint wrote. Duplicates are dropped by a per-source event UID.</p>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

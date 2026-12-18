@@ -1,0 +1,56 @@
+services:
+  app:
+    build: .
+    image: cehpoint/soc-triage:1.0.0
+    ports:
+      - "${SOC_PORT:-8000}:8000"
+    environment:
+      SOC_MODEL_API_KEY: ${SOC_MODEL_API_KEY:-}
+    volumes:
+      - ./config.docker.yaml:/app/config.yaml:ro
+      - soc-data:/app/data/db
+      - soc-reports:/app/reports
+    restart: unless-stopped
+    depends_on:
+      model:
+        condition: service_started
+
+  # Local OpenAI-compatible model. The first start downloads a 1.5B GGUF (~1 GB)
+  # into the model-data volume. If it cannot be downloaded the console still runs
+  # and every triage uses the deterministic fallback.
+  model:
+    # Pinned build by digest: `server` floats, and a newer build rejected the
+    # null assistant content the loop used to send (HTTP 500 on the 2nd turn).
+    image: ghcr.io/ggml-org/llama.cpp:server-b5350@sha256:8a0a31d0b342f96b2c5453eedadbb0544d6d426bd43c9ea6f62b2bd2489be676
+    # This image's ENTRYPOINT is /app/llama-server itself, so a plain
+    # `command: sh -c "..."` reaches llama-server as arguments and dies with
+    # "error: invalid argument: sh". Replace the entrypoint with the shell.
+    entrypoint: ["/bin/sh", "-c"]
+    environment:
+      # CPU threads for llama-server. The default of 4 suits a small laptop;
+      # on a many-core machine raise it (e.g. SOC_MODEL_THREADS=12) for much
+      # faster triage runs.
+      SOC_MODEL_THREADS: ${SOC_MODEL_THREADS:-4}
+    command:
+      - |
+        set -eu
+        if [ ! -s /models/model.gguf ]; then
+          echo "first start: downloading /models/model.gguf (~1.1 GB)"
+          curl --fail --location --retry 5 --retry-delay 5 \
+            --output /models/model.gguf.part \
+            "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+          mv /models/model.gguf.part /models/model.gguf
+        fi
+        exec /app/llama-server \
+          --model /models/model.gguf \
+          --alias qwen2.5-1.5b-instruct \
+          --host 0.0.0.0 --port 8080 \
+          --ctx-size 4096 --threads "${SOC_MODEL_THREADS:-4}" --jinja
+    volumes:
+      - model-data:/models
+    restart: unless-stopped
+
+volumes:
+  soc-data:
+  soc-reports:
+  model-data:

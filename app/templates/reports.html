@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% set active = 'reports' %}
+{% block title %}Daily reports · {{ app_name }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <div class="eyebrow"><span class="live-dot" aria-hidden="true"></span>Reports · client handover</div>
+    <h1>Daily client reports</h1>
+    <div class="sub">One self-contained HTML page per client per day · times in {{ timezone_name }}</div>
+  </div>
+  <div class="actions"><a class="button" href="/cases">Case queue</a></div>
+</div>
+
+<div class="grid-2">
+  <div class="panel">
+    <div class="panel-head"><h2>Generate</h2></div>
+    <div class="panel-body">
+      <form class="stack" method="post" action="/reports/generate">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <div class="form-grid">
+          <div class="field">
+            <label for="r-day">Report day</label>
+            <input id="r-day" type="date" name="day" value="{{ day_iso }}" max="{{ today_iso }}" required>
+          </div>
+          <div class="field">
+            <label for="r-client">Client</label>
+            <select id="r-client" name="client_id">
+              <option value="all">All clients</option>
+              {% for client in client_rows %}
+              <option value="{{ client.id }}">{{ client.name }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+        <div class="row">
+          <button class="button primary" type="submit">Generate report</button>
+          <span class="help">Re-generating the same day overwrites that day's file.</span>
+        </div>
+      </form>
+      <div class="divider"></div>
+      <p class="help">A report counts events and detections whose first sighting falls inside the selected local day, lists every case touched that day with its verdict and confidence, and records agent runs and analyst notes. The file is plain HTML with print styles: open it in a browser and print to PDF for the client.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head"><h2>What goes in</h2></div>
+    <div class="panel-body">
+      <div class="kpi-line"><span>Events ingested that day</span><span class="v">count</span></div>
+      <div class="kpi-line"><span>Detections by severity</span><span class="v">critical → low</span></div>
+      <div class="kpi-line"><span>Cases opened or closed</span><span class="v">ref, verdict, confidence</span></div>
+      <div class="kpi-line"><span>Triage coverage</span><span class="v">triaged ÷ detections</span></div>
+      <div class="kpi-line"><span>Agent runs</span><span class="v">mode, tools, duration</span></div>
+      <div class="kpi-line"><span>Analyst notes</span><span class="v">who and when</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="panel">
+  <div class="panel-head">
+    <h2>Generated reports</h2>
+    <span class="meta">{{ rows|length }} shown</span>
+  </div>
+  <div class="panel-body tight">
+    {% if rows %}
+    <div class="table-wrap ledger">
+      <table>
+        <caption class="visually-hidden">Generated daily reports</caption>
+        <thead><tr><th scope="col">Day</th><th scope="col">Client</th><th scope="col">Generated</th><th scope="col">By</th><th scope="col"></th></tr></thead>
+        <tbody>
+          {% for report, client in rows %}
+          <tr>
+            <td class="nowrap" data-label="Day"><a href="/reports/{{ report.id }}">{{ report.day.isoformat() }}</a></td>
+            <td data-label="Client">{{ client.name }}</td>
+            <td class="small muted nowrap" data-label="Generated">{{ report.created_at|localtime }}</td>
+            <td class="small" data-label="By">{{ report.generated_by }}</td>
+            <td class="right nowrap" data-label="Report">
+              <a class="button small" href="/reports/{{ report.id }}">Open</a>
+              <a class="button small" href="/reports/{{ report.id }}/file">Download</a>
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <div class="empty"><strong>No reports yet</strong>Pick a day and generate the first one.</div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

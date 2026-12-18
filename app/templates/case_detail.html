@@ -1,0 +1,294 @@
+{% extends "base.html" %}
+{% set active = 'cases' %}
+{% block title %}{{ case.ref }} · {{ case.title }}{% endblock %}
+{% block content %}
+<div class="topbar">
+  <div>
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="/cases">Cases</a>
+      <span aria-hidden="true">/</span>
+      <span class="mono">{{ case.ref }}</span>
+    </nav>
+    <h1 class="case-title">{{ case.title }}</h1>
+    <div class="case-head">
+      <span class="badge sev-{{ case.severity }}">{{ case.severity }}</span>
+      <span class="badge {{ 'open' if case.status == 'open' else 'closed' }}">{{ case.status }}</span>
+      <span class="badge state-{{ case.triage_state }}">{{ case.triage_state|state_label }}</span>
+      <span class="badge verdict-{{ case.verdict or 'none' }}">{{ case.verdict|verdict_label }}</span>
+      <span class="muted small">{{ client.name }} · opened {{ case.created_at|ago }}</span>
+    </div>
+  </div>
+  <div class="actions">
+    {% if case.status == 'open' %}
+    <form class="inline" method="post" action="/cases/{{ case.id }}/triage" data-busy="off">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <input type="hidden" name="mode" value="auto">
+      <button class="button primary" type="submit">Run triage</button>
+    </form>
+    <form class="inline" method="post" action="/cases/{{ case.id }}/triage" data-busy="off">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <input type="hidden" name="mode" value="fallback">
+      <button class="button" type="submit">Fallback triage</button>
+    </form>
+    {% endif %}
+    {% if alert %}<a class="button" href="/alerts/{{ alert.id }}">View detection</a>{% endif %}
+  </div>
+</div>
+
+{% if case.status == 'closed' %}
+<div class="banner">Closed {{ case.closed_at|localtime }}{% if case.close_reason %} · {{ case.close_reason|reason_label }}{% endif %}{% if case.close_note %}: {{ case.close_note }}{% endif %}
+  <form class="inline" method="post" action="/cases/{{ case.id }}/reopen">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button class="button small" type="submit">Reopen case</button>
+  </form>
+</div>
+{% endif %}
+
+<div class="split">
+  <div>
+    <div class="panel">
+      <div class="panel-head">
+        <h2>Agent assessment</h2>
+        <span class="meta">
+          {% if latest_run %}
+          {{ latest_run.mode }} run · {{ latest_run.started_at|ago }} · {{ latest_run.duration_ms|human_duration }}
+          {% else %}No run yet{% endif %}
+        </span>
+      </div>
+      <div class="panel-body">
+        {% if case.triage_state in ['pending', 'running'] %}
+        <div class="banner" data-busy="on">Triage is {{ case.triage_state }}. Refresh this page in a few seconds to see the result.</div>
+        {% endif %}
+        {% if case.triage_state == 'error' %}
+        <div class="banner err">The last triage run failed. Fallback triage is available from the buttons above.</div>
+        {% endif %}
+        <div class="verdict-box">
+          <div class="assess">
+            <div class="assess-main">
+              <span class="badge verdict-{{ case.suggested_verdict or 'none' }}">{{ case.suggested_verdict|verdict_label }}</span>
+              {% if case.summary %}
+              <p class="summary-text">{{ case.summary }}</p>
+              {% else %}
+              <p class="muted">No assessment recorded yet.</p>
+              {% endif %}
+              {% if case.verdict_source %}
+              <p class="help">Source: {{ case.verdict_source }}</p>
+              {% endif %}
+            </div>
+            {% if case.suggested_confidence is not none %}
+            <div class="assess-score{{ ' low' if case.suggested_confidence < confidence_review_below else '' }}">
+              <span class="v">{{ case.suggested_confidence|pct }}</span>
+              <span class="k">confidence</span>
+              {% if case.suggested_confidence < confidence_review_below %}
+              <span class="flag">Below the {{ confidence_review_below|pct }} review threshold</span>
+              {% endif %}
+            </div>
+            {% endif %}
+          </div>
+
+          {% if latest_run and latest_run.conclusion and latest_run.conclusion.get('recommended_actions') %}
+          <p class="section-title">Suggested next steps</p>
+          <ul class="next-steps">
+            {% for step in latest_run.conclusion.get('recommended_actions') %}
+            <li>{{ step }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+          {% if latest_run %}
+          <div class="note">
+            <a href="/runs/{{ latest_run.id }}">Open full trace</a>
+            · {{ latest_run.tool_calls }} tool call{{ '' if latest_run.tool_calls == 1 else 's' }}
+            · {{ latest_run.total_tokens or 0 }} tokens
+            {% if latest_run.error %}<div class="error-text">{{ latest_run.error }}</div>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+
+        <div class="divider"></div>
+        <div class="section-head">
+          <h2>Evidence</h2>
+          <span class="meta">{{ evidence|length }} event{{ '' if evidence|length == 1 else 's' }} · cited events highlighted</span>
+        </div>
+        <div class="stack">
+          {% for event in evidence %}
+          <div class="event {{ 'cited' if event.id in cited_ids else '' }}">
+            <div class="event-head">
+              <div>
+                <a href="/events/{{ event.id }}" class="mono">#{{ event.id }}</a>
+                <span class="muted small">{{ event.host or '—' }} · {{ event.user_name or '—' }} · {{ event.source_ip or '—' }}</span>
+              </div>
+              <span class="time">{{ event.ts|localtime }} ({{ timezone_name }})</span>
+            </div>
+            <pre>{{ event.raw }}</pre>
+            {% if event.id in cited_ids %}<span class="cited-mark">cited by the agent</span>{% endif %}
+          </div>
+          {% else %}
+          <div class="empty"><strong>No evidence events</strong>The rule matched aggregate counts only.</div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Analyst notes</h2></div>
+      <div class="panel-body">
+        {% for comment in comments %}
+        <div class="event">
+          <div class="event-head">
+            <strong class="small">{{ comment.author }}</strong>
+            <span class="time">{{ comment.created_at|localtime }}</span>
+          </div>
+          <p class="summary-text small">{{ comment.body }}</p>
+        </div>
+        {% else %}
+        <p class="muted small">No notes yet.</p>
+        {% endfor %}
+        {% if case.status == 'open' %}
+        <form class="stack" method="post" action="/cases/{{ case.id }}/comment">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <label class="label-sm" for="comment-body">Add a note</label>
+          <textarea id="comment-body" name="body" maxlength="4000" required placeholder="What you checked, what you found, what you did"></textarea>
+          <div><button class="button" type="submit">Save note</button></div>
+        </form>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Agent runs</h2></div>
+      <div class="panel-body tight">
+        {% if runs %}
+        <ul class="run-list">
+          {% for run, step_count in runs %}
+          <li>
+            <div class="run-line">
+              <span class="run-when">{{ run.started_at|localtime }}</span>
+              <span class="badge {{ run_status_class(run.status) }}">{{ run.status }}</span>
+              <span class="run-model" title="{{ run.model or '—' }}">{{ run.model or '—' }}</span>
+            </div>
+            <div class="run-meta">
+              <span>{{ run.mode }}</span>
+              <span>{{ run.tool_calls }} tool call{{ '' if run.tool_calls == 1 else 's' }}</span>
+              <span>{{ step_count }} step{{ '' if step_count == 1 else 's' }}</span>
+              <span>{{ run.duration_ms|human_duration }}</span>
+            </div>
+            <a class="run-trace" href="/runs/{{ run.id }}">Trace</a>
+          </li>
+          {% endfor %}
+        </ul>
+        {% else %}
+        <div class="empty"><strong>No runs</strong>Run triage to see the agent's steps.</div>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Activity</h2></div>
+      <div class="panel-body tight">
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              {% for entry in audit %}
+              <tr>
+                <td class="small">
+                  <strong>{{ audit_labels.get(entry.action, entry.action) }}</strong>
+                  {% if entry.from_value or entry.to_value %}
+                  <span class="muted">{{ entry.from_value or '—' }} → {{ entry.to_value or '—' }}</span>
+                  {% endif %}
+                  {% if entry.note %}<div class="muted small">{{ entry.note }}</div>{% endif %}
+                </td>
+                <td class="small nowrap right muted">{{ entry.actor }} · {{ entry.created_at|localtime }}</td>
+              </tr>
+              {% else %}
+              <tr><td class="muted small">No activity yet.</td></tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="case-rail">
+    <div class="panel">
+      <div class="panel-head"><h2>Decision</h2></div>
+      <div class="panel-body stack">
+        {% if case.status == 'open' %}
+        <form method="post" action="/cases/{{ case.id }}/accept">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <button class="button primary" type="submit" {% if not case.suggested_verdict %}disabled{% endif %}>Accept suggested verdict</button>
+          <div class="help">Records the agent verdict with an audit entry.</div>
+        </form>
+        <form class="stack" method="post" action="/cases/{{ case.id }}/override">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <label class="label-sm" for="override-verdict">Override verdict</label>
+          <select id="override-verdict" name="verdict" required>
+            {% for verdict in verdicts %}
+            <option value="{{ verdict }}" {% if case.suggested_verdict == verdict %}selected{% endif %}>{{ verdict|verdict_label }}</option>
+            {% endfor %}
+          </select>
+          <textarea name="note" maxlength="4000" required placeholder="Why the verdict changes"></textarea>
+          <div><button class="button" type="submit">Record override</button></div>
+        </form>
+        <div class="divider"></div>
+        <form class="stack" method="post" action="/cases/{{ case.id }}/close">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <label class="label-sm" for="close-verdict">Close case</label>
+          <select id="close-verdict" name="verdict" required>
+            {% for verdict in verdicts %}
+            <option value="{{ verdict }}" {% if case.verdict == verdict %}selected{% endif %}>{{ verdict|verdict_label }}</option>
+            {% endfor %}
+          </select>
+          <select name="reason" required aria-label="Reason">
+            {% for reason in close_reasons %}
+            <option value="{{ reason }}">{{ reason|reason_label }}</option>
+            {% endfor %}
+          </select>
+          <textarea name="note" maxlength="4000" placeholder="Closing note (optional)"></textarea>
+          <div><button class="button" type="submit">Close case</button></div>
+        </form>
+        {% else %}
+        <p class="muted small">This case is closed. Reopen it to change the verdict.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Assignment</h2></div>
+      <div class="panel-body">
+        {% if case.status == 'open' %}
+        <form class="stack" method="post" action="/cases/{{ case.id }}/assign">
+          <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+          <select name="assignee" aria-label="Assignee">
+            <option value="" {% if not case.assignee_id %}selected{% endif %}>Unassigned</option>
+            {% for user_row in users %}
+            <option value="{{ user_row.id }}" {% if case.assignee_id == user_row.id %}selected{% endif %}>{{ user_row.display_name or user_row.username }}</option>
+            {% endfor %}
+          </select>
+          <div><button class="button small" type="submit">Assign</button></div>
+        </form>
+        {% else %}
+        <p class="muted small">Assigned before closure; reopen to reassign.</p>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-head"><h2>Details</h2></div>
+      <div class="panel-body">
+        <dl class="kv">
+          <dt>Client</dt><dd>{{ client.name }}</dd>
+          <dt>Case ref</dt><dd class="mono">{{ case.ref }}</dd>
+          <dt>Severity</dt><dd><span class="badge sev-{{ case.severity }}">{{ case.severity }}</span></dd>
+          <dt>Rule</dt><dd class="mono small">{{ alert.rule_id if alert else '—' }}</dd>
+          <dt>First seen</dt><dd class="small">{{ alert.first_seen|localtime if alert else '—' }}</dd>
+          <dt>Last seen</dt><dd class="small">{{ alert.last_seen|localtime if alert else '—' }}</dd>
+          <dt>Created</dt><dd class="small">{{ case.created_at|localtime }}</dd>
+          <dt>Updated</dt><dd class="small">{{ case.updated_at|localtime }}</dd>
+          <dt>Verdict source</dt><dd class="small">{{ case.verdict_source or '—' }}</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

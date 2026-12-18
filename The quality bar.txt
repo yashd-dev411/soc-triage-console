@@ -1,0 +1,82 @@
+The quality bar
+What we expect: a complete, working product that we can install on a clean computer using only your README, and use straight away for real work. Not a part of a system, a demo or a set of screens. You may use AI tools; you are responsible for every line of code, every screen and every sentence, so check and understand all of it. We review how it installs and works on our machine, the quality of the code and the quality of the writing. Work that is unfinished, does not install, or looks generated but unchecked does not pass.
+
+Advanced
+The brief: Installable agentic SOC triage console for a small office
+Build an installable SOC triage product: it ingests alerts from Windows and Linux logs, an agent backed by an open-weights LLM investigates each alert with read-only tools, and analysts work the results in a web console with cases, verdicts and reports.
+
+The problem
+Cehpoint runs SOC monitoring for small offices that have no security staff, and analysts spend most of their shift writing the same first-pass notes: who logged in, from where, what ran next, is it known-bad. A product that does that first pass, shows its evidence and hands a clean case to a human would let one analyst cover more clients. It must install on a client's own machine and run with a local open-weights model so no log leaves the client. The analyst stays in charge: the agent proposes, the human decides. AI-assisted development is allowed and expected, but you take responsibility for the result: review and understand every line, because work that looks generated but unchecked, unfinished or not installable fails.
+
+In scope
+Alert ingestion from Linux auth/syslog files and Windows Security event exports (EVTX converted to JSON or XML), plus a simple Sigma-style rule set that raises alerts
+A triage agent that calls read-only tools (log search around the alert, IP reputation from a local list, process-tree lookup, past-case lookup) through an open-weights LLM served locally, with a tool-call limit and timeout
+Web console: alert queue, case view with the agent's timeline, evidence links back to raw log lines, confidence, suggested verdict, analyst accept or override
+Case workflow: assign, comment, close with reason; daily PDF or HTML report per client
+Agent trace view for every run (prompts, tool calls, results, token count, duration) and a health page for the model and ingestion
+Login for analysts, local-only binding by default, all settings in one config file
+Out of scope
+Automated response actions such as blocking IPs or killing processes
+Real client logs
+A full SIEM; keep storage to SQLite or Postgres
+Plan for the 5 days
+Day 1: Architecture and thin end-to-end slice
+Design the data model (sources, events, alerts, cases, agent runs) and repository layout
+Write a generator for 20k synthetic Linux and Windows events with planted incidents (brute force then success, new admin user, suspicious PowerShell)
+Ingest, raise one alert type and show it in a bare web list
+Day 2: Triage agent
+Implement the read-only tools and the agent loop against a local open-weights model
+Store each run with its full trace and link conclusions to evidence lines
+Add tool-call limits, timeouts and a no-model fallback that still creates the case
+Day 3: Console and cases
+Build the alert queue, case page, timeline and evidence viewer
+Add analyst verdicts, overrides, comments and closing reasons
+Generate the daily client report
+Day 4: Packaging, security and tests
+Docker compose (app, database, model runtime) with a one-command setup script and sample data loader
+Analyst login, input validation, local-only binding, secrets from environment
+Tests for parsers, rules and agent tool calls; a measured triage accuracy table on the planted incidents
+Day 5: Polish, documentation and release
+Tune the triage prompt and tools using the accuracy table, and fix every rough edge in the console
+Write the README (install, configure, use, troubleshoot, uninstall) and the CHANGELOG
+Build the versioned release artifact and run a clean-machine install test from the README alone
+Record a 5-8 minute demo video showing install and real use
+Zip the release with the source and README, upload it with the video to Google Drive, share the link
+What you hand in
+Docker compose stack with installer script and sample dataset with planted incidents
+Triage accuracy table on the planted incidents, with false positives and misses explained
+Versioned release zip (or installer) with the source, a README and a CHANGELOG
+A 5-8 minute demo video showing install and real use
+How we check it works
+A reviewer installs it on a clean machine using only the README in under 15 minutes.
+It runs end to end on the included sample data and on new data the reviewer provides.
+Every planted incident in the sample data becomes a case whose agent notes cite the exact log lines used.
+Every agent run has a viewable trace with tool calls, results and duration, and a failed model call still produces a case marked untriaged.
+An analyst can override a verdict and the case history records who changed what and when.
+The code, UI text and documentation are clear and consistent; nothing is placeholder or unfinished.
+How it is scored
+Installs and works end to end
+Clean install from the README alone, sample data loads, every main flow works without manual fixes
+25%
+Usefulness and completeness for the real user
+Whether a Cehpoint SOC analyst could use it tomorrow: alerts become evidenced cases and the agent's reasoning is visible and checkable
+20%
+Code quality and structure
+Clear layout, sensible data model, validation, no secrets in code, no dead or unexplained generated code
+20%
+UX and quality of writing
+Neat, consistent screens and labels, helpful empty and error states, plain precise wording
+15%
+Reliability, tests and observability
+Automated tests that pass, clear logs, health or status view, errors handled visibly
+10%
+Documentation and demo
+README, CHANGELOG and a demo video that shows install and real use honestly
+10%
+Suggested tools
+Python (FastAPI) or NodeA local open-weights model runtimeReact or server-rendered HTMLSQLite or PostgresDocker compose
+
+You may use similar tools you know better.
+
+Data
+A synthetic event generator the candidate writes (Linux auth and syslog lines, Windows Security events as JSON) with planted incidents; optional public sample EVTX files from open security research repositories.

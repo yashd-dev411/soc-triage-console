@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set up · {{ app_name }}</title>
+  <link rel="stylesheet" href="/static/app.css?v={{ asset_v() }}">
+  <script src="/static/theme.js"></script>
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="brand">
+      <div>
+        <div class="brand-name">SOC Triage</div>
+        <div class="brand-sub">First run</div>
+      </div>
+    </div>
+    <h1>Create the administrator</h1>
+    <p class="sub">This account signs in for the first time and can add analysts in Settings.</p>
+    {% if flash %}<div class="banner {{ flash[0] }}" role="status">{{ flash[1] }}</div>{% endif %}
+    {% if error %}<div class="banner err" role="alert">{{ error }}</div>{% endif %}
+    <form method="post" action="/setup">
+      <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+      <div class="field">
+        <label for="s-user">Username</label>
+        <input id="s-user" type="text" name="username" value="{{ form.username if form else '' }}" autocomplete="username" required autofocus>
+      </div>
+      <div class="field">
+        <label for="s-name">Display name</label>
+        <input id="s-name" type="text" name="display_name" value="{{ form.display_name if form else '' }}" maxlength="120" placeholder="Optional">
+      </div>
+      <div class="field">
+        <label for="s-pass">Password</label>
+        <input id="s-pass" type="password" name="password" autocomplete="new-password" minlength="{{ min_password }}" required>
+        <span class="help">At least {{ min_password }} characters. Stored as a scrypt hash.</span>
+      </div>
+      <div class="field">
+        <label for="s-confirm">Confirm password</label>
+        <input id="s-confirm" type="password" name="confirm" autocomplete="new-password" required>
+      </div>
+      <button class="button primary" type="submit">Create account</button>
+    </form>
+    <div class="auth-foot">Setup closes once the first account exists.</div>
+  </div>
+</div>
+</body>
+</html>

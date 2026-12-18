@@ -1,0 +1,277 @@
+/* Client report — same visual world as the console's dark shell on screen,
+   and a plain light document when printed or exported to PDF. Every colour is
+   a token; @media print swaps the token set, nothing else. Served as a file so
+   the CSP needs no inline styles. */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #06080b;
+  --panel: #0e151c;
+  --ink: #edf1f5;
+  --muted: #8b9aa7;
+  --line: rgba(237, 241, 245, 0.14);
+  --line-strong: rgba(237, 241, 245, 0.3);
+  --accent: #62e7ff;
+  --accent-soft: rgba(98, 231, 255, 0.13);
+
+  --sev-critical: #ff7a6b;
+  --sev-high: #ffab5e;
+  --sev-medium: #e8cd76;
+  --sev-low: #8fd8c7;
+  --sev-critical-bg: rgba(255, 122, 107, 0.12);
+  --sev-high-bg: rgba(255, 171, 94, 0.12);
+  --sev-medium-bg: rgba(232, 205, 118, 0.11);
+  --sev-low-bg: rgba(143, 216, 199, 0.11);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 40px 32px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Segoe UI Variable Text", "Segoe UI", -apple-system, Roboto,
+    Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums;
+}
+
+.sheet {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 16px;
+  margin-bottom: 22px;
+  border-bottom: 2px solid var(--line-strong);
+}
+
+.brand {
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+h1 {
+  margin: 6px 0 2px;
+  font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system,
+    sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.stamp {
+  text-align: right;
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  line-height: 1.7;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 26px;
+}
+
+.kpi {
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+}
+
+.kpi .l {
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.kpi .v {
+  font-family: "Segoe UI Variable Display", "Segoe UI", sans-serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 26px 0 8px;
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+th {
+  padding: 7px 8px;
+  text-align: left;
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+td.num,
+th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 10.5px;
+  font-weight: 500;
+}
+
+.sev-critical {
+  color: var(--sev-critical);
+  background: var(--sev-critical-bg);
+}
+
+.sev-high {
+  color: var(--sev-high);
+  background: var(--sev-high-bg);
+}
+
+.sev-medium {
+  color: var(--sev-medium);
+  background: var(--sev-medium-bg);
+}
+
+.sev-low {
+  color: var(--sev-low);
+  background: var(--sev-low-bg);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.mono {
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 11px;
+}
+
+.empty {
+  padding: 10px 0;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.summary {
+  margin-top: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 8px;
+  background: var(--accent-soft);
+}
+
+.summary p {
+  margin: 0 0 6px;
+}
+
+.summary p:last-child {
+  margin-bottom: 0;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-family: "Cascadia Code", ui-monospace, Consolas, monospace;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+@page {
+  size: A4;
+  margin: 16mm;
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+
+    --bg: #fff;
+    --panel: #fff;
+    --ink: #0b1218;
+    --muted: #566574;
+    --line: #dfe6e9;
+    --line-strong: #0b1218;
+    --accent: #006e84;
+    --accent-soft: #eef7f9;
+
+    --sev-critical: #b42318;
+    --sev-high: #a4440a;
+    --sev-medium: #7a5a00;
+    --sev-low: #475467;
+    --sev-critical-bg: #fef3f2;
+    --sev-high-bg: #fff4ed;
+    --sev-medium-bg: #fffaeb;
+    --sev-low-bg: #f2f4f7;
+  }
+
+  body {
+    padding: 0;
+    font-size: 12px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .sheet {
+    max-width: none;
+  }
+
+  h2 {
+    margin-top: 18px;
+  }
+}

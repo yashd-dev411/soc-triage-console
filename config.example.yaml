@@ -1,0 +1,46 @@
+app:
+  name: CehPoint SOC Triage
+  # Bind to loopback unless you put this behind a TLS reverse proxy.
+  host: 127.0.0.1
+  port: 8000
+  timezone: Asia/Kolkata
+  session_hours: 12
+  secure_cookies: false
+  log_level: INFO
+
+database:
+  # SQLite needs no service. For a larger deployment use:
+  # postgresql+psycopg://user:password@host:5432/soc
+  url: sqlite:///data/soc.db
+
+ingest:
+  upload_max_mb: 32
+  # 0 means current year; auth.log lines carry no year.
+  assume_year: 0
+  auto_triage: true
+
+rules:
+  dir: data/rules
+
+model:
+  # Any OpenAI-compatible server. docker compose starts llama.cpp here.
+  base_url: http://127.0.0.1:8080/v1
+  name: qwen2.5-1.5b-instruct
+  api_key: ${SOC_MODEL_API_KEY}
+  timeout_seconds: 90
+  health_timeout_seconds: 4
+  max_run_seconds: 240
+  max_tool_calls: 6
+  max_completion_tokens: 900
+  temperature: 0.1
+
+triage:
+  confidence_review_below: 0.6
+
+reports:
+  dir: reports/generated
+
+logging:
+  file: logs/soc.log
+  max_bytes: 5000000
+  backups: 3

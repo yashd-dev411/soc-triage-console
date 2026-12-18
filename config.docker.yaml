@@ -1,0 +1,42 @@
+# Container configuration: bind on all interfaces, talk to the model service by name.
+app:
+  name: CehPoint SOC Triage
+  host: 0.0.0.0
+  port: 8000
+  timezone: Asia/Kolkata
+  session_hours: 12
+  secure_cookies: false
+  log_level: INFO
+
+database:
+  url: sqlite:///data/db/soc.db
+
+ingest:
+  upload_max_mb: 32
+  assume_year: 0
+  auto_triage: true
+
+rules:
+  dir: data/rules
+
+model:
+  base_url: http://model:8080/v1
+  name: qwen2.5-1.5b-instruct
+  api_key: ${SOC_MODEL_API_KEY}
+  timeout_seconds: 120
+  health_timeout_seconds: 4
+  max_run_seconds: 240
+  max_tool_calls: 6
+  max_completion_tokens: 900
+  temperature: 0.1
+
+triage:
+  confidence_review_below: 0.6
+
+reports:
+  dir: reports/generated
+
+logging:
+  file: logs/soc.log
+  max_bytes: 5000000
+  backups: 3

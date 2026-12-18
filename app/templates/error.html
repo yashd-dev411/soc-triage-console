@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ status_code }} · {{ app_name }}</title>
+  <link rel="stylesheet" href="/static/app.css?v={{ asset_v() }}">
+  <script src="/static/theme.js"></script>
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="brand">
+      <div>
+        <div class="brand-name">SOC Triage</div>
+        <div class="brand-sub">Error {{ status_code }}</div>
+      </div>
+    </div>
+    <h1>{{ title }}</h1>
+    <p class="sub">{{ detail }}</p>
+    <div class="row">
+      <a class="button primary" href="/">Back to dashboard</a>
+      <a class="button" href="/health">Health</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>

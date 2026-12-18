@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-13T13:17:44+00:00",
+  "total_events": 20000,
+  "incidents": [
+    {
+      "id": "INC-001",
+      "client": "northwind",
+      "title": "SSH brute force followed by a successful login",
+      "expected_rule": "lnx-ssh-bruteforce-success",
+      "expected_verdict": "true_positive",
+      "expected_severity": "high",
+      "event_count": 14,
+      "first_seen": "2026-12-13T16:47:44+05:30",
+      "last_seen": "2026-12-13T16:57:44+05:30",
+      "planted_uids": [
+        "217ecc289da6d677a44e7a9876681e253f49a3cc29e2b6e678790d4143775732",
+        "2c6ed2cf5a498d38d0be10bfb82e9bcdda85594d64d9244cb5475c7251a37682",
+        "e86c7fe0f881a6507d5514de62a34bf4cd27daddcb0716357964484062485a09",
+        "a2d8972fbf1cb354120306efb8898df4ce7a1c9c3edff80086bef3918102dfc6",
+        "43d79ef5140793c0a6a5e2ae1bbf52af4afacca1a4288ce247f701f81d20e287",
+        "0033d9e49c5c8e8baf01744d6a466db2a4ed4de834650f658c85a3a442a409d3",
+        "5e72180ff2bd26f51beafeb00b933a26597f9e7355195a8d95148cfc7a59da46",
+        "d545721f73ee0b08f57243fda78ffcc34ee436e0f9f9b32eaa84c263fe1f108f",
+        "c9214217b83588a92b9962e2d03704f047575f4e317203b6a0b50ebfd2795cde",
+        "30176776f3969a17f5131d6ab4201749af1e4c9df27d64ce01a03664c4fade80",
+        "d7725988c202bd2db33e8b1dfc7fe30b740e6fbfc292435ce0bcc60bef068991",
+        "d4c94d346deeb4f2769b164d401c22147186b57fd17bef0850204ba98e93b300",
+        "deff5699059b55d05e9fc24ba6090570b64feff181ec8c1786030a501925c290",
+        "e95ee5a7916fa241da84181c481b395d92a9131a8dcfa64349e174be230fbc29"
+      ],
+      "notes": "Twelve failed passwords for invalid users from 198.51.100.23, then a successful login as deploy and a root shell.",
+      "benign": false
+    },
+    {
+      "id": "INC-002",
+      "client": "northwind",
+      "title": "Windows brute force followed by a successful logon",
+      "expected_rule": "win-bruteforce-success",
+      "expected_verdict": "true_positive",
+      "expected_severity": "high",
+      "event_count": 10,
+      "first_seen": "2026-12-13T14:47:44+05:30",
+      "last_seen": "2026-12-13T14:54:44+05:30",
+      "planted_uids": [
+        "1de0ab11e45efb1edffd189d9dfe47954a706de2c882d433f43f3aad610052cd",
+        "e6834fdf24baa094dce2f6dc2e09a23024464103af931129e6a1ea64c95319cf",
+        "28b332ed343779a96997e5e96d23a4adc919b3eb5227d73df1b528f39e513aee",
+        "4e1ef515f53f46471009367bc6bb69982b9caa8a6ecb841d574f8a033bd37642",
+        "74c23fb427d02ab54f52fa4bdd1d0da8a1b4ac06348dac865786f794007f5c0b",
+        "8fd148d199d5b49bfc0c78cf9e8fa7568c8fb66864b6249689840b5218830050",
+        "47fba15a526f0f5cd6c536539be8649351352dc44dc7e7042692e0037ae97ff6",
+        "63a2efc5584e5e8febbfebbca080d5be6c3b2360e5a7cf8d116277bc20ab43f1",
+        "ec099920a2a40b031869b9aa6f5a3b7f9bfde6841786cf1e413e0d140a678370",
+        "605b678057f27dd51753f04ad734c43d29fb9a334b8c791b9ff575a35fde0bc9"
+      ],
+      "notes": "Nine failed logons from 203.0.113.77, then a successful network logon as a.singh.",
+      "benign": false
+    },
+    {
+      "id": "INC-003",
+      "client": "northwind",
+      "title": "New account added to local Administrators",
+      "expected_rule": "win-admin-group-add",
+      "expected_verdict": "true_positive",
+      "expected_severity": "high",
+      "event_count": 2,
+      "first_seen": "2026-12-13T12:47:44+05:30",
+      "last_seen": "2026-12-13T12:49:44+05:30",
+      "planted_uids": [
+        "d2f731f2fce640986d504b3c9f15696ee44a25551264926c2d4eeaa4317139b2",
+        "94f2df73f3e7f999d54d6a777b01170dfcb799383a2accbfd62705b37b695aca"
+      ],
+      "notes": "helpdesk created svc_update and immediately added it to Administrators.",
+      "benign": false
+    },
+    {
+      "id": "INC-004",
+      "client": "northwind",
+      "title": "Word spawned hidden encoded PowerShell that downloads a script",
+      "expected_rule": "win-suspicious-powershell",
+      "expected_verdict": "true_positive",
+      "expected_severity": "high",
+      "event_count": 2,
+      "first_seen": "2026-12-12T15:47:44+05:30",
+      "last_seen": "2026-12-12T15:48:34+05:30",
+      "planted_uids": [
+        "3983a9f644914c74099f04d53950f636dd0223d354d966316e83ae0f85c1c713",
+        "3036824de30888c4a8a399a94d8bb16bbce260636eba09f6d696f4be76644b37"
+      ],
+      "notes": "WINWORD.EXE spawned a hidden encoded PowerShell command, which in turn launched a download cradle.",
+      "benign": false
+    },
+    {
+      "id": "INC-005",
+      "client": "riverside",
+      "title": "New Linux account created with sudo rights",
+      "expected_rule": "lnx-new-sudo-user",
+      "expected_verdict": "true_positive",
+      "expected_severity": "high",
+      "event_count": 3,
+      "first_seen": "2026-12-12T12:47:44+05:30",
+      "last_seen": "2026-12-12T12:50:44+05:30",
+      "planted_uids": [
+        "f60a43886714e96a3b419056addf8f7f46353d1c45e5f95f999bad80d905f1af",
+        "84b3fee8bc7ca9182ddb701149562464af19a75e1bb0347c9dd8b756f4c13272",
+        "7b595e13614eab1fe317dd77440a0800b46802b0e20ae27663505f28d7dc601c"
+      ],
+      "notes": "backupops was created and added to sudo, then opened a root shell.",
+      "benign": false
+    },
+    {
+      "id": "INC-006",
+      "client": "riverside",
+      "title": "Windows Security log cleared",
+      "expected_rule": "win-audit-log-cleared",
+      "expected_verdict": "true_positive",
+      "expected_severity": "critical",
+      "event_count": 2,
+      "first_seen": "2026-12-11T16:47:44+05:30",
+      "last_seen": "2026-12-11T16:51:44+05:30",
+      "planted_uids": [
+        "fdbe2ad1bf302812143bcf9c68bd2610c96862af0e412bf7745ba375ec5b1315",
+        "8e2883af0f3b7e4efdc39bf24df1edb0ed2024b59669652ba2c51e520db4b591"
+      ],
+      "notes": "it.admin cleared the Security log; the record itself is the only remaining evidence.",
+      "benign": false
+    },
+    {
+      "id": "INC-007",
+      "client": "northwind",
+      "title": "Internal vulnerability scanner produced repeated logon failures",
+      "expected_rule": "win-failed-logon-threshold",
+      "expected_verdict": "false_positive",
+      "expected_severity": "medium",
+      "event_count": 12,
+      "first_seen": "2026-12-12T22:47:44+05:30",
+      "last_seen": "2026-12-12T22:53:14+05:30",
+      "planted_uids": [
+        "10863b9688570c05bd51d717c7e0b7b277f8b3a46ad5fdad1a2edcfe019c7046",
+        "9c1f233e2fafc38b6ec4e07aa780c7c4570cf94e634a5eda3e400365e7386d65",
+        "f119fc273d3a158f468c441bc076ea4fba2041f21199a403fc13c77ff9b1eee6",
+        "dcdd2e19ca4fdc3bae62c83ed8e65af68b1675139200108d2958162a5224bc61",
+        "f5e38eb2e211379c12712079806e22348677d3f09ab382c1e4053eabfaf66e2f",
+        "e4e0ba5e755b57dc1fbd9ca3a7210425cef7ff1538f240bf524625a604b467e2",
+        "87e32c43937ceae8ffdad254bef8ad05c9a9f52517d0d3e3ac4cef457cc08968",
+        "00b3c5035fcdf5e4c9c97082100462c016fc27b84ae3016448eed0aa87eda35f",
+        "732c4c8de0a27b1bfe75a5b04744903fdc07c2ea9dd061681a889fd6eb0e819e",
+        "3d7e791c8ffd20186bea036189bb27118001577d49d18daeca73793d5a9f4431",
+        "a20a885259a280ee8103ff7dd3ef83fd0ce7eaddf62e83197a5d5adab219980d",
+        "38a1300f459c792efae04b219ef8f8925ead1518f2746191ddb8ff75f701cf89"
+      ],
+      "notes": "10.20.9.15 is the authorised internal scanner in the local reputation list; the failures are expected noise, not an intrusion.",
+      "benign": true
+    }
+  ]
+}
